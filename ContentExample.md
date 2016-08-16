@@ -75,6 +75,8 @@
 	skills=this that other
 	; List of starting items
 	items=foo moreFoo
+	; optional secondary archetype for hybrid classes (type for second class)
+	; secondaryArchetype=
 	; optional priority, allows content packs to duplicate content and replace items
 	; priority=0
 
