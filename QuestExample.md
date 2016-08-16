@@ -1,4 +1,4 @@
-[Quest]
+	[Quest]
 	name="The Quest of Foo"
 	description="Do things"
 	start=EventStart
