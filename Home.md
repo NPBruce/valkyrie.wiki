@@ -11,19 +11,19 @@ Roadmap:
 * Windows
 
 1.0:
-lieutenants, unique monsters
-MoM2E
-Campaigns
-D2E Expansions
-Quests fetchable from internet
-Linux/Android
+* lieutenants, unique monsters
+* MoM2E
+* Campaigns
+* D2E Expansions
+* Quests fetchable from internet
+* Linux/Android
 
 Later:
-Content rating system
-IA
-Fancy graphics
-DOOM/Doom
-D1E
-MacOS/iOS
-Localisation
+* Content rating system
+* IA
+* Fancy graphics
+* DOOM/Doom
+* D1E
+* MacOS/iOS
+* Localisation
 
