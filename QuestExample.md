@@ -59,7 +59,7 @@
 	; add=
 
 
-	; Doors have unique names
+	; Doors have unique names - Needs work for unlocks, location.
 	[DoorBob]
 	Description="Open Me!"
 	; type can be standard (default) or locked
