@@ -25,6 +25,8 @@
 	event=EventSerach
 	; Fail event for a fail
 	; failevent=
+	; Is this useable?
+	; useable=no
 
 	; Events can be triggered by things..
 
@@ -59,11 +61,17 @@
 	; add=
 
 
-	; Doors have unique names - Needs work for unlocks, location.
+	; Doors have unique names - Needs work for unlocks
 	[DoorBob]
 	Description="Open Me!"
 	; type can be standard (default) or locked
 	; type=standard
+	; location of top point
+	ylocation=2
+	; location of left point
+	xlocation=3
+	; Can be not openable if locked, replace with unlocked door using event
+	; openable=no
 	; Test provides pass/fail options
 	; test=no
 	; Event is what happens when finished/passed (optional)
