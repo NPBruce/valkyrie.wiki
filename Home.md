@@ -14,7 +14,6 @@ Roadmap:
 
 1.0:
 * lieutenants, unique monsters
-* MoM2E
 * Quests fetchable from internet
 * Linux/Android
 
