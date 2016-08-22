@@ -2,26 +2,29 @@ Welcome to the valkyrie wiki!
 
 Roadmap:
 
+0.0.1
+* D2E Base game only
+* Quest files manually controlled locally
+* Windows 
+* Tutorial Quest
 
 0.1:
-* D2E Base game only
-* Quests only (no campaigns)
-* Flat rendering (no 3d/effects)
-* Quest files manually controlled locally
-* Windows
+* D2E base and expansions
+* Quest Editor
 
 1.0:
 * lieutenants, unique monsters
 * MoM2E
-* Campaigns
-* D2E Expansions
 * Quests fetchable from internet
 * Linux/Android
 
+2.0:
+* MoM2E
+
 Later:
+* Campaigns
 * Content rating system
 * IA
-* Fancy graphics
 * DOOM/Doom
 * D1E
 * MacOS/iOS
