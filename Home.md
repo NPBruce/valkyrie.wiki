@@ -1,34 +1,40 @@
 Welcome to the valkyrie wiki!
 
+Quest Creation Guide:
+[[QuestGuide]]
+
 Roadmap:
 
-0.0.1
-* D2E Base game only
+0.1
+* D2E
 * Quest files manually controlled locally
 * Windows 
-* Tutorial Quest
+* Sample Quest
+* Basic activations
 
-0.1:
-* D2E base and expansions
-* Quest Editor
+0.2
+* Quest Editor (basic)
+* More event options
+* Detailed activations
+* Audio
 
 1.0:
 * lieutenants, unique monsters
 * Quests fetchable from internet
 * Linux/Android
+* Campaign support
+* Save games
 
 2.0:
 * MoM2E
 
 Later:
-* Campaigns
 * Content rating system
 * IA
 * DOOM/Doom
 * D1E
 * MacOS/iOS
 * Localisation
-* Audio
 
 [[ContentExample]]
 
