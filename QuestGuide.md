@@ -65,12 +65,14 @@ Type of token to display, default is 'Search-Token'.  Options are:
 
 ### xposition
 
-The horizontal position in squares of the left most square on the tile (before rotation)
+The horizontal position in squares of the token.
 
 ### yposition
 
-The vertical position in squares of the top most square on the tile (before rotation)
+The vertical position in squares of the token.
 
-### rotation
+### text
 
-rotation angle in degrees around the top left corner of the tile.
+### event
+
+### failevent
