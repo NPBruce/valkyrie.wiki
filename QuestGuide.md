@@ -21,7 +21,6 @@ ini sections can exist in any included ini file (other than those that must be i
 
 Defines general quest information. Must exist in quest.ini
 
-items:
 ### name
 Name of the quest.
 
@@ -33,11 +32,36 @@ An optional list of ini files that are to be included in the quest.
 
 ## Tile<Name>
 
-Information on a tile that is part of the map.  Transitions, extensions, caps and entrances are all tiles.
+Information on a tile that is part of the map.  Transitions, extensions, caps and entrances are all tiles.  Note that all tiles are hidden until revealed with an event.
 
 ### side
 
 The tile side name to use.  This must match the names from the content packs.
+
+### xposition
+
+The horizontal position in squares of the left most square on the tile (before rotation)
+
+### yposition
+
+The vertical position in squares of the top most square on the tile (before rotation)
+
+### rotation
+
+rotation angle in degrees around the top left corner of the tile.
+
+
+## Token<Name>
+
+Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.
+
+### type
+
+Type of token to display, default is 'Search-Token'.  Options are:
+
+* Search-Token
+* Objective-Token-Black
+* Objective-Token-Green
 
 ### xposition
 
