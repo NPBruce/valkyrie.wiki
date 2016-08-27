@@ -60,7 +60,7 @@ Information on a token that exists on the map.  Villages, objectives and search 
 Type of token to display, default is 'Search-Token'.  Options are:
 
 * Search-Token
-* Objective-Token-Black
+* Objective-Token-Black (this is the question mark)
 * Objective-Token-Green
 
 ### xposition
@@ -73,6 +73,15 @@ The vertical position in squares of the token.
 
 ### text
 
+The text to be displayed when this token is selected.
+
 ### event
 
+The event to call if the dialogue is confirmed or passed (optional).
+
 ### failevent
+
+Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added which will trigger this event.
+
+
+
