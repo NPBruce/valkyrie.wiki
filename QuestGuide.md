@@ -83,5 +83,9 @@ The event to call if the dialogue is confirmed or passed (optional).
 
 Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added which will trigger this event.
 
+## maxhero
+
+Maximum number of Heroes that can be selected during this event.  Set to
+
 
 
