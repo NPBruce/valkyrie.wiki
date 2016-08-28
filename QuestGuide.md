@@ -59,6 +59,11 @@ rotation angle in degrees around the top left corner of the tile.
 
 Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
 
+There are two special event names:
+
+EventStart - This event will be triggered at the start of the quest.
+EventEnd - This event will cause the quest to end.
+
 ### xposition
 
 Optional, if provided will move the camera to the horizontal position in squares.
