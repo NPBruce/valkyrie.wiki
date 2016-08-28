@@ -5,18 +5,13 @@ Quest Creation Guide:
 
 Roadmap:
 
-0.1
-* D2E
-* Quest files manually controlled locally
-* Windows 
-* Sample Quest
-* Basic activations
-
 0.2
 * Quest Editor (basic)
 * More event options
-* Detailed activations
-* Audio
+* more activations
+* Audio events
+* threat
+* morale
 
 1.0:
 * lieutenants, unique monsters
