@@ -6,6 +6,10 @@ User quest data is stored in %AppData%/Valkyrie/Quests.
 
 Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.
 
+# Getting Started
+
+It is recommended to start by copying the quest included with Valkyrie in "valkyrie_Data/valkyrie-questdata/example".  This can be copied into %AppData%/Valkyrie/Quests and edited there.  If you are running into issues checking "valkyrie_Data/output_log.txt" will provide messages for common errors in quest data.
+
 # Package Files
 
 Package Files are zip files with a .valkyrie extension that contain one or more quests. To extract rename to .zip and use a zip extractor. To create zip one or more quests and rename the file to have a .valkyrie extension.
@@ -120,7 +124,7 @@ An optional space separated list of quest flags to clear with this event.
 
 ## Token<Name>
 
-Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all 
+Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all the same data as an event, as well as:
 
 ### type
 
@@ -128,37 +132,37 @@ Type of token to display, default is 'Search-Token'.  Options are:
 
 * Search-Token
 * Objective-Token-Black (this is the question mark)
+* Objective-Token-Blue
 * Objective-Token-Green
+* Objective-Token-Red
+* Objective-Token-White
+* Rubble-token-clipped
+* Search-Token-Special
+* TokenSunStone
+* Villager-Token-Man
+* Villager-Token-Woman
 
-### xposition
+## Monster
 
-The horizontal position in squares of the token.
+A monster spawn event.  This has all data from an event as well as:
 
-### yposition
+### monster
 
-The vertical position in squares of the token.
+The monster type.
+
+## Door
+
+Information on a door that exists on the map.  Note that all doors are hidden until revealed with an event.  Doors have all the same data as an event, as well as:
+
+### rotation
+
+Rotation in degrees of the door (0 Degrees is vertical and the default).
+
+### color
+
+Doors can optionally be set to a color using #RRGGBB hexadecimal notation.  Default is white.
 
 ### text
 
-The text to be displayed when this token is selected.
-
-### event
-
-The event to call if the dialogue is confirmed or passed (optional).
-
-### failevent
-
-Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added which will trigger this event.
-
-### maxhero
-
-Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
-
-### minhero
-
-The minimum number of Heroes required to be selected during this event.
-
-### hero
-
-The event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.
+This is common with event, however doors have a default text of "You can open this door with an "Open Door" action.".
 
