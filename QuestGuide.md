@@ -2,9 +2,9 @@ This guide will detail how to create a Descent Quest for Valkyrie.
 
 # data location
 
-Quest data is stored in %AppData%/Roaming/Valkyrie/Quests.
+User quest data is stored in %AppData%/Roaming??/Valkyrie/Quests.
 
-Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.  After running Valkyrie an example package file will be created at this location.
+Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.
 
 # Package Files
 
