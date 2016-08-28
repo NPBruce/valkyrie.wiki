@@ -51,9 +51,76 @@ The vertical position in squares of the top most square on the tile (before rota
 rotation angle in degrees around the top left corner of the tile.
 
 
+## Event<Name>
+
+Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
+
+### xposition
+
+Optional, if provided will move the camera to the horizontal position in squares.
+
+### yposition
+
+Optional, if provided will move the camera to the vertical position in squares.
+
+### text
+
+The text to be displayed when this event is triggered.
+
+### event
+
+A space separated list of events to call if the dialogue is confirmed or passed (optional).  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+
+### failevent
+
+Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added.  This is set to a space separated list of events which will trigger on failure.  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+
+### maxhero
+
+Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
+
+### minhero
+
+The minimum number of Heroes required to be selected during this event.
+
+### hero
+
+Optional event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.
+
+### highlight
+
+Can be set to true to trigger a highlight on the target location, defaults to false.
+
+### add
+
+An optional space separated list of names of tokens, tiles and doors.  These will be added to the map.
+
+### remove
+
+An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map.
+
+### trigger
+
+An optional trigger for this event.  Supported triggers are:
+
+EndRound - Called at the end of each round
+Defeated<MonsterName> - Called when that type of monster is defeated
+
+### flags
+
+An optional space separated list of quest flags which must have been set by other events for this event to trigger.
+
+### set
+
+An optional space separated list of quest flags to set with this event.
+
+### clear
+
+An optional space separated list of quest flags to clear with this event.
+
 ## Token<Name>
 
-Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.
+Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all 
 
 ### type
 
