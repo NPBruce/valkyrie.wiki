@@ -70,7 +70,7 @@ Information on an event that will happen in a dialog box.  This can be triggered
 There are two special event names:
 
 EventStart - This event will be triggered at the start of the quest.
-EventEnd - This event will cause the quest to end.
+EventEnd - This event will cause the quest to end.  Names can be longer as long as they start with "EventEnd" IE: "EvenEndFailure"
 
 ### xposition
 
@@ -122,6 +122,8 @@ An optional trigger for this event.  Supported triggers are:
 
 EndRound - Called at the end of each round
 Defeated<MonsterName> - Called when that type of monster is defeated
+DefeatedUnique<MonsterName> - Called when that type of monster is defeated or the unique in that group
+NoMorale - The party has run out of morale
 
 ### flags
 
@@ -161,7 +163,35 @@ A monster spawn event.  This has all data from an event as well as:
 
 ### monster
 
-The monster type.
+The monster type.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).
+
+### traits
+
+A space separated list of traits to fetch a random monster by.  If no monster types match then a monster type will be chosen randomly that matches all of the provided traits.  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
+
+### placement2/placement3/placement4
+
+A space separated list of MPlace sections.  If this is provided for the number of heros playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters will be shown.
+
+## MPlace
+
+A section to define an individual monster to be placed.  Default rotation is horizontal.
+
+### xposition
+
+Horizontal position of the top left square (before rotation).
+
+### yposition
+
+Vertical position of the top left square (before rotation).
+
+### rotation
+
+Set to true to make monster vertical (default false).
+
+### master
+
+Set to true to place master rather than minion (default false).
 
 ## Door
 
@@ -173,7 +203,7 @@ Rotation in degrees of the door (0 Degrees is vertical and the default).
 
 ### color
 
-Doors can optionally be set to a color using #RRGGBB hexadecimal notation.  Default is white.
+Doors can optionally be set to a color using #RRGGBB hexadecimal notation or by standard html color names.  Default is white.
 
 ### text
 
