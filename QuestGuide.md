@@ -31,6 +31,14 @@ Name of the quest.
 ### description
 Optional description.
 
+### minpanx/maxpanx/minpany/maxpany
+
+Limts the distance the camera can be moved in game board spaces. Defaults:
+minpanx=-20
+maxpanx=20
+minpany=-20
+maxpany=20
+
 ## QuestData
 An optional list of ini files that are to be included in the quest.
 
