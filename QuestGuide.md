@@ -173,6 +173,18 @@ A space separated list of traits to fetch a random monster by.  If no monster ty
 
 A space separated list of MPlace sections.  If this is provided for the number of heros playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters will be shown.
 
+### unique
+
+Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.
+
+### uniquetitle
+
+Title to use for the unique monster info text, defaults to "Master <monster type>".
+
+### uniquetext
+
+Text to use for the unique monster info.
+
 ## MPlace
 
 A section to define an individual monster to be placed.  Default rotation is horizontal.
