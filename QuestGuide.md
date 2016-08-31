@@ -155,7 +155,7 @@ Type of token to display, default is 'Search-Token'.  Options are:
 * Search-Token-Special
 * TokenSunStone
 * Villager-Token-Man
-* Villager-Token-Woman
+* Villager-Tokens-Woman
 
 ## Monster
 
