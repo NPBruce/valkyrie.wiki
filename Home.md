@@ -38,5 +38,4 @@ Quest Creation Guide:
 
 [[ContentExample]]
 
-[[QuestExample]]
 
