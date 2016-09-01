@@ -5,25 +5,30 @@ Quest Creation Guide:
 
 Roadmap:
 
-0.2
-* Quest Editor (basic)
-* More event options
-* more activations
+# 0.2
+* Quest Editor
+* Misc Fixes
+
+# 0.3
+* Data Import from RtL installation
+
+# 0.4
+* Lieutenants
 * Audio events
 * threat
-* morale
 
-1.0:
-* lieutenants, unique monsters
+# 0.5
+* Boxed D2E expansions
+
+# 1.0:
 * Quests fetchable from internet
 * Linux/Android
-* Campaign support
-* Save games
-
-2.0:
-* MoM2E
+* Shadow Rune conversion
 
 Later:
+* Save games
+* Campaign support
+* MoM2E
 * Content rating system
 * IA
 * DOOM/Doom
