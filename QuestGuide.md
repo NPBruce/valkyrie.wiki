@@ -67,10 +67,7 @@ rotation angle in degrees around the top left corner of the tile.
 
 Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
 
-There are two special event names:
-
-EventStart - This event will be triggered at the start of the quest.
-EventEnd - This event will cause the quest to end.  Names can be longer as long as they start with "EventEnd" IE: "EvenEndFailure"
+EventEnd is a special event name, any event starting with this text will cause the quest to end.
 
 ### xposition
 
@@ -159,7 +156,7 @@ Type of token to display, default is 'Search-Token'.  Options are:
 
 ## Monster
 
-A monster spawn event.  This has all data from an event as well as:
+A monster spawn event.  This has all data from an event as well as the entries below.  And {type} text found in the text body will be changed to the selected monster type name.
 
 ### monster
 
@@ -179,7 +176,7 @@ Set to true to flag this monster as unique, which provides special info text and
 
 ### uniquetitle
 
-Title to use for the unique monster info text, defaults to "Master <monster type>".
+Title to use for the unique monster info text, defaults to "Master {type}".  {type} can also manually to insert the monster type.
 
 ### uniquetext
 
