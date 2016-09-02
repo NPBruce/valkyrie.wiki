@@ -1,3 +1,5 @@
+This was the early concept, it hasn't changed much but at some point this needs to be updated with proper documentation.
+
 	; content packs include a content header ini which has:
 	[ContentPack]
 	name=Descent Journeys in the Dark Second Edition
