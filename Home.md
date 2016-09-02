@@ -5,10 +5,6 @@ Quest Creation Guide:
 
 # Roadmap
 
-## 0.2
-* Quest Editor
-* Misc Fixes
-
 ## 0.3
 * Data Import from RtL installation
 
