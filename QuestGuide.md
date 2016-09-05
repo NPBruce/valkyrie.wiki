@@ -120,7 +120,7 @@ An optional trigger for this event.  Supported triggers are:
 EndRound - Called at the end of each round
 Defeated<MonsterName> - Called when that type of monster is defeated
 DefeatedUnique<MonsterName> - Called when that type of monster is defeated or the unique in that group
-NoMorale - The party has run out of morale
+NoMorale - The party has run out of morale (less than 0)
 
 ### flags
 
