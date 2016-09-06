@@ -1,3 +1,5 @@
+[[QuestEditorGuide]]
+
 # Event Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Event.png)
