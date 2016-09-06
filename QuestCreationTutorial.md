@@ -1,5 +1,6 @@
 
-**Valkyrie Quest Creation Tutorial:   Two rooms, a locked door with key, an attribute test, and a monster group.**
+#                                          Valkyrie Quest Creation Tutorial:
+###                        Create Two Rooms, a Locked Door with Key, an Attribute Test, and a Monster Group:
 
 Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place Min in bottom left and Max in top right.
 
@@ -68,7 +69,8 @@ Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **
     * **EventFail**: Dialog: "You failed the test, and are struck by the spike as the door opens.\n\nTake 3 damage." (note: \n\n is a carriage return, and creates a new line). 
          * Click **Flags/Events**: Under **trigger events**, select "**EventRevealRoom1**". This will reveal the next room regardless of whether you pass or fail the test.
     * **EventAwarenessTest**: Dialog: "The door was trapped! Select the hero who opened the door and test their Awareness."
-         * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test.        * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". Under **Fail events**: select "EventFail". 
+         * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test. 
+       * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". Under **Fail events**: select "EventFail". 
                * Note: By adding the event to '**Fail Events**:', it creates the **[PASS] [FAIL]** icon boxes to appear (instead of Confirm) to simulate the test. 
 
 6: **Add Monsters**
