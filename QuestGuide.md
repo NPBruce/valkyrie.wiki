@@ -12,15 +12,15 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 # Graphical Editor
 
-[QuestEditorGuide]
+[[QuestEditorGuide]]
 
 # Manual Editing
 
-[QuestIniDetails]
+[[QuestIniDetails]]
 
 # Tutorial
 
-[QuestCreationTutorial]
+[[QuestCreationTutorial]]
 
 # Help
 
