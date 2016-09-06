@@ -1,3 +1,4 @@
+[[QuestEditorGuide]]
 # Token Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Token.png)
