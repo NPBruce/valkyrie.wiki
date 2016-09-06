@@ -9,9 +9,9 @@ Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place
 * Click [**NEW**] box to the right of [Tile]. 
 * Select tile by clicking the tile name (second box from the top), then using the <   > keys to find "EntranceTileSideB" on page 3. Select this tile.  After selecting, there is no need to adjust the position of your first tile (besides rotation).
 * Click **rotate** if neccessary to rotate the tile in 90 degree increments.
-* **Rename **tile by clicking [**E**].
+* **Rename** tile by clicking [**E**].
 * Rename it 'Entrance'. (TileEntrance) 
-* Note: this tile may be edited in the future by clicking **Quest** - then [**TILE**] to display your list of created tiles. 
+* Note: this tile may be edited in the future by clicking **Quest** , then [**TILE**] to display your list of created tiles. 
 
 2: **Create first event to display Entrance tile: This event is required to display the Entrance tile.**  
 
@@ -69,9 +69,9 @@ Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **
     * **EventFail**: Dialog: "You failed the test, and are struck by the spike as the door opens.\n\nTake 3 damage." (note: \n\n is a carriage return, and creates a new line). 
          * Click **Flags/Events**: Under **trigger events**, select "**EventRevealRoom1**". This will reveal the next room regardless of whether you pass or fail the test.
     * **EventAwarenessTest**: Dialog: "The door was trapped! Select the hero who opened the door and test their Awareness."
-         * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test. 
-       * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". Under **Fail events**: select "EventFail". 
-               * Note: By adding the event to '**Fail Events**:', it creates the **[PASS] [FAIL]** icon boxes to appear (instead of Confirm) to simulate the test. 
+       * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test. 
+       * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". 
+       * Under **Fail events**: select "EventFail".  Note: By adding the event to '**Fail Events**:', it creates the **[PASS] [FAIL]** icon boxes to appear (instead of Confirm) to simulate the test. 
 
 6: **Add Monsters**
 
@@ -96,11 +96,12 @@ Save your progress.
     * **Placement**:  Click **[+] for each hero set**, and select "**MPlaceRoom1Mob**".    This will allow you to tailor the difficulty by adding more or less monsters to the room.
 
 7: **Add Win/Lose condition events**.
-* Create a new **Event** called 'EndWin' (**EventEndWin**). The event must be called "EventEndWin" to end the quest.
+* Create a new **Event** called 'EndWin' (**EventEndWin**).
    * Add **dialog** "You win!"
    * **Trigger**: Select **DefeatedMonsterGoblinArcher**. This will trigger the win condition after the goblins are defeated.
-* Repeat creating a new **Event** 'EndLose' (**EventEndLose**). The event must be "EventEndLose" to end the quest.
+* Repeat creating a new **Event** 'EndLose' (**EventEndLose**). 
    * **Trigger**: Select **NoMorale**. Note: Just as in Road to Legend, NoMorale requires Morale to be less than 0 to trigger NoMorale.
    * **Dialog**: "You lose!". 
+* The win or lose event must have "**End**" as part of the event name to end the quest.
 
 Save your Quest and test it.
