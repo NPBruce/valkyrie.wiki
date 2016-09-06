@@ -34,4 +34,14 @@ A list of quests that are not in packages or included as standard, clicking will
 
 Return to quest selection.
 
+# Copy
 
+![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/CopyList.png)
+
+## List
+
+A list of all quests, clicking will create a copy.
+
+## Back
+
+Return to quest selection.
