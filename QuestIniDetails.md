@@ -27,7 +27,7 @@ Limts the distance the camera can be moved in game board spaces. Defaults:
 * maxpany=20
 
 ## QuestData
-An optional list of ini files that are to be included in the quest.
+An optional list of ini files that are to be included in the quest.  Note: The editor will remove this section and place all data in your quest.ini.  Other files will not be changed.
 
 ## Tile<Name>
 
