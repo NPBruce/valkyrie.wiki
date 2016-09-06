@@ -10,6 +10,9 @@ Quests can either be individual file(s) in their own directory or they can be in
 
 It is recommended to start by copying the quest included with Valkyrie in "valkyrie_Data/valkyrie-questdata/example".  This can be copied into %AppData%/Valkyrie/Quests and edited there.  If you are running into issues checking "valkyrie_Data/output_log.txt" will provide messages for common errors in quest data.
 
+Where text is displayed the following markup can be used:
+https://docs.unity3d.com/Manual/StyledText.html
+
 # Package Files
 
 Package Files are zip files with a .valkyrie extension that contain one or more quests. To extract rename to .zip and use a zip extractor. To create zip one or more quests and rename the file to have a .valkyrie extension.
