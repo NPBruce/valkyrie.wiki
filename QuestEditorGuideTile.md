@@ -1,3 +1,5 @@
+[[QuestEditorGuide]]
+
 # Tile Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Tile.png)
