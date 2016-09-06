@@ -5,3 +5,13 @@
 [[QuestEditorGuideQuest]]
 
 [[QuestEditorGuideTile]]
+
+[[QuestEditorGuideDoor]]
+
+[[QuestEditorGuideToken]]
+
+[[QuestEditorGuideMonster]]
+
+[[QuestEditorGuideMPlace]]
+
+[[QuestEditorGuideEvent]]
