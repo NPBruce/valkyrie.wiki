@@ -71,7 +71,7 @@ Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **
          * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test.        * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". Under **Fail events**: select "EventFail". 
                * Note: By adding the event to '**Fail Events**:', it creates the **[PASS] [FAIL]** icon boxes to appear (instead of Confirm) to simulate the test. 
 
-6. **Add Monsters**
+6: **Add Monsters**
 
 * Click **Quest**, then click [**NEW**] to the right of [Monsters]. 
 * Rename it to 'Room1Goblins' by clicking [**E**] "**MonsterRoom1Goblins**".
@@ -93,12 +93,12 @@ Save your progress.
 * Go back to edit the unique Monster: "**MonsterUniqueEttin**".
     * **Placement**:  Click **[+] for each hero set**, and select "**MPlaceRoom1Mob**".    This will allow you to tailor the difficulty by adding more or less monsters to the room.
 
-7. **Add Win/Lose condition events**.
+7: **Add Win/Lose condition events**.
 * Create a new **Event** called 'EndWin' (**EventEndWin**). The event must be called "EventEndWin" to end the quest.
    * Add **dialog** "You win!"
    * **Trigger**: Select **DefeatedMonsterGoblinArcher**. This will trigger the win condition after the goblins are defeated.
 * Repeat creating a new **Event** 'EndLose' (**EventEndLose**). The event must be "EventEndLose" to end the quest.
    * **Trigger**: Select **NoMorale**. Note: Just as in Road to Legend, NoMorale requires Morale to be less than 0 to trigger NoMorale.
-   * **Dialog*: "You lose!". 
+   * **Dialog**: "You lose!". 
 
 Save your Quest and test it.
