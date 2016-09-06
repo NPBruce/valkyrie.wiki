@@ -4,13 +4,9 @@ Quest Creation Guide:
 [[QuestGuide]]
 
 # Roadmap
-
-## 0.3
-* Data Import from RtL installation
-
 ## 0.4
 * Lieutenants
-* Audio events
+* Audio
 * threat
 
 ## 0.5
