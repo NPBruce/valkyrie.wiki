@@ -22,3 +22,16 @@ List of quests to Copy
 
 Create a new quest (adds to list)
 
+# Delete
+
+![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/DeleteList.png)
+
+## List
+
+A list of quests that are not in packages or included as standard, clicking will delete.
+
+## Back
+
+Return to quest selection.
+
+
