@@ -40,7 +40,7 @@ Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place
 
 * Click Quest, then click [**NEW**] to the right of [**TOKEN**]. Rename it to 'Key' by clicking [**E**] (**TokenKey**).
 * **>< Position**: Click the position box once, then click on the room tile where you want the token to be located.
-* Next box, select the **token type**: Select any color **objective**token.
+* Next box, select the **token type**: Select any color **objective** token.
 * **Event**: This event will happen when you click on the token. Click [EVENT].
     * Add **dialog**: "You find a silver key".
     * **Flags/Events**: To remove the token after it is clicked you will need a new event. Save your progress. 
@@ -52,6 +52,53 @@ Ok, stop and save here and test your progress. Click on the door first - does it
 
 5: **Create a new room tile.**
 
-* Click Quest - [NEW] to the right of [TILE]. Rename it, and position it. Rotate if needed. Create Event to reveal the new room tile. Call it "RevealRoom1" (EventRevealRoom1).   Add component(s) - room tile and any other adjacent tiles you wish to reveal. Position:    unused (no camera change when revealed) or camera (moves camera during reveal). 
-Go back up to section 3 and add the "EventRevealRoom1" as a trigger to "EventRemoveDoorwithKey". This will reveal the new room tiles after the door is opened. Optional Pass/Fail test: instead of adding "EventRevealRoom1" as the trigger, instead make the trigger "EventAwarenessTest" (see below). 5a.   Create a PASS/FAIL test (optional) to simuate a trapped door. Select a hero to take the test. Objective: Create a pass/fail test to awareness when the door is unlocked and opened by a hero. Similates a trapped door. Create 3 events: EventPass: "You passed the test, and narrowly dodge getting struck by the spike as the door opens" Click Flags/Events: Under trigger events, select "EventRevealRoom1". This will reveal the next room after you pass the test. EventFail: "You failed the test, and are struck by the spike as the door opens.\n\nTake 3 damage." (note: \n\n is a carriage return, and creates a new line). Click Flags/Events: Under trigger events, select "EventRevealRoom1". This will reveal the next room regardless of whether you pass or fail the test. EventAwarenessTest: "The door was trapped! Select the hero who opened the door and test their Awareness." Click Min/Max and set each to 1. This will require 1 hero to be selected to take the test. Click Flags/Events: Under trigger events, select "EventPass".    Under Fail events: select "EventFail".    By adding the event to 'Fail Events:', it creates the [PASS] [FAIL] icon boxes to appear to simulate the test. 6. Add Monsters Click Quest, then click [NEW] to the right of [Monsters]. Rename it to 'Room1Goblins' by clicking[E] (MonsterRoom1Goblins). >< Position: Select position on the new room tile. Normal/Unique: For now, leave it as normal. You can change this if you'd like to add a special unique monster with Unique dialog info. Types [+]: For now, remove Shadow Dragon and replace it with GoblinArcher. Placement:    Ok. Menu - Save here and lets go create an 'MPlace' for our goblin group. Click on MPlace in the Quest menu.    Rename it to 'Room1Mob' (MPlaceRoom1Mob). >< Position: Select position where you want them to be shown. Rotate if needed. 
-Minion/Master: Select if you want minion or master. Since we are doing a single spawn for the group, select Minion.    You could also create individual MPlaces for each in the group, and selectively place them, but lets keep it simple. Ok now save and go back to your Monster group "MonsterRoom1Goblins".Placement:    Click [+] for each hero set, and select "MPlaceRoom1Mob".    This will allow you to tailor the difficulty by adding more or less monsters or monster groups to the room. 7. Add Win/Lose condition events. Create a new event called 'EndWin' (EventEndWin). '    *note: The event must be "EventEndWin" to end the quest. Add dialog "You win!" Trigger: Select DefeatedMonsterGoblinArcher.      This will trigger the win condition after the goblins are defeated. Repeat creating a new event 'EndLose' (EventEndLose). *note: The event must be "EventEndLose" to end the quest. Trigger: Select NoMorale. add Dialog "You lose!". *note: needs negative morale (less than 0) to trigger NoMorale.
+* Click Quest - [**NEW**] to the right of [TILE]. Rename it, and position it. Rotate if needed.
+* Create a new **Event** to reveal the new room tile. Call it "RevealRoom1" (**EventRevealRoom1**).
+    * **Add Component: [+]** - Select the room tile you just created and any other adjacent tiles you wish to reveal.
+    * **>< Position**: Unused (no camera change when revealed) or camera (moves camera during reveal). 
+
+Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **trigger** to "**EventRemoveDoorwithKey**". This will reveal the new room tiles after the door is opened.
+**Optional Pass/Fail test**: Instead of adding "EventRevealRoom1" as the trigger, instead make the trigger "**EventAwarenessTest**" (see section 5a below). 
+
+5a: **Create a PASS/FAIL test to simulate a trapped door and Select a hero to take the test**. 
+    Objective: Create a pass/fail test to awareness when the door is unlocked and opened by a hero. Simulates a trapped door.
+* Create 3 events:
+    * **EventPass**: Dialog: "You passed the test, and narrowly dodge getting struck by the spike as the door opens"
+         * Click **Flags/Events**: Under trigger events, select "**EventRevealRoom1**". This will reveal the next room after you pass the test.
+    * **EventFail**: Dialog: "You failed the test, and are struck by the spike as the door opens.\n\nTake 3 damage." (note: \n\n is a carriage return, and creates a new line). 
+         * Click **Flags/Events**: Under **trigger events**, select "**EventRevealRoom1**". This will reveal the next room regardless of whether you pass or fail the test.
+    * **EventAwarenessTest**: Dialog: "The door was trapped! Select the hero who opened the door and test their Awareness."
+         * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test.        * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". Under **Fail events**: select "EventFail". 
+               * Note: By adding the event to '**Fail Events**:', it creates the **[PASS] [FAIL]** icon boxes to appear (instead of Confirm) to simulate the test. 
+
+6. **Add Monsters**
+
+* Click **Quest**, then click [**NEW**] to the right of [Monsters]. 
+* Rename it to 'Room1Goblins' by clicking [**E**] "**MonsterRoom1Goblins**".
+* **>< Position**: Select position on the new room tile.
+* **Normal/Unique**: For now, leave it as normal. You can change this if you'd like to add a special unique monster with Unique dialog info.
+* **Types [+]**: For now, remove Shadow Dragon and replace it with **GoblinArcher**.  You may add several different monster groups under Types. The quest will select from any available starting at the top of the list.
+* **Placement**:  Placement is needed to place individual monsters (unique or specific placement of the individuals in a monster group). This may be used to tailor difficulty according to the number of heroes present. It is not needed to place a single monster group. (Use >< Position, above, to set the location of a monster group).
+
+Save your progress.
+
+6a. **Using MPlace to set unique or individual monster positions**. If you wish to add a unique monster or individual monsters according to the number of heroes, create an 'MPlace' for a single 'unique' monster.
+
+* Create a [NEW] **Monster**, (**MonsterUniqueEttin**) and make it '**Unique**'. Add **dialog** for this unique monster.
+* Create a [NEW] **MPlace** in the Quest menu.
+* Rename it using [**E**] to 'Room1Unique' (**MPlaceRoom1Unique**).
+* **>< Position**: Select position where you want the unique monster to be located.
+* **Rotate** if needed.
+* **Minion/Master**: Select if you want your unique monster to be a **Minion** or **Master**. You could also create individual MPlaces for each monster in a group, and selectively place them.
+* Go back to edit the unique Monster: "**MonsterUniqueEttin**".
+    * **Placement**:  Click **[+] for each hero set**, and select "**MPlaceRoom1Mob**".    This will allow you to tailor the difficulty by adding more or less monsters to the room.
+
+7. **Add Win/Lose condition events**.
+* Create a new **Event** called 'EndWin' (**EventEndWin**). The event must be called "EventEndWin" to end the quest.
+   * Add **dialog** "You win!"
+   * **Trigger**: Select **DefeatedMonsterGoblinArcher**. This will trigger the win condition after the goblins are defeated.
+* Repeat creating a new **Event** 'EndLose' (**EventEndLose**). The event must be "EventEndLose" to end the quest.
+   * **Trigger**: Select **NoMorale**. Note: Just as in Road to Legend, NoMorale requires Morale to be less than 0 to trigger NoMorale.
+   * **Dialog*: "You lose!". 
+
+Save your Quest and test it.
