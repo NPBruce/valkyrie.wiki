@@ -25,3 +25,7 @@ Select this then select somewhere on the board to place the tile.
 ## Rotation
 
 Select this to rotate the tile.
+
+## Back
+
+Return to last selected component.
