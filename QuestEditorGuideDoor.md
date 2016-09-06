@@ -1,3 +1,5 @@
+[[QuestEditorGuide]]
+
 # Door Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Door.png)
