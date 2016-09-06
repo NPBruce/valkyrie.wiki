@@ -21,3 +21,7 @@ Click then click on the bottom left corner of the map to set the minimum camera 
 ## Max Camera
 
 Click then click on the top right corner of the map to set the maximum camera pan position.
+
+## Back
+
+Return to last selected component.
