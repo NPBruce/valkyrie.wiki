@@ -1,0 +1,7 @@
+[[QuestEditorGuideSelection]]
+
+[[QuestEditorGuideMenu]]
+
+[[QuestEditorGuideQuest]]
+
+[[QuestEditorGuideTile]]
