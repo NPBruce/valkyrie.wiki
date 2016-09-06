@@ -15,3 +15,6 @@
 [[QuestEditorGuideMPlace]]
 
 [[QuestEditorGuideEvent]]
+
+Or Return:
+[[QuestGuide]]
