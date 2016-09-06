@@ -1,3 +1,5 @@
+[[QuestEditorGuide]]
+
 # Quest Selection
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Menu.png)
