@@ -152,6 +152,8 @@ Type of token to display, default is 'Search-Token'.  Options are:
 * Villager-Token-Man
 * Villager-Tokens-Woman
 
+If a token has no nextevents that are not blocked by tags then the confirm button will not be displayed.
+
 ## Monster
 
 A monster spawn event.  This has all data from an event as well as the entries below.  And {type} text found in the text body will be changed to the selected monster type name.
@@ -202,7 +204,11 @@ Set to true to place master rather than minion (default false).
 
 ## Door
 
-Information on a door that exists on the map.  Note that all doors are hidden until revealed with an event.  Doors have all the same data as an event, as well as:
+Information on a door that exists on the map.  Note that all doors are hidden until revealed with an event.
+
+If a token has no nextevents that are not blocked by tags then the confirm button will not be displayed.
+
+Doors have all the same data as an event, as well as:
 
 ### rotation
 
