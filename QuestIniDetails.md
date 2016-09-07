@@ -105,13 +105,24 @@ An optional space separated list of names of tokens, tiles and doors.  These wil
 An optional trigger for this event.  Supported triggers are:
 
 EndRound - Called at the end of each round
+EndRound1 - Called at the end of round 1 (replace 1 with desired round)
 Defeated<MonsterName> - Called when that type of monster is defeated
 DefeatedUnique<MonsterName> - Called when that type of monster is defeated or the unique in that group
 NoMorale - The party has run out of morale (less than 0)
 
+### confirmtext
+
+Text to use on confirm button, defaults to "Confirm" or "Pass", if used sets color to white.
+
+## failtext
+
+Text to use on fail button, defaults to "Fail", if used sets color to white.
+
 ### flags
 
 An optional space separated list of quest flags which must have been set by other events for this event to trigger.
+
+"#monsters" is a special flag that is set when monsters are present and cleared when they are not.
 
 ### set
 
