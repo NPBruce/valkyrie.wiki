@@ -80,20 +80,20 @@ Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **
 * **>< Position**: Select position on the new room tile.
 * **Normal/Unique**: For now, leave it as normal. You can change this if you'd like to add a special unique monster with Unique dialog info.
 * **Types [+]**: For now, remove Shadow Dragon and replace it with **GoblinArcher**.  You may add several different monster groups under Types. The quest will select from any available starting at the top of the list.
-* **Placement**:  Placement is needed to place individual monsters (unique or specific placement of the individuals in a monster group). This may be used to tailor difficulty according to the number of heroes present. It is not needed to place a single monster group. (Use >< Position, above, to set the location of a monster group).
+* **Placement**:  Placement is needed to place individual monsters (specific placement of the individuals in a monster group). This may be used to tailor difficulty according to the number of heroes present. It is not needed to place a single monster group. (Use >< Position, above, to set the location of a monster group).
 
 Save your progress.
 
-6a. **Using MPlace to set unique or individual monster positions**. If you wish to add a unique monster or individual monsters according to the number of heroes, create an 'MPlace' for a single 'unique' monster.
+6a. **Using MPlace to set individual monster positions**. If you wish to add individual monsters according to the number of heroes, create an 'MPlace' for a single monster.
 
-* Create a [NEW] **Monster**, (**MonsterUniqueEttin**) and make it '**Unique**'. Add **dialog** for this unique monster.
+* Create a [NEW] **Monster**, (**MonsterPlacedEttin**).
 * Create a [NEW] **MPlace** in the Quest menu.
-* Rename it using [**E**] to 'Room1Unique' (**MPlaceRoom1Unique**).
-* **>< Position**: Select position where you want the unique monster to be located.
+* Rename it using [**E**] to 'Room1Ettin' (**MPlaceRoom1Ettin**).
+* **>< Position**: Select position where you want the monster to be located.
 * **Rotate** if needed.
 * **Minion/Master**: Select if you want your unique monster to be a **Minion** or **Master**. You could also create individual MPlaces for each monster in a group, and selectively place them.
-* Go back to edit the unique Monster: "**MonsterUniqueEttin**".
-    * **Placement**:  Click **[+] for each hero set**, and select "**MPlaceRoom1Mob**".    This will allow you to tailor the difficulty by adding more or less monsters to the room.
+* Go back to edit the unique Monster: "**MonsterPlacedEttin**".
+    * **Placement**:  Click **[+] for each hero set**, and select "**MPlaceRoom1Ettin**".    This will allow you to tailor the difficulty by adding more or less monsters to the room, typically your placements should match the group limits for the monster type.
 
 7: **Add Win/Lose condition events**.
 * Create a new **Event** called 'EndWin' (**EventEndWin**).
