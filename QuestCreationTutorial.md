@@ -18,9 +18,9 @@ Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place
 * Click the button in the top left corner - and then click [EVENT] followed by {NEW:Event}.
 * **Rename**Event to 'Entrance' (EventEntrance) by clicking the [**E**].
 * Click [**>< Position**] and then click on a square on the first tile.
-* Click the box next to [**Position**], to select [**Camera**]. This will move the camera and reveal the tile during the event. Without it, your entrance tile will not be displayed
+* Click the box next to [**Position**], to select [**Camera**]. This will move the camera to this position when the event is triggered.
 * **Trigger**: click box under trigger to select **EVENTSTART** (EVENTSTART occurs when the quest begins. ).
-* Add **Component [+]**: click and select **'TileEntrance'**.   
+* Add **Component [+]**: click and select **'TileEntrance'**.   This will display the tile when this event is triggered.
 
 3: **Create a locked door, and an event to 'unlock' it and remove it.**
 
