@@ -69,6 +69,7 @@ Now go back up to **section 3** above and add the "**EventRevealRoom1**" under *
          * Click **Flags/Events**: Under trigger events, select "**EventRevealRoom1**". This will reveal the next room after you pass the test.
     * **EventFail**: Dialog: "You failed the test, and are struck by the spike as the door opens.\n\nTake 3 damage." (note: \n\n is a carriage return, and creates a new line). 
          * Click **Flags/Events**: Under **trigger events**, select "**EventRevealRoom1**". This will reveal the next room regardless of whether you pass or fail the test.
+         * Click under **selection** and select **EventAwarenessTest** (it must be created). This will highlight the hero who took the test.
     * **EventAwarenessTest**: Dialog: "The door was trapped! Select the hero who opened the door and test their Awareness."
        * Click **[Min] and [Max]** and set each to **1**. This will require 1 hero to be selected to take the test. 
        * Click **Flags/Events**: Under **Trigger events**, select "**EventPass**". 
