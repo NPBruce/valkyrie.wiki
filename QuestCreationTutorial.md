@@ -57,9 +57,10 @@ Ok, stop and save here and test your progress. Click on the door first - does it
 * Create a new **Event** to reveal the new room tile. Call it "RevealRoom1" (**EventRevealRoom1**).
     * **Add Component: [+]** - Select the room tile you just created and any other adjacent tiles you wish to reveal.
     * **>< Position**: Unused (no camera change when revealed) or camera (moves camera during reveal). 
-
-Now go back up to **section 3** above and add the "**EventRevealRoom1**" as a **trigger** to "**EventRemoveDoorwithKey**". This will reveal the new room tiles after the door is opened.
-**Optional Pass/Fail test**: Instead of adding "EventRevealRoom1" as the trigger, instead make the trigger "**EventAwarenessTest**" (see section 5a below). 
+
+
+Now go back up to **section 3** above and add the "**EventRevealRoom1**" under **Trigger Events** to "**EventRemoveDoorwithKey**". This will reveal the new room tiles after the door is opened.
+**Optional Pass/Fail test**: Instead of adding "EventRevealRoom1" as the event, instead make the event "**EventAwarenessTest**" (see section 5a below). 
 
 5a: **Create a PASS/FAIL test to simulate a trapped door and Select a hero to take the test**. 
     Objective: Create a pass/fail test to awareness when the door is unlocked and opened by a hero. Simulates a trapped door.
