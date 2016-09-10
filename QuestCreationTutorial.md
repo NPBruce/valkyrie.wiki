@@ -4,18 +4,18 @@
 
 Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place Min in bottom left and Max in top right.
 
-1: **Click Quest place first tile**
+1: **Click Quest place first tile**
 
 * Click Tile to see a list of Tiles then select {NEW:Tile}.
-* Select tile image by clicking the tile side name (second box from the top), then using the <   > keys to find "EntranceTileSideB" on page 3. Select this tile.  After selecting, there is no need to adjust the position of your first tile (besides rotation).
+* Select tile image by clicking the tile side name (second box from the top), then using the <   > keys to find "EntranceTileSideB" on page 3. Select this tile.  After selecting, there is no need to adjust the position of your first tile (besides rotation).
 * Click **rotate** if neccessary to rotate the tile in 90 degree increments.
 * **Rename** tile by clicking [**E**].
-* Rename it 'Entrance'. (TileEntrance) 
+* Rename it 'Entrance'. (TileEntrance) 
 * Note: this tile may be edited in the future by clicking **Quest** (or other select type) in the top left corner, then [**TILE**] to display your list of created tiles. 
 
 2: **Create first event to display Entrance tile: This event is required to display the Entrance tile.**  
 
-* Click the button in the top left corner - and then click [**NEW**] to the right of [EVENT]
+* Click the button in the top left corner - and then click [EVENT] followed by {NEW:Event}.
 * **Rename**Event to 'Entrance' (EventEntrance) by clicking the [**E**].
 * Click [**>< Position**] and then click on a square on the first tile.
 * Click the box next to [**Position**], to select [**Camera**]. This will move the camera and reveal the tile during the event. Without it, your entrance tile will not be displayed
