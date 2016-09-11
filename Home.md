@@ -4,23 +4,24 @@ Quest Creation Guide:
 [[QuestGuide]]
 
 # Roadmap
-## 0.4
+
+## Some time soon (let me know what you want!)
 * Lieutenants
 * Audio
 * threat
-
-## 0.5
 * Boxed D2E expansions
+* MoM activations
+* MoM Mythos
+* save games
+* undo
 
 ## 1.0
 * Quests fetchable from internet
 * Linux/Android
 * Shadow Rune conversion
+* Campaign support
 
 ## Later
-* Save games
-* Campaign support
-* MoM2E
 * Content rating system
 * IA
 * DOOM/Doom
