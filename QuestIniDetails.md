@@ -18,6 +18,10 @@ Name of the quest.
 ### description
 Optional description.
 
+### type
+
+Can be D2E or MoM.
+
 ### minpanx/maxpanx/minpany/maxpany
 
 Limts the distance the camera can be moved in game board spaces. Defaults:
