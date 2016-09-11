@@ -15,10 +15,10 @@ Quest Creation Guide:
 * save games
 * undo
 
-## 1.0
+## A bit later
 * Quests fetchable from internet
 * Linux/Android
-* Shadow Rune conversion
+* Shadow Rune conversion (fetchable, not included)
 * Campaign support
 
 ## Later
