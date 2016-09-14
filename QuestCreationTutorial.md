@@ -6,8 +6,8 @@ Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place
 
 <b>General Text Formatting:</b>
 
-* <b>Bold</b>: type b "text" /b with <> surrounding each b and /b. 
-* <i>Italics</i>: same as above, but use i "text" /i with <> surrounding each i and /i
+* <b>Bold</b>: 
+* <i>Italics</i>:
 * End line: Type "\n" to end the line and start a new one. It may be doubled or more for more blank lines. 
 * To add icons for attribute tests, damage, or strain use the following: {heart}, {strain}, {might}, {will}, {knowledge}, {awareness}. This will show their symbols in the text box.
 
