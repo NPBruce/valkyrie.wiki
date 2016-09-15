@@ -150,19 +150,7 @@ Information on a token that exists on the map.  Villages, objectives and search 
 
 ### type
 
-Type of token to display, default is 'Search-Token'.  Options are:
-
-* Search-Token
-* Objective-Token-Black (this is the question mark)
-* Objective-Token-Blue
-* Objective-Token-Green
-* Objective-Token-Red
-* Objective-Token-White
-* Rubble-token-clipped
-* Search-Token-Special
-* TokenSunStone
-* Villager-Token-Man
-* Villager-Tokens-Woman
+Type of token to display, default is 'TokenSearch'.  Options are from the tiles included in the content packs.
 
 If a token has no nextevents that are not blocked by tags then the confirm button will not be displayed.
 
