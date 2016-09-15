@@ -148,6 +148,10 @@ An optional space separated list of quest flags to clear with this event.
 
 Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
 
+### randomevents
+
+If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
+
 ## Token<Name>
 
 Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all the same data as an event, as well as:
