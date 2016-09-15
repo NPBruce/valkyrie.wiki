@@ -136,6 +136,10 @@ An optional space separated list of quest flags which must have been set by othe
 
 "#monsters" is a special flag that is set when monsters are present and cleared when they are not.
 
+"#2hero" "#3hero" etc are set based on the number of heros.
+
+"#TT" "#MoR" etc are set based on expansions.
+
 ### set
 
 An optional space separated list of quest flags to set with this event.
