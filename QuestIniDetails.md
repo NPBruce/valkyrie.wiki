@@ -144,6 +144,10 @@ An optional space separated list of quest flags to set with this event.
 
 An optional space separated list of quest flags to clear with this event.
 
+### threat
+
+Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
+
 ## Token<Name>
 
 Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all the same data as an event, as well as:
