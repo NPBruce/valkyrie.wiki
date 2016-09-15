@@ -30,6 +30,14 @@ Limts the distance the camera can be moved in game board spaces. Defaults:
 * minpany=-20
 * maxpany=20
 
+### packs
+
+A space separated list of expansion pack IDs.  If these are not selected this quest will not be available.
+
+### minorperil/majorperil/deadlyperil
+
+The threat level at which each of these perils should be triggered.  Threat is increased by 1 each round and can be modified in events.
+
 ## QuestData
 An optional list of ini files that are to be included in the quest.  Note: The editor will remove this section and place all data in your quest.ini.  Other files will not be changed.
 
