@@ -8,8 +8,7 @@ Quest Creation Guide:
 ## Some time soon (let me know what you want!)
 * Lieutenants
 * Audio
-* threat
-* Boxed D2E expansions
+* Expansion monsters
 * MoM activations
 * MoM Mythos
 * save games
