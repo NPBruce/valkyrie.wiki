@@ -235,3 +235,47 @@ Doors can optionally be set to a color using #RRGGBB hexadecimal notation or by 
 ### text
 
 This is common with event, however doors have a default text of "You can open this door with an "Open Door" action.".
+
+## UniqueMonster
+
+### base
+
+This is the monster type to use for all information not provided in the quest
+
+### image
+
+Path to image to use for the monster
+
+### name
+
+Display name for the monster
+
+### info
+
+Text to display for monster info.
+
+### activation
+
+A space separated list of monster activations, can include standard and custom activations
+
+## Activation
+
+### ability
+
+Ability text for this activation.
+
+### minion
+
+Minion actions for this activation.
+
+### master
+
+Master actions for this activation.
+
+### minionfirst
+
+If set to true minions will always activate first.
+
+### masterfirst
+
+If set to true masters will always activate first.
