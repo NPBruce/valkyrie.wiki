@@ -11,11 +11,9 @@ Quest Creation Guide:
 * Expansion monsters
 * MoM activations
 * MoM Mythos
-* save games
-* undo
+* Quests fetchable from internet
 
 ## A bit later
-* Quests fetchable from internet
 * Linux/Android
 * Shadow Rune conversion (fetchable, not included)
 * Campaign support
