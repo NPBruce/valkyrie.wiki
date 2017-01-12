@@ -26,6 +26,5 @@ Quest Creation Guide:
 * MacOS/iOS
 * Localisation
 
-[[ContentExample]]
 
 
