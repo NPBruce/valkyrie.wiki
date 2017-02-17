@@ -8,7 +8,6 @@ Quest Creation Guide:
 ## Some time soon (let me know what you want!)
 * Lieutenants
 * Audio
-* Expansion monsters
 * MoM activations
 * MoM Mythos
 * Quests fetchable from internet
