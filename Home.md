@@ -5,20 +5,18 @@ Quest Creation Guide:
 
 # Roadmap
 
-## Some time soon (let me know what you want!)
-* Lieutenants
+## Planned for version 1.0 (let me know what you want!)
 * Audio
-* MoM activations
-* MoM Mythos
+* Better MoM Support
 * Quests fetchable from internet
 
 ## A bit later
+* Content rating system
 * Linux/Android
-* Shadow Rune conversion (fetchable, not included)
+* Lieutenants
 * Campaign support
 
-## Later
-* Content rating system
+## Later Still
 * IA
 * DOOM/Doom
 * D1E
