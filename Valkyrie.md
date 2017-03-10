@@ -1,8 +1,6 @@
 ![Valkyrie](https://raw.githubusercontent.com/NPBruce/valkyrie/master/web/banner.png)
 
-Valkyrie GM for Fantasy Flight Board Games
-
-Inlcudes editor for user built scenarios/quests.
+Valkyrie is an app controlled GM for Fantasy Flight Board Games which inlcudes editor for user built scenarios/quests.
 
 Download here:
 https://github.com/NPBruce/valkyrie/releases
