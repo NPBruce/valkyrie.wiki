@@ -8,9 +8,6 @@ Section types:
 
 [[Tile|QuestIniTile]]
 
-## QuestData
-An optional list of ini files that are to be included in the quest.  Note: The editor will remove this section and place all data in your quest.ini.  Other files will not be changed.
-
 ## Tile<Name>
 
 Information on a tile that is part of the map.  Transitions, extensions, caps and entrances are all tiles.  Note that all tiles are hidden until revealed with an event.
