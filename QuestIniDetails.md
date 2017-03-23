@@ -1,3 +1,27 @@
+Quests can contain any number of ini files will all quest data.  One of these files must be "quest.ini" and it must include the "Quest" ini section.  All other content can exist in any ini file.  All section names must be unique across all files. Unrecognised section names will be ignored.
+
+Section types:
+
+[[Quest|QuestIniQuest]]
+
+[[Tile|QuestIniTile]]
+
+## [Quest]
+Defines general quest information. Must exist in quest.ini
+
+### name
+Name of the quest.
+
+### description
+Optional description.
+
+### type
+
+Can be D2E or MoM.
+
+
+
+
 Where text is displayed the following markup can be used:
 https://docs.unity3d.com/Manual/StyledText.html
 
