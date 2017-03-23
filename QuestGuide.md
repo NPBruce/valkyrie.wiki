@@ -1,6 +1,6 @@
 This guide will detail how to create a Descent Quest for Valkyrie.
 
-# data location
+# Data Location
 
 User quest data is stored in %AppData%/Valkyrie/Quests.
 
