@@ -4,63 +4,9 @@ Section types:
 
 [[Quest|QuestIniQuest]]
 
+[[QuestData|QuestIniQuestData]]
+
 [[Tile|QuestIniTile]]
-
-## [Quest]
-Defines general quest information. Must exist in quest.ini
-
-### name
-Name of the quest.
-
-### description
-Optional description.
-
-### type
-
-Can be D2E or MoM.
-
-
-
-
-Where text is displayed the following markup can be used:
-https://docs.unity3d.com/Manual/StyledText.html
-
-# quest.ini
-
-All quests must have a quest.ini file.  This is in ini format and identifies the quest.
-
-# ini Sections
-ini sections can exist in any included ini file (other than those that must be in quest.ini), multiple files are used for convenience only. All section names must be unique. Unrecognised section names will be ignored.
-
-## Quest
-
-Defines general quest information. Must exist in quest.ini
-
-### name
-Name of the quest.
-
-### description
-Optional description.
-
-### type
-
-Can be D2E or MoM.
-
-### minpanx/maxpanx/minpany/maxpany
-
-Limts the distance the camera can be moved in game board spaces. Defaults:
-* minpanx=-20
-* maxpanx=20
-* minpany=-20
-* maxpany=20
-
-### packs
-
-A space separated list of expansion pack IDs.  If these are not selected this quest will not be available.
-
-### minorperil/majorperil/deadlyperil
-
-The threat level at which each of these perils should be triggered.  Threat is increased by 1 each round and can be modified in events.
 
 ## QuestData
 An optional list of ini files that are to be included in the quest.  Note: The editor will remove this section and place all data in your quest.ini.  Other files will not be changed.
