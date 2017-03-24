@@ -15,25 +15,10 @@ Section types:
 [[Monster|QuestIniMonster]]
 
 [[Door|QuestIniDoor]]
-## Door
 
-Information on a door that exists on the map.  Note that all doors are hidden until revealed with an event.
+[[UniqueMonster|QuestIniUniqueMonster]]
 
-If a token has no nextevents that are not blocked by tags then the confirm button will not be displayed.
-
-Doors have all the same data as an event, as well as:
-
-### rotation
-
-Rotation in degrees of the door (0 Degrees is vertical and the default).
-
-### color
-
-Doors can optionally be set to a color using #RRGGBB hexadecimal notation or by standard html color names.  Default is white.
-
-### text
-
-This is common with event, however doors have a default text of "You can open this door with an "Open Door" action.".
+[[Activation|QuestIniActivation]]
 
 ## UniqueMonster
 
