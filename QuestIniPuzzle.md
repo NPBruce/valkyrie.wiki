@@ -61,3 +61,5 @@ See [[Event|QuestIniEvent]].
 
 ## maxcam
 See [[Event|QuestIniEvent]].
+
+Back to [[QuestIniDetails]].
