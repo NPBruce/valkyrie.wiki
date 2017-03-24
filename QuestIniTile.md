@@ -1,4 +1,4 @@
-# Tile<name>
+# Tile\<name\>
 Information on a tile that is part of the map.  Transitions, extensions, caps and entrances are all tiles.  Note that all tiles are hidden until revealed with an event.
 
 ## side
