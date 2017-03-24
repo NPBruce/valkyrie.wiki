@@ -14,6 +14,8 @@ Section types:
 
 [[Monster|QuestIniMonster]]
 
+[[MPlace|QuestIniMPlace]]
+
 [[Door|QuestIniDoor]]
 
 [[UniqueMonster|QuestIniUniqueMonster]]
