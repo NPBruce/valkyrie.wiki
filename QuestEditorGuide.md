@@ -16,5 +16,9 @@
 
 [[QuestEditorGuideEvent]]
 
+[[QuestEditorGuidePuzzle]]
+
+[[QuestEditorGuideItem]]
+
 Or Return:
 [[QuestGuide]]
