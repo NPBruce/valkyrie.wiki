@@ -23,6 +23,12 @@ Secondary puzzle difficulty level (default 3):
 ## image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
+## button1
+button text to for completing the puzzle.
+
+## event1
+A space separated list of events to call when the puzzle is completed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
+
 ## add
 See [[Event|QuestIniEvent]].
 
@@ -44,5 +50,14 @@ See [[Event|QuestIniEvent]].
 ## threat
 See [[Event|QuestIniEvent]].
 
+## delayedevents
+See [[Event|QuestIniEvent]].
+
 ## randomevents
+See [[Event|QuestIniEvent]].
+
+## mincam
+See [[Event|QuestIniEvent]].
+
+## maxcam
 See [[Event|QuestIniEvent]].
