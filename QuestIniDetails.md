@@ -13,54 +13,8 @@ Section types:
 [[Token|QuestIniToken]]
 
 [[Monster|QuestIniMonster]]
-## Monster
 
-A monster spawn event.  This has all data from an event as well as the entries below.  And {type} text found in the text body will be changed to the selected monster type name.
-
-### monster
-
-The monster type.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).
-
-### traits
-
-A space separated list of traits to fetch a random monster by.  If no monster types match then a monster type will be chosen randomly that matches all of the provided traits.  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
-
-### placement2/placement3/placement4
-
-A space separated list of MPlace sections.  If this is provided for the number of heros playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters will be shown.
-
-### unique
-
-Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.
-
-### uniquetitle
-
-Title to use for the unique monster info text, defaults to "Master {type}".  {type} can also manually to insert the monster type.
-
-### uniquetext
-
-Text to use for the unique monster info.
-
-## MPlace
-
-A section to define an individual monster to be placed.  Default rotation is horizontal.
-
-### xposition
-
-Horizontal position of the top left square (before rotation).
-
-### yposition
-
-Vertical position of the top left square (before rotation).
-
-### rotation
-
-Set to true to make monster vertical (default false).
-
-### master
-
-Set to true to place master rather than minion (default false).
-
+[[Door|QuestIniDoor]]
 ## Door
 
 Information on a door that exists on the map.  Note that all doors are hidden until revealed with an event.
