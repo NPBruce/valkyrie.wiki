@@ -27,10 +27,10 @@ Title to use for the unique monster info text, defaults to "Master {type}".  {ty
 Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
 ## xposition
-See [[Event|QuestIniEvent]].
+Optional, if provided will highlight the horizontal position in squares.
 
 ## yposition
-See [[Event|QuestIniEvent]].
+Optional, if provided will highlight the vertical position in squares.
 
 ## text
 The text to be displayed when this event is triggered.
