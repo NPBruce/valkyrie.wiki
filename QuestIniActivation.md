@@ -20,3 +20,5 @@ If set to true minions will always activate first.  If this and masterfirst are 
 
 ## masterfirst
 If set to true masters will always activate first.  If this and minionfirst are false order will be random.
+
+Back to [[QuestIniDetails]].
