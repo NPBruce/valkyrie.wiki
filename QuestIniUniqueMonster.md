@@ -1,0 +1,18 @@
+# UniqueMonster
+
+## base
+This is the monster type to use for all information not provided in the quest.
+
+## image
+Relative path to image to use for the monster.
+
+## name
+Display name for the monster.
+
+## info
+Text to display for monster info.
+
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+
+## activation
+A space separated list of monster activations, can include standard and custom activations.
