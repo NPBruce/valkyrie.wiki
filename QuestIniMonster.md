@@ -87,3 +87,5 @@ See [[Event|QuestIniEvent]].
 
 ## randomevents
 See [[Event|QuestIniEvent]].
+
+[[Monster070]]
