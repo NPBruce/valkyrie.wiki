@@ -42,48 +42,31 @@ Optional event name in which Heroes were selected to highlight during this event
 Can be set to true to trigger a highlight on the target location, defaults to false.
 
 ## add
-An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.
+An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.  Items already added will not be affected.
 
 ## remove
-An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.
+An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.
 
 ## trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
-
-EndRound - Called at the end of each round
-EndRound1 - Called at the end of round 1 (replace 1 with desired round)
-Defeated<MonsterName> - Called when that type of monster is defeated
-DefeatedUnique<MonsterName> - Called when that type of monster is defeated or the unique in that group
-NoMorale - The party has run out of morale (less than 0)
 
 ## confirmtext
 Text to use on confirm button, defaults to "Confirm" or "Pass", if used sets color to white.
 
 ## failtext
-
 Text to use on fail button, defaults to "Fail", if used sets color to white.
 
 ## flags
 An optional space separated list of quest flags which must have been set by other events for this event to trigger.  Any flag names can be used by the quest, names that start with '#' are set by [[Valkyrie|ValkyrieFlags]] internally.
 
-"#monsters" is a special flag that is set when monsters are present and cleared when they are not.
+## set
+An optional space separated list of quest flags to set with this event.  Cannot set flags starting with '#'.  Flags are created by this function.  If already set nothing will happen.
 
-"#2hero" "#3hero" etc are set based on the number of heros.
+## clear
+An optional space separated list of quest flags to clear with this event.  Cannot clear flags starting with '#'.  If the flag does not exist nothing will happen.
 
-"#TT" "#MoR" etc are set based on expansions.
-
-### set
-
-An optional space separated list of quest flags to set with this event.
-
-### clear
-
-An optional space separated list of quest flags to clear with this event.
-
-### threat
-
+## threat
 Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
 
-### randomevents
-
+## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
