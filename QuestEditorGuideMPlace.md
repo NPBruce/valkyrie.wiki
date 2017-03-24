@@ -4,9 +4,9 @@
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/MPlace.png)
 
-## Door
+## MPlace
 
-This is the component selector, pressing this will allow you to select, create and delete components.
+This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniMPlace]].
 
 ## Name (FmMaster)
 
