@@ -8,6 +8,8 @@
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniEvent]].
 
+NEEDS UPDATE
+
 ## Name (Start)
 
 This is the component name, pressing this will allow you to select and create MPlaces.  Any events that start with 'End' will cause the quest to end.
