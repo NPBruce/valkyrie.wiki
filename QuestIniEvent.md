@@ -70,3 +70,5 @@ Amount to change threat by.  If preceded with at '@' character will set the thre
 
 ## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
+
+[[Event070]]
