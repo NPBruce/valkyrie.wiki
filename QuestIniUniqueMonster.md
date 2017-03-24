@@ -1,4 +1,4 @@
-# UniqueMonster<name>
+# UniqueMonster\<name\>
 
 ## base
 This is the monster type to use for all information not provided in the quest.
