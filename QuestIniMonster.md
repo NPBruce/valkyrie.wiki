@@ -1,0 +1,89 @@
+# Monster<name>
+A monster spawn event.  This is a special event that will also add a monster to the monster list.
+
+## monster
+The monster type.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).
+
+## traits
+A space separated list of traits to fetch a random monster by.  If no specific monster types match then a monster type will be chosen randomly that matches all of the provided traits.  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
+
+## placement2
+A space separated list of MPlace sections.  If this is provided and 2 heroes are playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters locations will be shown.  This is for use with grouped monsters, MoM monsters should have indivitual Monster events.
+
+## placement3
+A space separated list of MPlace sections.  If this is provided and 3 heroes are playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters locations will be shown.  This is for use with grouped monsters, MoM monsters should have indivitual Monster events.
+
+## placement4
+A space separated list of MPlace sections.  If this is provided and 4 heroes are playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters locations will be shown.  This is for use with grouped monsters, MoM monsters should have indivitual Monster events.
+/placement3/placement4
+
+## unique
+Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.  If the monsters are grouped and this type is already in the list it will become unique.  For custom activations or other monster changes [[UniqueMonster|QuestIniUniqueMonster]] should be used instead.
+
+## uniquetitle
+Title to use for the unique monster info text, defaults to "Master {type}".  {type} can also manually to insert the monster type.
+
+## uniquetext
+Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+
+## xposition
+See [[Event|QuestIniEvent]].
+
+## yposition
+See [[Event|QuestIniEvent]].
+
+## text
+The text to be displayed when this event is triggered.
+
+"{rnd:hero}" can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the token is selected.
+
+"{rnd:<min>:<max>}" can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the token is selected.
+
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].  Additionally {type} can be used to add the selected monster type name.
+
+If text is empty the event will complete silently without raising a dialog box.
+
+## event
+See [[Event|QuestIniEvent]].
+
+## failevent
+See [[Event|QuestIniEvent]].
+
+### maxhero
+See [[Event|QuestIniEvent]].
+
+## minhero
+See [[Event|QuestIniEvent]].
+
+## hero
+See [[Event|QuestIniEvent]].
+
+## add
+See [[Event|QuestIniEvent]].
+
+## remove
+See [[Event|QuestIniEvent]].
+
+## trigger
+See [[Event|QuestIniEvent]].
+
+## confirmtext
+See [[Event|QuestIniEvent]].
+
+## failtext
+See [[Event|QuestIniEvent]].
+
+## flags
+See [[Event|QuestIniEvent]]..
+
+## set
+See [[Event|QuestIniEvent]].
+
+## clear
+See [[Event|QuestIniEvent]].
+
+## threat
+See [[Event|QuestIniEvent]].
+
+## randomevents
+See [[Event|QuestIniEvent]].
