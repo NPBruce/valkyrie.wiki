@@ -12,3 +12,5 @@ The vertical position in squares of the top most square on the tile (before rota
 
 ## rotation
 rotation angle in degrees around the top left corner of the tile.
+
+Back to [[QuestIniDetails]].
