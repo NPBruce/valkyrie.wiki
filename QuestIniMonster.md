@@ -46,10 +46,13 @@ If text is empty the event will complete silently without raising a dialog box.
 ## event
 See [[Event|QuestIniEvent]].
 
-## failevent
+## button\<num\>
 See [[Event|QuestIniEvent]].
 
-### maxhero
+## event\<num\>
+See [[Event|QuestIniEvent]].
+
+## quota
 See [[Event|QuestIniEvent]].
 
 ## minhero
@@ -67,12 +70,6 @@ See [[Event|QuestIniEvent]].
 ## trigger
 See [[Event|QuestIniEvent]].
 
-## confirmtext
-See [[Event|QuestIniEvent]].
-
-## failtext
-See [[Event|QuestIniEvent]].
-
 ## flags
 See [[Event|QuestIniEvent]]..
 
@@ -88,6 +85,13 @@ See [[Event|QuestIniEvent]].
 ## randomevents
 See [[Event|QuestIniEvent]].
 
-Back to [[QuestIniDetails]].
+## delayedevents
+See [[Event|QuestIniEvent]].
 
-[[Monster070]]
+## mincam
+See [[Event|QuestIniEvent]].
+
+## maxcam
+See [[Event|QuestIniEvent]].
+
+Back to [[QuestIniDetails]].
