@@ -1,4 +1,4 @@
-# Door<name>
+# Door\<name\>
 Information on a door that exists on the map.  Note that MoM explore tokens are Tokens are not Doors.  All doors are hidden until revealed with an event.  Doors work as events which are triggered when the door is selected.  Door events however have an additional button to cancel the event.
 
 If a door has no nextevents that are not blocked by tags then the confirm button will not be displayed.
