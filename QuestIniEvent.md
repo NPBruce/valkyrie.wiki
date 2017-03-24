@@ -1,4 +1,4 @@
-# Event<Name>
+# Event\<name\>
 Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
 
 EventEnd is a special event name, any event starting with this text will cause the quest to end on completion.
