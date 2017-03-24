@@ -25,3 +25,5 @@ Section types:
 [[Puzzle|QuestIniPuzzle]]
 
 [[Item|QuestIniItem]]
+
+Back to [[QuestGuide]]
