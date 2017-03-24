@@ -21,3 +21,5 @@ The threat level at which each a Major perils should be triggered.  Threat is in
 
 ## deadlyperil
 The threat level at which each a Deadly perils should be triggered.  Threat is increased by 1 each round and can be modified in events.  Deadly perils are only trigged once, even if the threat passes this level more than once.
+
+Back to [[QuestIniDetails]].
