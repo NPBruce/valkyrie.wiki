@@ -1,4 +1,4 @@
-# Activation<name>
+# Activation\<name\>
 
 ## ability
 Ability text for this activation.
