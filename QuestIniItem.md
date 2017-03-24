@@ -6,3 +6,5 @@ A space separated list of component items.  If there is only one specified and n
 
 ## traits
 A list of traits that the provided item must match.
+
+Back to [[QuestIniDetails]].
