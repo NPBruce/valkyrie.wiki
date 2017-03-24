@@ -31,7 +31,7 @@ See [[Event|QuestIniEvent]].
 ## quota
 See [[Event|QuestIniEvent]].
 
-### maxhero
+## maxhero
 See [[Event|QuestIniEvent]].
 
 ## minhero
