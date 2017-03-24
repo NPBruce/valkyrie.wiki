@@ -20,16 +20,16 @@ The text to be displayed when this event is triggered.
 
 If text is empty the event will complete silently without raising a dialog box.
 
-## event
+## button\<num\>
+button text to display for the event.  button1 is the first button in the list.  If more than 2 buttons are specified horizontal button size increases.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.
 
-A space separated list of events to call if the dialogue is confirmed or passed (optional).  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+## event\<num\>
+A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
-## failevent
-
-Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added.  This is set to a space separated list of events which will trigger on failure.  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+## quota
+An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
 
 ## maxhero
-
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
 
 ## minhero
@@ -50,12 +50,6 @@ An optional space separated list of names of tokens, tiles and doors.  These wil
 ## trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
-## confirmtext
-Text to use on confirm button, defaults to "Confirm" or "Pass", if used sets color to white.
-
-## failtext
-Text to use on fail button, defaults to "Fail", if used sets color to white.
-
 ## flags
 An optional space separated list of quest flags which must have been set by other events for this event to trigger.  Any flag names can be used by the quest, names that start with '#' are set by [[Valkyrie|ValkyrieFlags]] internally.
 
@@ -68,9 +62,16 @@ An optional space separated list of quest flags to clear with this event.  Canno
 ## threat
 Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
 
+## delayedevents
+A space separated list of events to occur at a later stage.  Each event is shown as "<delay>:<event>" where <delay> is the number of rounds to delay.  The event will trigger at the end of the round.  Delayed events are sceduled regardless of the outcome of this event.
+
 ## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
 
-Back to [[QuestIniDetails]].
+## mincam
+If set true the position of this event will be used to set a minimum (bottom/left) camera limit.
 
-[[Event070]]
+## maxcam
+If set true the position of this event will be used to set a maximum (top/right) camera limit.
+
+Back to [[QuestIniDetails]].
