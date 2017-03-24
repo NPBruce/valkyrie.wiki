@@ -12,9 +12,9 @@ Optional, if provided will move the camera to the vertical position in squares.
 ## text
 The text to be displayed when this event is triggered.
 
-"{rnd:hero}" can be used to fill in a random hero name.  If used more than once in the same event the names will match.  If the event is called multiple times the name may change.
+```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  If the event is called multiple times the name may change.
 
-"{rnd:<min>:<max>}" can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the event is called.
+```{rnd:<min>:<max>}``` can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the event is called.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
