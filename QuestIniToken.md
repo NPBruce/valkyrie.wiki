@@ -64,3 +64,4 @@ See [[Event|QuestIniEvent]].
 ## randomevents
 See [[Event|QuestIniEvent]].
 
+[[Token070]]
