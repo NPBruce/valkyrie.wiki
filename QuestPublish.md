@@ -8,3 +8,5 @@ Once added, the build script is used to create a valkyrie package of the quest a
 https://github.com/NPBruce/valkyrie-store
 
 This repository is used by Valyrie itself.  It only has a master branch and is not to be forked or branched.
+
+Back: [[QuestGuide]]
