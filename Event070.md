@@ -73,3 +73,5 @@ If set true the position of this event will be used to set a minimum (bottom/lef
 
 ## maxcam
 If set true the position of this event will be used to set a maximum (top/right) camera limit.
+
+Back to [[QuestIniDetails]].
