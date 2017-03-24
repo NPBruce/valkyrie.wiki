@@ -2,7 +2,7 @@
 
 Valkyrie GM for Fantasy Flight Board Games
 
-Inlcudes editor for user built scenarios/quests.
+Includes editor for user built scenarios/quests.
 
 Download here:
 https://github.com/NPBruce/valkyrie/releases
