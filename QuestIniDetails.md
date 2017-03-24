@@ -12,16 +12,7 @@ Section types:
 
 [[Token|QuestIniToken]]
 
-## Token<Name>
-
-Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens have all the same data as an event, as well as:
-
-### type
-
-Type of token to display, default is 'TokenSearch'.  Options are from the tiles included in the content packs.
-
-If a token has no nextevents that are not blocked by tags then the confirm button will not be displayed.
-
+[[Monster|QuestIniMonster]]
 ## Monster
 
 A monster spawn event.  This has all data from an event as well as the entries below.  And {type} text found in the text body will be changed to the selected monster type name.
