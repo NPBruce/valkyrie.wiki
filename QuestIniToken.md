@@ -19,8 +19,6 @@ The text to be displayed when this token is selected.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
-If text is empty the event will complete silently without raising a dialog box.
-
 ## event
 A space separated list of events to call if the dialogue is confirmed or passed (optional).  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
 
