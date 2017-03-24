@@ -6,7 +6,7 @@ EventEnd is a special event name, any event starting with this text will cause t
 ## xposition
 Optional, if provided will move the camera to the horizontal position in squares.
 
-### yposition
+## yposition
 Optional, if provided will move the camera to the vertical position in squares.
 
 ## text
@@ -16,15 +16,15 @@ The text to be displayed when this event is triggered.
 
 "{rnd:<min>:<max>}" can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the event is called.
 
-[[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
 If text is empty the event will complete silently without raising a dialog box.
 
-### event
+## event
 
 A space separated list of events to call if the dialogue is confirmed or passed (optional).  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
 
-### failevent
+## failevent
 
 Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added.  This is set to a space separated list of events which will trigger on failure.  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
 
@@ -32,28 +32,22 @@ Optional setting for pass/fail dialogue. If set the confirm button is replaced w
 
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
 
-### minhero
-
+## minhero
 The minimum number of Heroes required to be selected during this event.
 
-### hero
-
+## hero
 Optional event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.
 
-### highlight
-
+## highlight
 Can be set to true to trigger a highlight on the target location, defaults to false.
 
-### add
+## add
+An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.
 
-An optional space separated list of names of tokens, tiles and doors.  These will be added to the map.
+## remove
+An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.
 
-### remove
-
-An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map.
-
-### trigger
-
+## trigger
 An optional trigger for this event.  Supported triggers are:
 
 EndRound - Called at the end of each round
@@ -62,17 +56,15 @@ Defeated<MonsterName> - Called when that type of monster is defeated
 DefeatedUnique<MonsterName> - Called when that type of monster is defeated or the unique in that group
 NoMorale - The party has run out of morale (less than 0)
 
-### confirmtext
-
+## confirmtext
 Text to use on confirm button, defaults to "Confirm" or "Pass", if used sets color to white.
 
 ## failtext
 
 Text to use on fail button, defaults to "Fail", if used sets color to white.
 
-### flags
-
-An optional space separated list of quest flags which must have been set by other events for this event to trigger.
+## flags
+An optional space separated list of quest flags which must have been set by other events for this event to trigger.  Any flag names can be used by the quest, names that start with '#' are set by [[Valkyrie|ValkyrieFlags]] internally.
 
 "#monsters" is a special flag that is set when monsters are present and cleared when they are not.
 
