@@ -21,3 +21,5 @@ Section types:
 [[UniqueMonster|QuestIniUniqueMonster]]
 
 [[Activation|QuestIniActivation]]
+
+[[Puzzle|QuestIniPuzzle]]
