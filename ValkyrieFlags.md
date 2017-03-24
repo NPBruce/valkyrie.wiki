@@ -1,3 +1,5 @@
+Written by Valkyrie:
+
 * #monsters: Monsters are present
 * #2hero: 2 Heros are selected
 * #3hero: 3 Heros are selected
@@ -6,3 +8,46 @@
 * #eliminated: An investigator has been marked as eliminated
 * #fire: Fire has been marked as set
 * #<content>: Set for all content packs by id
+
+Used by Mythos events:
+* mythosHelp - Events that help investigators (may have side effects)
+* mythosFlavor - Events that do not have any game effect
+* mythosMinor - Events that do not have a large impact (<2)
+* mythosMajor - Events that have a large impact (>=2 <4)
+* mythosDeadly - Events that will mess you up (>=4)
+
+Some may also have:
+* mythosIndoors - Events that affect investigators indoors
+* mythosOutdoors - Events that affect investigators outdoors
+
+* mythosStreetCorner
+* mythosAlleyCorner
+* mythosAlley
+* mythosStreet
+* mythosHall
+* mythosLibrary
+* mythosKitchen
+* mythosBallroom
+* mythosCrypt
+* mythosGraveyard
+* mythosMorgue
+* mythosBeach
+* mythosDock
+* mythosPier
+* mythosBathroom
+* mythosOffice
+* mythosStudy
+* mythosTownSquare
+* mythosLounge
+* mythosStairs
+* mythosRiver
+* mythosDiningRoom
+* mythosBedroom
+* mythosStorageRoom
+* mythosHallStairs
+* mythosAtticStorage
+
+* #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
+* mythosDarkness - Events that happen to investigators in darkness
+* mythosDiscardItem - Events that may cause investigators to discard an item
+* mythosKey - Events that affect investigators with a key
