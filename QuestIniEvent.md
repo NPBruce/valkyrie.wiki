@@ -48,7 +48,7 @@ An optional space separated list of names of tokens, tiles and doors.  These wil
 An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.
 
 ## trigger
-An optional trigger for this event.  Supported triggers are:
+An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
 EndRound - Called at the end of each round
 EndRound1 - Called at the end of round 1 (replace 1 with desired round)
