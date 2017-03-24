@@ -1,4 +1,4 @@
-# Token<Name>
+# Token\<name\>
 Information on a token that exists on the map.  Villages, objectives and search tokens are all tokens.  Note that all tokens are hidden until revealed with an event.  Tokens work as events which is triggered when the token is selected.  Token events however have an additional button to cancel the event.
 
 ## type
