@@ -1,0 +1,15 @@
+[[QuestEditorGuide]]
+
+# Item Selection
+
+## Item
+This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniItem]].
+
+## Name (Entry)
+This is the component name, pressing this will allow you to select and create items.
+
+## E
+This button is for renaming the component.
+
+## Back
+Return to last selected component.
