@@ -1,5 +1,4 @@
-Written by Valkyrie:
-
+# Written by Valkyrie
 * #monsters: Monsters are present
 * #2hero: 2 Heros are selected
 * #3hero: 3 Heros are selected
@@ -9,12 +8,13 @@ Written by Valkyrie:
 * #fire: Fire has been marked as set
 * #<content>: Set for all content packs by id
 
-Used by Mythos events:
+# Used by Mythos events
+Level (all have one of these):
 * mythosHelp - Events that help investigators (may have side effects)
 * mythosFlavor - Events that do not have any game effect
-* mythosMinor - Events that do not have a large impact (<2)
-* mythosMajor - Events that have a large impact (>=2 <4)
-* mythosDeadly - Events that will mess you up (>=4)
+* mythosMinor - Events that do not have a large impact
+* mythosMajor - Events that have a large impact
+* mythosDeadly - Events that will mess you up
 
 Some may also have:
 * mythosIndoors - Events that affect investigators indoors
