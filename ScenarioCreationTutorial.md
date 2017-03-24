@@ -71,7 +71,7 @@ Create Two Rooms, an Explore token and a Monster
 * Select '{NEW:Event}' To create a new Event
 
 ## Configure Investigators Event
-* Select 'E' to rename to "Investigators""
+* Select 'E' to rename to "Investigators"
 * Select '~' and position event on the starting space
 * Select 'Unused' until 'Highlight' is displayed
 * In 'Dialog' Enter "Place investigators in the indicated space."
@@ -87,6 +87,7 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Unused' until 'Camera' is displayed
 * In 'Dialog' Enter "Place the second tile."
 * Select '+' after 'Add Components:' and select TileSecond
+* Select '+' after 'Remove Components:' and select TokenExplore
 
 ## Create Monster
 * Select 'Event' at the top left to access to component selection screen
@@ -102,4 +103,33 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Event'
     * In 'Dialog' Enter "Place a Cultist on the indicated space."
 
+## Tigger MonsterCultist from EventPlaceTile
+* Select "EventPlaceTile"
+* Select 'Next Events'
+    * Press '+' on the left under 'Confirm' and select "MonsterCultist"
 
+## Tigger EventPlaceTile from TokenExplore
+* Select "TokenExplore"
+* Select 'Event'
+    * Select 'Next Events'
+        * Select 'Confirm' and enter "{action} Explore"
+        * Press '+' on the left under '{action} Explore' and select "EventPlaceTile"
+
+## Tigger EventInvestigators from EventAddToken
+* Select "EventAddToken"
+* Select 'Next Events'
+    * Press '+' on the left under 'Confirm' and select "EventInvestigators"
+
+## Tigger EventAddToken from EventStart
+* Select "EventStart"
+* Select 'Next Events'
+    * Press '+' on the left under 'Confirm' and select "EventAddToken"
+
+## Further work
+### Create A Win Condition
+* Create an event named "EventEndWin"
+* Set the trigger to 'DefeatedMonsterCultist'
+
+### Create A Loss Condition
+* Create an event named "EventEndLose"
+* Set the trigger to 'Eliminated'
