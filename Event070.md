@@ -20,10 +20,10 @@ The text to be displayed when this event is triggered.
 
 If text is empty the event will complete silently without raising a dialog box.
 
-## button<num>
+## button\<num\>
 button text to display for the event.  button1 is the first button in the list.  If more than 2 buttons are specified horizontal button size increases.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.
 
-## event<num>
+## event\<num\>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
 ## quota
