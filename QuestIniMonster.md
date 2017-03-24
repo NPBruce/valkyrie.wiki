@@ -1,4 +1,4 @@
-# Monster<name>
+# Monster\<name\>
 A monster spawn event.  This is a special event that will also add a monster to the monster list.
 
 ## monster
