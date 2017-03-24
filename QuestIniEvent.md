@@ -28,7 +28,7 @@ A space separated list of events to call if the dialogue is confirmed or passed 
 
 Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added.  This is set to a space separated list of events which will trigger on failure.  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
 
-### maxhero
+## maxhero
 
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
 
