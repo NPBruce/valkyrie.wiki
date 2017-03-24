@@ -12,3 +12,5 @@ If true the placement will be shown in red.
 
 ## rotate
 If true will be shown with the larger side vertical (otherwise larger side will be horizontal).
+
+Back to [[QuestIniDetails]].
