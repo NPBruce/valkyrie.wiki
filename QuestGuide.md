@@ -1,8 +1,8 @@
-This guide will detail how to create a Descent Quest for Valkyrie.
+This guide contains information on creating Quests and Scenarios for Valkyrie.
 
 # Data Location
 
-User quest data is stored in %AppData%/Valkyrie/Quests.
+User quest data is stored in %AppData%/Valkyrie/
 
 Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.
 
