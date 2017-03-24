@@ -1,0 +1,66 @@
+# Scenario Creation Tutorial
+Create Two Rooms, an Explore token and a Monster
+
+## Create a New Scenario
+* On the main menu select 'Scenario Editor'
+* Select 'New'
+* Select the 'EditorScenario<num>' entry which is added
+
+## Add a Tile
+* Select 'Quest' at the top left to access to component selection screen
+* Select 'Tile' to select a Tile
+* Select '{NEW:Tile}' To create a new Tile
+
+## Configure Entry Tile
+* Select 'E' after "Tile0" and name the tile "Entry" (will show as "TileEntry")
+* Select tile button to pick desired tile from list
+* Select Rotation to rotate tile
+
+## Add a Second tile
+* Select 'Entry' at the top left to access tile selection screen
+* Select '{NEW:Tile}' To create a new Tile
+
+## Configure Second Tile
+* Select 'E' after "Tile0" and name the tile "Second" (will show as "TileSecond")
+* Select tile button to pick desired tile from list
+* Select Rotation to rotate tile
+* Select '><' button then select a place on the board to locate
+
+## Add an Explore Token
+* Select 'Tile' at the top left to access to component selection screen
+* Select 'Token' to select a Token
+* Select '{NEW:Token}' To create a new Token
+
+## Configure Explore Token
+* Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
+* Select the "TokenSearch" button and pick "TokenExplore" from the list
+* Select '><' button then select a place on the board between the two tiles
+
+## Create the First Event
+* Select 'Token' at the top left to access to component selection screen
+* Select 'Event' to select an Event
+* Select '{NEW:Event}' To create a new Token
+
+## Configure the First Event
+* Select 'E' to rename to "Start"
+* Select '`' and position event in the middle of the entry tile
+* Select 'Unused' until 'Camera' is displayed
+* In 'Dialog' Enter "Place the entry tile."
+* Select 'Trigger' and select 'EventStart'
+* Select '+' after 'Add Components:' and select TileEntry
+* Select 'Flags'
+** Select '+' next to 'Set:' and select '{NEW}' then enter "MythosFlavor"
+** Select 'Back'
+
+## Create Add Token Event
+* Select 'Event' at the top left to access to component selection screen
+* Select 'Event' to select an Event
+* Select '{NEW:Event}' To create a new Event
+
+## Configure Add Token Event
+* Select 'E' to rename to "AddToken"
+* Select '><' and position event on the Explore token
+* Select 'Unused' until 'Camera' is displayed
+* In 'Dialog' Enter "Place the an explore token."
+* Select '+' after 'Add Components:' and select TokenExplore
+
