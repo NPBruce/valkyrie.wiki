@@ -20,6 +20,7 @@ Some may also have:
 * mythosIndoors - Events that affect investigators indoors
 * mythosOutdoors - Events that affect investigators outdoors
 
+Some happen in locations:
 * mythosStreetCorner
 * mythosAlleyCorner
 * mythosAlley
@@ -47,6 +48,7 @@ Some may also have:
 * mythosHallStairs
 * mythosAtticStorage
 
+Some have other specifics:
 * #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
 * mythosDarkness - Events that happen to investigators in darkness
 * mythosDiscardItem - Events that may cause investigators to discard an item
