@@ -16,3 +16,5 @@ Text to display for monster info.
 
 ## activation
 A space separated list of monster activations, can include standard and custom activations.
+
+Back to [[QuestIniDetails]].
