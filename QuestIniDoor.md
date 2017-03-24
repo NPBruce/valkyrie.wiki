@@ -68,3 +68,5 @@ See [[Event|QuestIniEvent]].
 
 ## randomevents
 See [[Event|QuestIniEvent]].
+
+[[Door070]]
