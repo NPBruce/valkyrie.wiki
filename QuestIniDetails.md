@@ -23,3 +23,5 @@ Section types:
 [[Activation|QuestIniActivation]]
 
 [[Puzzle|QuestIniPuzzle]]
+
+[[Item|QuestIniItem]]
