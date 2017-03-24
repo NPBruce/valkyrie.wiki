@@ -26,8 +26,10 @@ button text to display for the event.  button1 is the first button in the list. 
 ## event<num>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
-## maxhero
+## quota
+An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
 
+## maxhero
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
 
 ## minhero
@@ -60,5 +62,14 @@ An optional space separated list of quest flags to clear with this event.  Canno
 ## threat
 Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
 
+## delayedevents
+A space separated list of events to occur at a later stage.  Each event is shown as "<delay>:<event>" where <delay> is the number of rounds to delay.  The event will trigger at the end of the round.  Delayed events are sceduled regardless of the outcome of this event.
+
 ## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
+
+## mincam
+If set true the position of this event will be used to set a minimum (bottom/left) camera limit.
+
+## maxcam
+If set true the position of this event will be used to set a maximum (top/right) camera limit.
