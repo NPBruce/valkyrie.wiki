@@ -24,13 +24,16 @@ The text to be displayed when this door is selected.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
-## event
-A space separated list of events to call if the dialogue is confirmed or passed (optional).  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+## button\<num\>
+See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
 
-## failevent
-Optional setting for pass/fail dialogue. If set the confirm button is replaced with a pass button and a fail button is added.  This is set to a space separated list of events which will trigger on failure.  The first event which is not disabled due to flags will be triggered, the rest will be ignored.
+## event\<num\>
+See [[Event|QuestIniEvent]].
 
-### maxhero
+## quota
+See [[Event|QuestIniEvent]].
+
+## maxhero
 See [[Event|QuestIniEvent]].
 
 ## minhero
@@ -48,12 +51,6 @@ See [[Event|QuestIniEvent]].
 ## trigger
 See [[Event|QuestIniEvent]].
 
-## confirmtext
-See [[Event|QuestIniEvent]].
-
-## failtext
-See [[Event|QuestIniEvent]].
-
 ## flags
 See [[Event|QuestIniEvent]]..
 
@@ -69,6 +66,13 @@ See [[Event|QuestIniEvent]].
 ## randomevents
 See [[Event|QuestIniEvent]].
 
-Back to [[QuestIniDetails]].
+## delayedevents
+See [[Event|QuestIniEvent]].
 
-[[Door070]]
+## mincam
+See [[Event|QuestIniEvent]].
+
+## maxcam
+See [[Event|QuestIniEvent]].
+
+Back to [[QuestIniDetails]].
