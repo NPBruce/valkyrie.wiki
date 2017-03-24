@@ -35,6 +35,8 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
 * Select the "TokenSearch" button and pick "TokenExplore" from the list
 * Select '><' button then select a place on the board between the two tiles
+* Select 'Event' to go to the event configuration screen
+    * Under 'Dialog:' enter "Explore the next room."
 
 ## Create the First Event
 * Select 'Token' at the top left to access to component selection screen
@@ -49,8 +51,7 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Trigger' and select 'EventStart'
 * Select '+' after 'Add Components:' and select TileEntry
 * Select 'Flags'
-** Select '+' next to 'Set:' and select '{NEW}' then enter "MythosFlavor"
-** Select 'Back'
+    * Select '+' next to 'Set:' and select '{NEW}' then enter "MythosFlavor"
 
 ## Create Add Token Event
 * Select 'Event' at the top left to access to component selection screen
@@ -63,4 +64,42 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Unused' until 'Camera' is displayed
 * In 'Dialog' Enter "Place the an explore token."
 * Select '+' after 'Add Components:' and select TokenExplore
+
+## Create Investigators Event
+* Select 'Event' at the top left to access to component selection screen
+* Select 'Event' to select an Event
+* Select '{NEW:Event}' To create a new Event
+
+## Configure Investigators Event
+* Select 'E' to rename to "Investigators""
+* Select '~' and position event on the starting space
+* Select 'Unused' until 'Highlight' is displayed
+* In 'Dialog' Enter "Place investigators in the indicated space."
+
+## Create Place Tile Event
+* Select 'Event' at the top left to access to component selection screen
+* Select 'Event' to select an Event
+* Select '{NEW:Event}' To create a new Event
+
+## Configure Place Tile Event
+* Select 'E' to rename to "PlaceTile"
+* Select '~' and position event on the centre of the second tile
+* Select 'Unused' until 'Camera' is displayed
+* In 'Dialog' Enter "Place the second tile."
+* Select '+' after 'Add Components:' and select TileSecond
+
+## Create Monster
+* Select 'Event' at the top left to access to component selection screen
+* Select 'Monster' to select a Monster
+* Select '{NEW:Monster}' To create a new Monster
+
+## Configure Monster
+* Select 'E' to rename to "Cultist"
+* Select '~' and position on a space of the second tile
+* Select 'Unused' until 'Highlight' is displayed
+* Select '+' after 'Types:' and select 'MonsterCultist'
+* Select '-' after any other Types listed
+* Select 'Event'
+    * In 'Dialog' Enter "Place a Cultist on the indicated space."
+
 
