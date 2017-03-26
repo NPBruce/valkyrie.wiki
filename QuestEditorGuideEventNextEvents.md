@@ -20,6 +20,14 @@ Add a new confirmation button which will have its own list of events
 
 Buttons can be renamed and '-' can be used to remove a button.  [[Symbols|SpecialSymbols]] can be used.
 
+## Events
+
+Each button has a list of events.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (unless random is used).
+
+## Delayed Events
+
+A list of events to occur at a later stage. Each event has a number of rounds to delay. The event will trigger at the end of the round. Delayed events are scheduled regardless of the outcome of this event.
+
 ## Back
 
 Return to main event screen.
