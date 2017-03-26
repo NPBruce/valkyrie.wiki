@@ -2,7 +2,8 @@
 
 # Activation Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Activation.png)
+![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ActivationD2E.png)
+![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ActivationMoM.png)
 
 ## Activation
 
