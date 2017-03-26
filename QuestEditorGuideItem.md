@@ -13,5 +13,11 @@ This is the component name, pressing this will allow you to select and create it
 ## E
 This button is for renaming the component.
 
+## Item
+Single Item to select, or list of items to exclude if traits specified.
+
+## Traits
+List of traits that selected item must have.
+
 ## Back
 Return to last selected component.
