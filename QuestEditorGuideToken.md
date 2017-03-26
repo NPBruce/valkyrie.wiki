@@ -19,9 +19,13 @@ This button is for renaming the component.
 
 Select this then select somewhere on the board to place the token.
 
+## Rotation
+
+Select this to rotate the token 90 degrees.
+
 ## Type (search-token)
 
-This allow you to select the Token Type
+This allow you to select the Token Type.
 
 ## Event
 
