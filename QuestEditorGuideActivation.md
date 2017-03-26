@@ -17,17 +17,37 @@ This is the component name, pressing this will allow you to select and create ti
 
 This button is for renaming the component.
 
-## Tile Type (TileSide2B)
+## Ability
 
-This button is for selecting the tile.
+Ability to show during the activation.
 
-## Position
+## Master
 
-Select this then select somewhere on the board to place the tile.
+Master activation.
 
-## Rotation
+## Minion
 
-Select this to rotate the tile.
+Minion activation.
+
+## Not First/First
+
+Is this part of the activation first?
+
+## Initial Message
+
+Message to display before attack.
+
+## Unable Button
+
+What the button will say if attack not possible.
+
+## Attack Message
+
+Message when monster attacks.
+
+## No Attack Message
+
+Message to display when monster does not attack, will be skipped if empty.
 
 ## Back
 
