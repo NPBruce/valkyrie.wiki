@@ -2,6 +2,8 @@
 
 # Item Selection
 
+![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Item.png)
+
 ## Item
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniItem]].
 
