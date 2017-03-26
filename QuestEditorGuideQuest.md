@@ -16,7 +16,13 @@ This is the name of the quest, it can be edited, press enter to finish editing.
 
 This is the description of the quest, it can be edited, press enter to finish editing.  The following markup can be used: https://docs.unity3d.com/Manual/StyledText.html
 
-NEEDS UPDATE
+## Peril Levels
+
+These are the threat levels at which the perils will occur.
+
+## Required Expansions
+
+This is a list of required content packs.  If they are not selected this quest will not be available.
 
 ## Back
 
