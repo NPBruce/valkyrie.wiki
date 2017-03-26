@@ -13,8 +13,23 @@ This is the component name, pressing this will allow you to select and create it
 ## E
 This button is for renaming the component.
 
+## Base
+The monster type to use for attributes that are not changed here.
+
+## Name
+Name of the monster (reset to use base).
+
+## Info
+Monster information dialog (reset to use base).
+
+## Activations
+List of monster activations (leave empty to use base).
+
 ## Traits
 List of traits that selected monster has, if empty will inherit from base.
+
+## Health
+Monster health, number is added to the number of investigators (Reset to use base).  
 
 ## Back
 Return to last selected component.
