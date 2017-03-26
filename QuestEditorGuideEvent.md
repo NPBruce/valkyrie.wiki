@@ -20,15 +20,22 @@ This button is for renaming the component.
 
 ## Position
 
-Select this then select somewhere on the board to set a position.
+Select this then select somewhere on the board to set a position, >< for snap ~ for free location.
 
 ## Position Type (Unused)
 
-Change between Unused, Camera (jump to location) and Highlight.  This is not available for doors and tokens.
+Change between Unused, Camera (jump to location), Highlight, minCam and maxCam.  This is not available for doors, tokens, monsters and puzzles.
 
-## Flags/Events
+minCam will use the position to limit how far left/down the camera can go.
+maxCam will use the position to limit how far right/up the camera can go.
 
-Go the the flags and events configuration screen.
+## Flags
+
+Go the the [[Flags|QuestEditorGuideEventFlags]] configuration screen.
+
+## Next Events
+
+Go the the [[Next Events|QuestEditorGuideEventNextEvents]] configuration screen.
 
 ## Dialog
 
@@ -36,7 +43,7 @@ Content of the event to be displayed
 
 ## Trigger
 
-Optional trigger that will cause this event
+An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
 ## Selection
 
@@ -49,6 +56,9 @@ Minimum number of heroes that must be selected to complete the event.  Unused if
 # Max
 
 Maximum number of heroes that must be selected to complete the event.  This turns on hero selection if not 0.  If a Selection event is also present this will setup the selection, which can then be changed.
+
+# Threat
+Amount to change the threat by.  If '@' is selected threat will be set to the number.
 
 # Add Components
 
