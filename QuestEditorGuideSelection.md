@@ -6,7 +6,7 @@
 
 ## List
 
-Editable quests.  Not that this does not include quests that are included with Valkyrie or that are in valkyrie package files.  These quests can be copied with the copy function before editing.
+Editable quests.  Not that this does not include quests that are in valkyrie package files (this includes in Valkyrie downloads).  These quests can be copied with the copy function before editing.
 
 ## Back
 
