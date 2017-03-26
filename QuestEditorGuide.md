@@ -20,5 +20,9 @@
 
 [[QuestEditorGuideItem]]
 
+[[QuestEditorGuideUniqueMonster]]
+
+[[QuestEditorGuideActivation]]
+
 Or Return:
 [[QuestGuide]]
