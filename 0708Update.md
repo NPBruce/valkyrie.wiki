@@ -7,7 +7,7 @@ There are a number of large changes to quests in 0.8.0, some of which will need 
 
 2: Monster selection has changed.  If traits and monster types are both provided the monster types are now used as *exclusions* rather than preferences.
 
-3: (D2E) Peril/Threat is changed.  There are now three vars (perilMinor, perilMajor, perilDeadly) that will trigger the associated Perils.  Threat is now completely up to the quest (use var and #round).  Existing quests that are not updated with have no Perils, the threat changes in events will move to a "threat" var, but the perils won't be set.
+3: (D2E) Peril/Threat is changed.  There are now three vars (perilMinor, perilMajor, perilDeadly) that will trigger the associated Perils.  Threat is now completely up to the quest (use var and #round).  Existing quests that are not updated with have no Perils, the threat changes in events will move to a "threat" var, but the perils won't be set.  The peril vars are set to 0 when a peril occurs (can be set back to 1 if desired).
 
 4: Delayed events is depreciated.  Please update to using vars and #round.
 
