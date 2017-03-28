@@ -16,4 +16,4 @@ There are a number of large changes to quests in 0.8.0, some of which will need 
 ## Also
 1: All flags are now vars.  Resaving should do this conversion for you.  Any old flags will be renamed to have 'flag' at the start.
 
-2: Save games now include quest data, so editing the quest and loading a game won't work.
+2: Save games now include quest data, so editing the quest and loading a game won't give you the updates.
