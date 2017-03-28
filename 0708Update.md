@@ -11,6 +11,8 @@ There are a number of large changes to quests in 0.8.0, some of which will need 
 
 4: Delayed events is depreciated.  Please update to using vars and #round.
 
+5: Random numbers in event text is now depreciated, setup a var using #rand first.
+
 ## Also
 1: All flags are now vars.  Resaving should do this conversion for you.
 
