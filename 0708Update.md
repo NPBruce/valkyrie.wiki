@@ -1,0 +1,17 @@
+# Updating Quests and Scenarios to 0.8.0
+
+There are a number of large changes to quests in 0.8.0, some of which will need manual intervention to fix when updating.
+
+## Important!
+1: There are some formatting changes.  Openning the quest and resaving will update many things (backup first!).  The old formats will still work, but in a later version of Valkyrie support will be turned off, so please update.
+
+2: Monster selection has changed.  If traits and monster types are both provided the monster types are now uses as *exclusions* rather than preferences.
+
+3: (D2E) Peril/Threat is changed.  There are now three vars (perilMinor, perilMajor, perilDeadly) that will trigger the associated Perils.  Threat is now completely up to the quest (use var and #round).  Existing quests that are not updated with have no Perils.
+
+4: Delayed events is depreciated.  Please update to using vars and #round.
+
+## Also
+1: All flags are now vars.  Resaving should do this conversion for you.
+
+2: Save games now include quest data, so editing the quest and loading a game won't work.
