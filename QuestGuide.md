@@ -20,6 +20,8 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 [[Publishing|QuestPublish]]
 
+[[Updating Quests and Scenarios to 0.8.0|0708Update]]
+
 # Help
 
 If you are running into issues checking "valkyrie_Data/output_log.txt" will provide messages for common errors in quest data.  Please provide this file and your quest.ini with any issues filed.
