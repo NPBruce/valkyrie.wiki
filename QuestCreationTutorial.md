@@ -2,6 +2,8 @@
 #                                          Valkyrie Quest Creation Tutorial:
 ###                        Create Two Rooms, a Locked Door with Key, an Attribute Test, and a Monster Group:
 
+# NOTE: This is quite out of date, needs work.
+
 Select Min/Max: by clicking >< Min or Max and clicking a space on the map. Place Min in bottom left and Max in top right.
 
 <b>General Text Formatting:</b>
