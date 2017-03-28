@@ -57,9 +57,6 @@ Minimum number of heroes that must be selected to complete the event.  Unused if
 
 Maximum number of heroes that must be selected to complete the event.  This turns on hero selection if not 0.  If a Selection event is also present this will setup the selection, which can then be changed.
 
-# Threat
-Amount to change the threat by.  If '@' is selected threat will be set to the number.
-
 # Add Components
 
 List of Doors, Tokens and Tiles to add to the board.  Items already on the board will have no effect.
