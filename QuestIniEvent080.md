@@ -81,12 +81,6 @@ Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|Val
 ### Value
 Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
-## threat
-Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
-
-## delayedevents
-A space separated list of events to occur at a later stage.  Each event is shown as "<delay>:<event>" where <delay> is the number of rounds to delay.  The event will trigger at the end of the round.  Delayed events are sceduled regardless of the outcome of this event.
-
 ## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
 
