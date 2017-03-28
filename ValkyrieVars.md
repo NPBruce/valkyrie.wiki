@@ -12,9 +12,9 @@
     * 1: Content pack is enabled
 
 # Used by Perils (D2E)
-* perilMinor - A Minor peril will occur at the end of the round if this is non 0, then this will be set to 0
-* perilMajor - A Major peril will occur at the end of the round if this is non 0, then this will be set to 0
-* perilDeadly - A Deadly peril will occur at the end of the round if this is non 0, then this will be set to 0
+* perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
+* perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
+* perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
 
 # Used by Mythos events (MoM)
 Level (all have one of these):
