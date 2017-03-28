@@ -8,7 +8,7 @@
 * #fire:
     * 0: Fire has not been marked as set
     * 1: Fire has been marked as set
-* #<content>: Set for all content packs by id
+* #\<content\>: Set for all content packs by id
     * 0: Content pack is not enabled
     * 1: Content pack is enabled
 
