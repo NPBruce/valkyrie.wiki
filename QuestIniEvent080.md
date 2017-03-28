@@ -14,7 +14,7 @@ The text to be displayed when this event is triggered.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  If the event is called multiple times the name may change.
 
-```{var:\<Var\>}``` can be used to fill in a Var value.
+```{var:<Var>}``` can be used to fill in a Var value.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
