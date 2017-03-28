@@ -14,6 +14,6 @@ There are a number of large changes to quests in 0.8.0, some of which will need 
 5: Random numbers in event text is now depreciated, setup a var using #rand first.
 
 ## Also
-1: All flags are now vars.  Resaving should do this conversion for you.
+1: All flags are now vars.  Resaving should do this conversion for you.  Any flags that started with a number will now have 'Flag' at the start (vars cannot start with a number).
 
 2: Save games now include quest data, so editing the quest and loading a game won't work.
