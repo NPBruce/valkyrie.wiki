@@ -5,7 +5,7 @@ There are a number of large changes to quests in 0.8.0, some of which will need 
 ## Important!
 1: There are some formatting changes.  Openning the quest and resaving will update many things (backup first!).  The old formats will still work, but in a later version of Valkyrie support will be turned off, so please update.
 
-2: Monster selection has changed.  If traits and monster types are both provided the monster types are now uses as *exclusions* rather than preferences.
+2: Monster selection has changed.  If traits and monster types are both provided the monster types are now used as *exclusions* rather than preferences.
 
 3: (D2E) Peril/Threat is changed.  There are now three vars (perilMinor, perilMajor, perilDeadly) that will trigger the associated Perils.  Threat is now completely up to the quest (use var and #round).  Existing quests that are not updated with have no Perils.
 
