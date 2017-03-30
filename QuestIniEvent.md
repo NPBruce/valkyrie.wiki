@@ -14,7 +14,7 @@ The text to be displayed when this event is triggered.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  If the event is called multiple times the name may change.
 
-```{rnd:<min>:<max>}``` can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the event is called.
+```{var:<Var>}``` can be used to fill in a Var value.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
@@ -50,20 +50,38 @@ An optional space separated list of names of tokens, tiles and doors.  These wil
 ## trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
-## flags
-An optional space separated list of quest flags which must have been set by other events for this event to trigger.  Any flag names can be used by the quest, names that start with '#' are set by [[Valkyrie|ValkyrieFlags]] internally.
+## conditions
+An optional space separated list of event conditions which must be met for this event to trigger.  Each condition is a comma separated list of:
 
-## set
-An optional space separated list of quest flags to set with this event.  Cannot set flags starting with '#'.  Flags are created by this function.  If already set nothing will happen.
+### Var
+Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
 
-## clear
-An optional space separated list of quest flags to clear with this event.  Cannot clear flags starting with '#'.  If the flag does not exist nothing will happen.
+### Operator
+* "==" Var and Value match
+* "!=" Var and Value do not match
+* ">=" Var greater than or equal to Value
+* "<=" Var smaller than or equal to Value
+* ">" Var greater than Value
+* "<" Var smaller than Value
 
-## threat
-Amount to change threat by.  If preceded with at '@' character will set the threat level to the specified number.
+### Value
+Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
-## delayedevents
-A space separated list of events to occur at a later stage.  Each event is shown as "<delay>:<event>" where <delay> is the number of rounds to delay.  The event will trigger at the end of the round.  Delayed events are sceduled regardless of the outcome of this event.
+## operations
+An optional space separated list of operations that will occur when this event triggers.  Operations are performed in list order.  Each operation is a comma separated list of:
+
+### Var
+Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+
+### Operator
+* "=" Set var
+* "-" Subtract Value from Var
+* "+" Add Value to Var
+* "*" Multiply Var by Value
+* "/" Divide Var by Value
+
+### Value
+Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
 ## randomevents
 If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
@@ -75,5 +93,3 @@ If set true the position of this event will be used to set a minimum (bottom/lef
 If set true the position of this event will be used to set a maximum (top/right) camera limit.
 
 Back to [[QuestIniDetails]].
-
-[[QuestIniEvent080]]
