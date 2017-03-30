@@ -18,9 +18,9 @@ FFG apps can be downloaded from steam:
 
 For MacOS Gatekeeper must be disabled:
 
-1 In the Finder, locate the app you want to open.  Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
-1 Press the Control key and click the app icon, then choose Open from the shortcut menu.
-1 Click Open.
+1. In the Finder, locate the app you want to open.  Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
+1. Press the Control key and click the app icon, then choose Open from the shortcut menu.
+1. Click Open.
 
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.
 
