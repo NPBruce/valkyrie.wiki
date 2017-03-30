@@ -20,7 +20,7 @@ The text to be displayed when this door is selected.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the door is selected.
 
-```{rnd:<min>:<max>}``` can be used to insert a random number from min to max inclusive.  This is generated for every entry, every time the door is selected.
+```{var:<Var>}``` can be used to fill in a Var value.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
@@ -51,22 +51,13 @@ See [[Event|QuestIniEvent]].
 ## trigger
 See [[Event|QuestIniEvent]].
 
-## flags
+## conditions
 See [[Event|QuestIniEvent]]..
 
-## set
-See [[Event|QuestIniEvent]].
-
-## clear
-See [[Event|QuestIniEvent]].
-
-## threat
+## operations
 See [[Event|QuestIniEvent]].
 
 ## randomevents
-See [[Event|QuestIniEvent]].
-
-## delayedevents
 See [[Event|QuestIniEvent]].
 
 ## mincam
