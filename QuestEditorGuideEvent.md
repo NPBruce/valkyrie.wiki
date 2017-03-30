@@ -29,7 +29,7 @@ Change between Unused, Camera (jump to location), Highlight, minCam and maxCam. 
 minCam will use the position to limit how far left/down the camera can go.
 maxCam will use the position to limit how far right/up the camera can go.
 
-## Flags
+## Vars
 
 Go the the [[Vars|QuestEditorGuideEventVars]] configuration screen.
 
