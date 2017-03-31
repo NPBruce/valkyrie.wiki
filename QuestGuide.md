@@ -24,4 +24,6 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 # Help
 
-If you are running into issues checking "valkyrie_Data/output_log.txt" will provide messages for common errors in quest data.  Please provide this file and your quest.ini with any issues filed.
+Pressing alt+d when the log is open will show dev log entries and the variable list, which can be edited.
+
+If you are still running into issues please provide "valkyrie_Data/output_log.txt" and a save game (.vSave) of the problem and report [[Here|https://github.com/NPBruce/valkyrie/issues]]
