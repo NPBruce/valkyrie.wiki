@@ -26,4 +26,4 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 Pressing alt+d when the log is open will show dev log entries and the variable list, which can be edited.
 
-If you are still running into issues please provide "valkyrie_Data/output_log.txt" and a save game (.vSave) of the problem and report [[here|https://github.com/NPBruce/valkyrie/issues]].
+If you are still running into issues please provide "valkyrie_Data/output_log.txt" and a save game (.vSave in %AppData%/Valkyrie/Save) of the problem and report [[here|https://github.com/NPBruce/valkyrie/issues]].
