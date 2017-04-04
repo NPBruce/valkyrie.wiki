@@ -48,6 +48,11 @@ A list of monster types to use.  The game will match the first in the list that 
 
 A list of traits that the randomly selected monster type must match.  This is only used if no specified types are available.  It is recommended to use a size trait if you are using MPlaces.
 
+
+## Trait pool
+
+A list of traits that the randomly selected monster type must match one of.  This is only used if no specified types are available.  It is recommended to use a size trait if you are using MPlaces.
+
 ## Back
 
 Return to last selected component.
