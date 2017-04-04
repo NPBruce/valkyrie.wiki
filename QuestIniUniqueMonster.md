@@ -6,6 +6,10 @@ This is the monster type to use for all information not provided in the quest.
 ## image
 Relative path to image to use for the monster.
 
+
+## imageplace
+Relative path to image to use for the monster placement (medium and massive monsters).
+
 ## name
 Display name for the monster.
 
