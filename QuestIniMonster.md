@@ -24,7 +24,7 @@ Set to true to flag this monster as unique, which provides special info text and
 Title to use for the unique monster info text, defaults to "Master {type}".  {type} can also manually to insert the monster type.
 
 ## uniquetext
-Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].  ```{var:<Var>}``` can be used to fill in a Var value.
 
 ## xposition
 Optional, if provided will highlight the horizontal position in squares.
