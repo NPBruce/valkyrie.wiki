@@ -12,7 +12,7 @@ Section types:
 
 [[Token|QuestIniToken]]
 
-[[Monster|QuestIniMonster]]
+[[Spawn|QuestIniSpawn]]
 
 [[MPlace|QuestIniMPlace]]
 
