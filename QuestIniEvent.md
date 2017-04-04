@@ -50,6 +50,9 @@ An optional space separated list of names of tokens, tiles and doors.  These wil
 ## trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
+## audio
+Name of audio content to play when this event occurs, or relative path to an ogg file to play.
+
 ## conditions
 An optional space separated list of event conditions which must be met for this event to trigger.  Each condition is a comma separated list of:
 
