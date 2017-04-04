@@ -14,4 +14,6 @@ Can be D2E or MoM.
 A space separated list of expansion pack IDs.  If these are not selected this quest will not be available.
 perils are only trigged once, even if the threat passes this level more than once.
 
+NOTE: For Mansions of Madness do not use RN or SM, use MoM1E/CotW/FA instead.
+
 Back to [[QuestIniDetails]].
