@@ -18,6 +18,8 @@ Text to display for monster info.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
+```{var:<Var>}``` can be used to fill in a Var value.
+
 ## activation
 A space separated list of monster activations, can include standard and custom activations.
 
