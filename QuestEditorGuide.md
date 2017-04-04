@@ -20,7 +20,7 @@
 
 [[QuestEditorGuideItem]]
 
-[[QuestEditorGuideUniqueMonster]]
+[[QuestEditorGuideCustomMonster]]
 
 [[QuestEditorGuideActivation]]
 
