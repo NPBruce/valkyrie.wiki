@@ -10,7 +10,7 @@
 
 [[QuestEditorGuideToken]]
 
-[[QuestEditorGuideMonster]]
+[[QuestEditorGuideSpawn]]
 
 [[QuestEditorGuideMPlace]]
 
