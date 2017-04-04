@@ -5,7 +5,10 @@ A monster spawn event.  This is a special event that will also add a monster to 
 The monster type.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).
 
 ## traits
-A space separated list of traits to fetch a random monster by.  If no specific monster types match then a monster type will be chosen randomly that matches all of the provided traits.  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
+A space separated list of traits to fetch a random monster by.  A monster type will be chosen randomly that matches all of the provided traits (not required if list is empty).  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
+
+## traitpool
+A space separated list of traits to fetch a random monster by.  A monster type will be chosen randomly that matches one of the provided traits (not required if list is empty).  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
 
 ## placement2
 A space separated list of MPlace sections.  If this is provided and 2 heroes are playing then the location for the Monster section will not get a marker (the camera will still move there) and instead each of the MPlate monsters locations will be shown.  This is for use with grouped monsters, MoM monsters should have indivitual Monster events.
