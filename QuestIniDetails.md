@@ -18,7 +18,7 @@ Section types:
 
 [[Door|QuestIniDoor]]
 
-[[UniqueMonster|QuestIniCustomMonster]]
+[[CustomMonster|QuestIniCustomMonster]]
 
 [[Activation|QuestIniActivation]]
 
