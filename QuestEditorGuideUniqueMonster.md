@@ -31,5 +31,11 @@ List of traits that selected monster has, if empty will inherit from base.
 ## Health
 Monster health, number is added to the number of investigators (Reset to use base).  
 
+## Image
+Relative path to an image file (png or jpg) to display as this monster's image.
+
+## Place Img
+Relative path to an image file (png or jpg) to display when placing this monster (medium and massive monsters).
+
 ## Back
 Return to last selected component.
