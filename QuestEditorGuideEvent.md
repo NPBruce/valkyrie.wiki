@@ -45,6 +45,9 @@ Content of the event to be displayed
 
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
+## Audio
+An audio content or quest ogg file to play when this event occurs.
+
 ## Selection
 
 Optional event that had hero selection, these heroes will be highlighted.
