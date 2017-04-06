@@ -2,7 +2,7 @@
 A monster spawn event.  This is a special event that will also add a monster to the monster list.
 
 ## monster
-The monster type or another Spawn component.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).
+The monster type or another Spawn component.  This can be a space separated list, in which case the first that is available will be used (so that expansion monsters can be listed first).  If traits or traitpool is used this list is an exclusion list and none of these will be available in the pool.
 
 ## traits
 A space separated list of traits to fetch a random monster by.  A monster type will be chosen randomly that matches all of the provided traits (not required if list is empty).  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
