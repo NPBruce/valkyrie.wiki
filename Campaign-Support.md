@@ -85,5 +85,5 @@ Alternative: Change the map to another image
 ## City D2E style
 Change the background image to a city and raise a shop with a number of items with no traits with $nofame set to 1 and #fame set to the act.  Reroll each time.
 
-# City RtL style
+## City RtL style
 Change the background image to a city and have an event with a number of city options.  One of them raises a shop with a number of items of different traits (weapon, armour, etc).  Reroll shop after leaving city.
