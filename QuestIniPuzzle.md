@@ -11,7 +11,7 @@ The skill icon to display (see [[SpecialSymbols]]).
 
 ## puzzlelevel
 Puzzle difficulty level (default 4):
-* slide: Minimum moves required to solve puzzle
+* slide: Minimum moves required to solve puzzle (if not available, the closest easier puzzle will be picked)
 * image: Number of horizontal puzzle pieces
 * code: Length of code
 
