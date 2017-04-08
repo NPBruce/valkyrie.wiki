@@ -45,7 +45,9 @@ Can be set to true to trigger a highlight on the target location, defaults to fa
 An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.  Items already added will not be affected.
 
 ## remove
-An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.
+An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.  If a Spawn component is removed then all monsters of that type which are present will be removed (even if they weren't from that spawn event) and the defeated trigger will not occur.
+
+If #boardcomponents is used all tokens doors and tiles will be removed.  If #monsters is used all monsters will be removed (without causing the defeated triggers).
 
 ## trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
