@@ -1,10 +1,6 @@
-Platform (editor/player, macos/windows)
+Construct(gameType, editor/player, macos/windows)
 
-Debug output
-
-Construct(type)
-
+bool Inspect(out log)
 bool NeedImport()
 bool ImportAvailable()
-Import()
-
+bool Import(out log)
