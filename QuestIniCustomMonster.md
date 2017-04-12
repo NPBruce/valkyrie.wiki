@@ -23,4 +23,11 @@ Text to display for monster info.
 ## activation
 A space separated list of monster activations, can include standard and custom activations.
 
+## health
+Amount of health the monster has.
+
+## healthperhero
+
+Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
+
 Back to [[QuestIniDetails]].
