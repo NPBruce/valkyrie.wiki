@@ -35,7 +35,7 @@ Apply this much bonus health.
 
 ## healthperhero
 
-If a monster is unique multiply this by the number of heroes and add the health value as bonus health.  These values are floats and the final value is rounded to the nearest int.
+Multiply this by the number of heroes and add the health value as bonus health.  These values are floats and the final value is rounded to the nearest int.
 
 ## xposition
 Optional, if provided will highlight the horizontal position in squares.
