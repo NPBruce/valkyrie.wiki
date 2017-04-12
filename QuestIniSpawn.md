@@ -29,6 +29,14 @@ Title to use for the unique monster info text, defaults to "Master {type}".  {ty
 ## uniquetext
 Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].  ```{var:<Var>}``` can be used to fill in a Var value.
 
+## health
+
+If a monster is unique apply this much bonus health.
+
+## healthperhero
+
+If a monster is unique multiply this by the number of heroes and add the health value as bonus health.  These values are floats and the final value is rounded to the nearest int.
+
 ## xposition
 Optional, if provided will highlight the horizontal position in squares.
 
