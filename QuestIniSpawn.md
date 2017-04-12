@@ -31,7 +31,7 @@ Text to use for the unique monster info.  [[This|https://docs.unity3d.com/Manual
 
 ## health
 
-If a monster is unique apply this much bonus health.
+Apply this much bonus health.
 
 ## healthperhero
 
