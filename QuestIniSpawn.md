@@ -63,6 +63,9 @@ See [[Event|QuestIniEvent]].
 ## event\<num\>
 See [[Event|QuestIniEvent]].
 
+## buttoncolor\<num\>
+See [[Event|QuestIniEvent]].
+
 ## quota
 See [[Event|QuestIniEvent]].
 
