@@ -28,6 +28,9 @@ See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the li
 ## event\<num\>
 See [[Event|QuestIniEvent]].
 
+## buttoncolor\<num\>
+See [[Event|QuestIniEvent]].
+
 ## quota
 See [[Event|QuestIniEvent]].
 
