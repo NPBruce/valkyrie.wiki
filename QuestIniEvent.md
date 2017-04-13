@@ -26,6 +26,9 @@ button text to display for the event.  button1 is the first button in the list. 
 ## event\<num\>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
+## buttoncolor\<num\>
+The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
+
 ## quota
 An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
 
