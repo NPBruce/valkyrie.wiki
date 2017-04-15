@@ -90,12 +90,12 @@ Create Two Rooms, an Explore token and a Monster
 * Select '+' after 'Add Components:' and select TileSecond
 * Select '+' after 'Remove Components:' and select TokenExplore
 
-## Create Monster
+## Create Spawn
 * Select 'Event' at the top left to access to component selection screen
-* Select 'Monster' to select a Monster
-* Select '{NEW:Monster}' To create a new Monster
+* Select 'Spawn' to select a Monster
+* Select '{NEW:Spawn}' To create a new Monster
 
-## Configure Monster
+## Configure Spawn
 * Select 'E' to rename to "Cultist"
 * Select '~' and position on a space of the second tile
 * Select 'Unused' until 'Highlight' is displayed
@@ -104,10 +104,10 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Event'
     * In 'Dialog' Enter "Place a Cultist on the indicated space."
 
-## Tigger MonsterCultist from EventPlaceTile
+## Tigger SpawnCultist from EventPlaceTile
 * Select "EventPlaceTile"
 * Select 'Next Events'
-    * Press '+' on the left under 'Confirm' and select "MonsterCultist"
+    * Press '+' on the left under 'Confirm' and select "SpawnCultist"
 
 ## Tigger EventPlaceTile from TokenExplore
 * Select "TokenExplore"
