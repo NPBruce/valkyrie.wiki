@@ -22,6 +22,11 @@ For MacOS Gatekeeper must be disabled:
 1. Press the Control key and click the app icon, then choose Open from the shortcut menu.
 1. Click Open.
 
+For Linux there is no automatic import either:
+
+1. Copy content/\<type\>/ffg from another imported installation or
+1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data
+
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.
 
 # See Also
