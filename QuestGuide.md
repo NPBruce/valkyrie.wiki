@@ -20,7 +20,7 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 [[Publishing|QuestPublish]]
 
-[[Updating Quests and Scenarios to 0.8.0|0708Update]]
+[[Updating Quest Format||QuestFormat]]
 
 # Help
 
