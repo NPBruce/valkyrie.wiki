@@ -2,6 +2,8 @@
 Used from 0.8.8
 * Button colors can now be specified (no longer automatic for pass/fail)
 * Writable Valkyrie vars now start with '$'
+* Added uniquehealth and uniquehealthhero to Spawn
+* Added health and healthperhero to CustomMonster
 
 # Format 2
 Used from 0.8.2 to 0.8.7
