@@ -4,9 +4,10 @@ Used from 0.8.8
 * Writable Valkyrie vars now start with '$'
 * Added uniquehealth and uniquehealthhero to Spawn
 * Added health and healthperhero to CustomMonster
+* All user facing text is now in Localization.txt
 
 # Format 2
-Used from 0.8.2 to 0.8.7
+Used from 0.8.2 to 0.8.7.  Cannot be openned by 1.1.0 or newer.
 * Audio support added
 * Rename 'Monster' to 'Spawn'
 * Rename 'UniqueMonster' to 'CustomMonster'
@@ -14,7 +15,7 @@ Used from 0.8.2 to 0.8.7
 * Add traitpool to spawn
 
 # Format 1
-Used from 0.7.0 to 0.8.1
+Used from 0.7.0 to 0.8.1.  Cannot be openned by 1.1.0 or newer.
 
 # Format 0
-Used prior to 0.7.0, obsolete.  Cannot be opened by 0.8.8 or newer.
+Used prior to 0.7.0, obsolete.  Cannot be openned by 0.8.8 or newer.
