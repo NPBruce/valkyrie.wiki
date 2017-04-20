@@ -9,6 +9,9 @@ Optional, if provided will move the camera to the horizontal position in squares
 ## yposition
 Optional, if provided will move the camera to the vertical position in squares.
 
+## display
+Boolean to indicate if the event is displayed or automatically confirmed as if button1 was pressed, defaults to true.
+
 ## text
 The text to be displayed when this event is triggered.
 
