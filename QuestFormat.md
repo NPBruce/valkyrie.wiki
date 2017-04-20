@@ -4,6 +4,7 @@ Used from 0.8.8
 * Writable Valkyrie vars now start with '$'
 * Added uniquehealth and uniquehealthhero to Spawn
 * Added health and healthperhero to CustomMonster
+* Added buttons and display to event (and event like components)
 * All user facing text is now in Localization.txt
 
 # Format 2
