@@ -54,6 +54,9 @@ The text to be displayed when this event is triggered.
 
 If text is empty the event will complete silently without raising a dialog box.
 
+## display
+See [[Event|QuestIniEvent]].
+
 ## event
 See [[Event|QuestIniEvent]].
 
