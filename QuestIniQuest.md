@@ -1,6 +1,8 @@
 # Quest
 The Quest section defines general quest information. Must exist in quest.ini.
 
+[[QuestIniQuest09]
+
 ## name
 Name of the quest.
 
