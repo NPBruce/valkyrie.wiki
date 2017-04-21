@@ -3,19 +3,69 @@ Information on a door that exists on the map.  Note that MoM explore tokens are 
 
 If a door has no nextevents that are not blocked by tags then the confirm button will not be displayed.
 
-## rotation
+## Functional
+### rotation
 Rotation in degrees of the door (0 Degrees is vertical and the default).  Rotates around the square position.
 
-## color
+### color
 Doors can optionally be set to a color using #RRGGBB hexadecimal notation or by standard html color names.  Default is white.
 
-## xposition
+### xposition
 The horizontal position of the square to the left of the door.
 
-## yposition
+### yposition
 The vertical position of the square below the door.
 
-## text
+### display
+See [[Event|QuestIniEvent]].
+
+### buttons
+The number of buttons to display (excluding cancel button).
+
+### event\<num\>
+See [[Event|QuestIniEvent]].
+
+### buttoncolor\<num\>
+See [[Event|QuestIniEvent]].
+
+### quota
+See [[Event|QuestIniEvent]].
+
+### maxhero
+See [[Event|QuestIniEvent]].
+
+### minhero
+See [[Event|QuestIniEvent]].
+
+### hero
+See [[Event|QuestIniEvent]].
+
+### add
+See [[Event|QuestIniEvent]].
+
+### remove
+See [[Event|QuestIniEvent]].
+
+### trigger
+See [[Event|QuestIniEvent]].
+
+### conditions
+See [[Event|QuestIniEvent]]..
+
+### operations
+See [[Event|QuestIniEvent]].
+
+### randomevents
+See [[Event|QuestIniEvent]].
+
+### mincam
+See [[Event|QuestIniEvent]].
+
+### maxcam
+See [[Event|QuestIniEvent]].
+
+## Text
+### \<sectionname\>.text
 The text to be displayed when this door is selected.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the door is selected.
@@ -24,52 +74,7 @@ The text to be displayed when this door is selected.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
-## display
-See [[Event|QuestIniEvent]].
-
-## button\<num\>
+### \<sectionname\>.button\<num\>
 See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
-
-## event\<num\>
-See [[Event|QuestIniEvent]].
-
-## buttoncolor\<num\>
-See [[Event|QuestIniEvent]].
-
-## quota
-See [[Event|QuestIniEvent]].
-
-## maxhero
-See [[Event|QuestIniEvent]].
-
-## minhero
-See [[Event|QuestIniEvent]].
-
-## hero
-See [[Event|QuestIniEvent]].
-
-## add
-See [[Event|QuestIniEvent]].
-
-## remove
-See [[Event|QuestIniEvent]].
-
-## trigger
-See [[Event|QuestIniEvent]].
-
-## conditions
-See [[Event|QuestIniEvent]]..
-
-## operations
-See [[Event|QuestIniEvent]].
-
-## randomevents
-See [[Event|QuestIniEvent]].
-
-## mincam
-See [[Event|QuestIniEvent]].
-
-## maxcam
-See [[Event|QuestIniEvent]].
 
 Back to [[QuestIniDetails]].
