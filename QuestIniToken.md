@@ -17,7 +17,7 @@ The rotation of the token in degrees.
 ### display
 See [[Event|QuestIniEvent]].
 
-## buttons
+### buttons
 The number of buttons to display (excluding cancel button).
 
 ### event\<num\>
