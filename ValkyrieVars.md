@@ -13,52 +13,52 @@
     * 1: Content pack is enabled
 
 # Used by Perils (D2E)
-* perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
-* perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
-* perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
+* $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
+* $perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
+* $perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
 
 # Used by Mythos events (MoM)
 Level (all have one of these):
-* mythosHelp - Events that help investigators (may have side effects)
-* mythosFlavor - Events that do not have any game effect
-* mythosMinor - Events that do not have a large impact
-* mythosMajor - Events that have a large impact
-* mythosDeadly - Events that will mess you up
+* $mythosHelp - Events that help investigators (may have side effects)
+* $mythosFlavor - Events that do not have any game effect
+* $mythosMinor - Events that do not have a large impact
+* $mythosMajor - Events that have a large impact
+* $mythosDeadly - Events that will mess you up
 
 Some may also have:
-* mythosIndoors - Events that affect investigators indoors
-* mythosOutdoors - Events that affect investigators outdoors
+* $mythosIndoors - Events that affect investigators indoors
+* $mythosOutdoors - Events that affect investigators outdoors
 
 Some happen in locations:
-* mythosStreetCorner
-* mythosAlleyCorner
-* mythosAlley
-* mythosStreet
-* mythosHall
-* mythosLibrary
-* mythosKitchen
-* mythosBallroom
-* mythosCrypt
-* mythosGraveyard
-* mythosMorgue
-* mythosBeach
-* mythosDock
-* mythosPier
-* mythosBathroom
-* mythosOffice
-* mythosStudy
-* mythosTownSquare
-* mythosLounge
-* mythosStairs
-* mythosRiver
-* mythosDiningRoom
-* mythosBedroom
-* mythosStorageRoom
-* mythosHallStairs
-* mythosAtticStorage
+* $mythosStreetCorner
+* $mythosAlleyCorner
+* $mythosAlley
+* $mythosStreet
+* $mythosHall
+* $mythosLibrary
+* $mythosKitchen
+* $mythosBallroom
+* $mythosCrypt
+* $mythosGraveyard
+* $mythosMorgue
+* $mythosBeach
+* $mythosDock
+* $mythosPier
+* $mythosBathroom
+* $mythosOffice
+* $mythosStudy
+* $mythosTownSquare
+* $mythosLounge
+* $mythosStairs
+* $mythosRiver
+* $mythosDiningRoom
+* $mythosBedroom
+* $mythosStorageRoom
+* $mythosHallStairs
+* $mythosAtticStorage
 
 Some have other specifics:
 * #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
-* mythosDarkness - Events that happen to investigators in darkness
-* mythosDiscardItem - Events that may cause investigators to discard an item
-* mythosKey - Events that affect investigators with a key
+* $mythosDarkness - Events that happen to investigators in darkness
+* $mythosDiscardItem - Events that may cause investigators to discard an item
+* $mythosKey - Events that affect investigators with a key
