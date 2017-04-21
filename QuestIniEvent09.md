@@ -13,6 +13,9 @@ Optional, if provided will move the camera to the vertical position in squares.
 ### display
 Boolean to indicate if the event is displayed or automatically confirmed as if button1 was pressed, defaults to true.
 
+## buttons
+The number of buttons to display.
+
 ### event\<num\>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
