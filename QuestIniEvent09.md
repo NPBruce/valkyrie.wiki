@@ -13,7 +13,7 @@ Optional, if provided will move the camera to the vertical position in squares.
 ### display
 Boolean to indicate if the event is displayed or automatically confirmed as if button1 was pressed, defaults to true.
 
-## buttons
+### buttons
 The number of buttons to display.
 
 ### event\<num\>
