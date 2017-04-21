@@ -1,3 +1,5 @@
+As a general rule quests and scanarios can be openned and resaved to update format automatically.  This page exists for developers who want to understand the changes and/or update manually (not recommended).
+
 # Format 3
 Used from 0.8.8
 * Button colors can now be specified (no longer automatic for pass/fail)
