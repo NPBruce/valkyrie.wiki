@@ -2,18 +2,99 @@
 Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
 
 EventEnd is a special event name, any event starting with this text will cause the quest to end on completion.
-[[QuestIniEvent09]]
 
-## xposition
+## Functional
+### xposition
 Optional, if provided will move the camera to the horizontal position in squares.
 
-## yposition
+### yposition
 Optional, if provided will move the camera to the vertical position in squares.
 
-## display
+### display
 Boolean to indicate if the event is displayed or automatically confirmed as if button1 was pressed, defaults to true.
 
-## text
+### buttons
+The number of buttons to display.
+
+### event\<num\>
+A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
+
+### buttoncolor\<num\>
+The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
+
+### quota
+An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
+
+### maxhero
+Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
+
+### minhero
+The minimum number of Heroes required to be selected during this event.
+
+### hero
+Optional event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.
+
+### highlight
+Can be set to true to trigger a highlight on the target location, defaults to false.
+
+### add
+An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.  Items already added will not be affected.
+
+### remove
+An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.  If a Spawn component is removed then all monsters of that type which are present will be removed (even if they weren't from that spawn event) and the defeated trigger will not occur.
+
+If #boardcomponents is used all tokens doors and tiles will be removed.  If #monsters is used all monsters will be removed (without causing the defeated triggers).
+
+### trigger
+An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
+
+### audio
+Name of audio content to play when this event occurs, or relative path to an ogg file to play.
+
+### conditions
+An optional space separated list of event conditions which must be met for this event to trigger.  Each condition is a comma separated list of:
+
+#### Var
+Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+
+#### Operator
+* "==" Var and Value match
+* "!=" Var and Value do not match
+* ">=" Var greater than or equal to Value
+* "<=" Var smaller than or equal to Value
+* ">" Var greater than Value
+* "<" Var smaller than Value
+
+#### Value
+Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
+
+### operations
+An optional space separated list of operations that will occur when this event triggers.  Operations are performed in list order.  Each operation is a comma separated list of:
+
+#### Var
+Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+
+#### Operator
+* "=" Set var
+* "-" Subtract Value from Var
+* "+" Add Value to Var
+* "*" Multiply Var by Value
+* "/" Divide Var by Value
+
+#### Value
+Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
+
+### randomevents
+If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
+
+### mincam
+If set true the position of this event will be used to set a minimum (bottom/left) camera limit.
+
+### maxcam
+If set true the position of this event will be used to set a maximum (top/right) camera limit.
+
+## Text
+### \<sectionname\>.text
 The text to be displayed when this event is triggered.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  If the event is called multiple times the name may change.
@@ -22,86 +103,7 @@ The text to be displayed when this event is triggered.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
-If text is empty the event will complete silently without raising a dialog box.
-
-## button\<num\>
+### <sectionname\>.button\<num\>
 button text to display for the event.  button1 is the first button in the list.  If one or more buttons do not fit in the standard size button size is increased and buttons are moved to the centre.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.  ```{var:<Var>}``` can be used to fill in a Var value.
-
-## event\<num\>
-A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
-
-## buttoncolor\<num\>
-The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
-
-## quota
-An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
-
-## maxhero
-Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
-
-## minhero
-The minimum number of Heroes required to be selected during this event.
-
-## hero
-Optional event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.
-
-## highlight
-Can be set to true to trigger a highlight on the target location, defaults to false.
-
-## add
-An optional space separated list of names of tokens, tiles and doors.  These will be added to the map at the start of the event.  Items already added will not be affected.
-
-## remove
-An optional space separated list of names of tokens, tiles and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.  If a Spawn component is removed then all monsters of that type which are present will be removed (even if they weren't from that spawn event) and the defeated trigger will not occur.
-
-If #boardcomponents is used all tokens doors and tiles will be removed.  If #monsters is used all monsters will be removed (without causing the defeated triggers).
-
-## trigger
-An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
-
-## audio
-Name of audio content to play when this event occurs, or relative path to an ogg file to play.
-
-## conditions
-An optional space separated list of event conditions which must be met for this event to trigger.  Each condition is a comma separated list of:
-
-### Var
-Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
-
-### Operator
-* "==" Var and Value match
-* "!=" Var and Value do not match
-* ">=" Var greater than or equal to Value
-* "<=" Var smaller than or equal to Value
-* ">" Var greater than Value
-* "<" Var smaller than Value
-
-### Value
-Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
-
-## operations
-An optional space separated list of operations that will occur when this event triggers.  Operations are performed in list order.  Each operation is a comma separated list of:
-
-### Var
-Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
-
-### Operator
-* "=" Set var
-* "-" Subtract Value from Var
-* "+" Add Value to Var
-* "*" Multiply Var by Value
-* "/" Divide Var by Value
-
-### Value
-Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
-
-## randomevents
-If set to true will randomly pick a non disabled event to trigger from the appropriate list rather than triggering the first available.
-
-## mincam
-If set true the position of this event will be used to set a minimum (bottom/left) camera limit.
-
-## maxcam
-If set true the position of this event will be used to set a maximum (top/right) camera limit.
 
 Back to [[QuestIniDetails]].
