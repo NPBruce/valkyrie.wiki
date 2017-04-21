@@ -5,8 +5,13 @@ Users can create a pull request to add their quest, or send it to a developer to
 
 Once added, the build script is used to create a valkyrie package of the quest and add the package to the online store here:
 
-https://github.com/NPBruce/valkyrie-store
+https://github.com/NPBruce/valkyrie-store/tree/master
 
-This repository is used by Valyrie itself.  It only has a master branch and is not to be forked or branched.
+This repository is used by Valyrie itself.
+
+For prerelease builds Valkyrie uses this instead:
+https://github.com/NPBruce/valkyrie-store/tree/development
+
+This allows for new formats to be tested prior to release.
 
 Back: [[QuestGuide]]
