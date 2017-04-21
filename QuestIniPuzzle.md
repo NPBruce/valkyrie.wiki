@@ -1,30 +1,26 @@
 # Puzzle\<name\>
 A puzzle event displays a puzzle to be solved.  The puzzle can be closed and puzzle state will be saved, calling the event again will reopen the puzzle.  Once completed additional events can be triggered.
 
-## class
+## Functional
+### class
 The type of puzzle.  Options are "slide", "image" and "code".
 
-## image
+### image
+Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
-## skill
+### skill
 The skill icon to display (see [[SpecialSymbols]]).
 
-## puzzlelevel
+### puzzlelevel
 Puzzle difficulty level (default 4):
 * slide: Minimum moves required to solve puzzle (if not available, the closest easier puzzle will be picked)
 * image: Number of horizontal puzzle pieces
 * code: Length of code
 
-## puzzlealtlevel
+### puzzlealtlevel
 Secondary puzzle difficulty level (default 3):
 * image: Number of vertical puzzle pieces
 * code: Number of symbols
-
-## image
-Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
-
-## button1
-button text to for completing the puzzle.
 
 ## event1
 A space separated list of events to call when the puzzle is completed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
@@ -61,5 +57,9 @@ See [[Event|QuestIniEvent]].
 
 ## maxcam
 See [[Event|QuestIniEvent]].
+
+## Text
+### \<sectionname\>.button1
+button text to for completing the puzzle.
 
 Back to [[QuestIniDetails]].
