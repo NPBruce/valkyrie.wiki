@@ -14,6 +14,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 * Added health and healthperhero to CustomMonster
 * Added buttons and display to event (and event like components)
 * All user facing text is now in Localization.txt
+* Rename 'Item' to 'StartingItem'
 
 # Format 2
 * Audio support added
