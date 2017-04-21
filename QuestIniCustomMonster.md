@@ -1,33 +1,33 @@
 # UniqueCustom\<name\>
 
-## base
+## Functional
+### base
 This is the monster type to use for all information not provided in the quest.
 
-## image
+### image
 Relative path to image to use for the monster.
 
-
-## imageplace
+### imageplace
 Relative path to image to use for the monster placement (medium and massive monsters).
 
-## name
+### activation
+A space separated list of monster activations, can include standard and custom activations.
+
+### health
+Amount of health the monster has.
+
+### healthperhero
+Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
+
+## Text
+### \<sectionname\>.name
 Display name for the monster.
 
-## info
+### \<sectionname\>.info
 Text to display for monster info.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
-
-## activation
-A space separated list of monster activations, can include standard and custom activations.
-
-## health
-Amount of health the monster has.
-
-## healthperhero
-
-Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
 
 Back to [[QuestIniDetails]].
