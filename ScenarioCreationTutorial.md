@@ -51,8 +51,8 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Trigger' and select 'EventStart'
 * Select '+' after 'Add Components:' and select TileEntry
 * Select 'Vars'
-    * Select '+' next to 'Assign:' and select '{NEW}' then enter "mythosFlavor"
-    * Select '=' next to and set to '1' next to 'mythosFlavor'
+    * Select '+' next to 'Assign:' and select '$mythosFlavor'
+    * Select '=' next to and set to '1' next to '$mythosFlavor'
 
 ## Create Add Token Event
 * Select 'Event' at the top left to access to component selection screen
