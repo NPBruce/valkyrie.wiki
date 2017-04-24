@@ -47,7 +47,6 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'E' to rename to "Start"
 * Select 'Unused' to set to 'Camera'
 * Select '`' and position event in the middle of the entry tile
-* Select 'Unused' until 'Camera' is displayed
 * In 'Dialog' Enter "Place the entry tile."
 * Select 'Trigger' and select 'EventStart'
 * Select '+' after 'Add Components:' and select TileEntry
