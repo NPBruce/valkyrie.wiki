@@ -9,7 +9,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Add a Tile
 * Select 'Quest' at the top left to access to component selection screen
 * Select 'Tile' to select a Tile
-* Select '{NEW:Tile}' To create a new Tile
+* Select '{New Tile}' To create a new Tile
 
 ## Configure Entry Tile
 * Select 'E' after "Tile0" and name the tile "Entry" (will show as "TileEntry")
@@ -18,7 +18,7 @@ Create Two Rooms, an Explore token and a Monster
 
 ## Add a Second tile
 * Select 'Entry' at the top left to access tile selection screen
-* Select '{NEW:Tile}' To create a new Tile
+* Select '{New Tile}' To create a new Tile
 
 ## Configure Second Tile
 * Select 'E' after "Tile0" and name the tile "Second" (will show as "TileSecond")
@@ -29,7 +29,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Add an Explore Token
 * Select 'Tile' at the top left to access to component selection screen
 * Select 'Token' to select a Token
-* Select '{NEW:Token}' To create a new Token
+* Select '{New Token}' to create a new Token
 
 ## Configure Explore Token
 * Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
@@ -41,7 +41,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create the First Event
 * Select 'Token' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Token
+* Select '{New Event}' To create a new Token
 
 ## Configure the First Event
 * Select 'E' to rename to "Start"
@@ -57,7 +57,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create Add Token Event
 * Select 'Event' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
+* Select '{New Event}' To create a new Event
 
 ## Configure Add Token Event
 * Select 'E' to rename to "AddToken"
@@ -69,7 +69,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create Investigators Event
 * Select 'Event' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
+* Select '{New Event}' To create a new Event
 
 ## Configure Investigators Event
 * Select 'E' to rename to "Investigators"
@@ -80,7 +80,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create Place Tile Event
 * Select 'Event' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
+* Select '{New Event}' To create a new Event
 
 ## Configure Place Tile Event
 * Select 'E' to rename to "PlaceTile"
@@ -93,7 +93,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create Spawn
 * Select 'Event' at the top left to access to component selection screen
 * Select 'Spawn' to select a Monster
-* Select '{NEW:Spawn}' To create a new Monster
+* Select '{New Spawn}' To create a new Monster
 
 ## Configure Spawn
 * Select 'E' to rename to "Cultist"
