@@ -4,7 +4,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create a New Scenario
 * On the main menu select 'Scenario Editor'
 * Select 'New'
-* Select the 'EditorScenario<num>' entry which is added
+* Select the 'Scenario \<num\>' entry which is added
 
 ## Add a Tile
 * Select 'Quest' at the top left to access to component selection screen
