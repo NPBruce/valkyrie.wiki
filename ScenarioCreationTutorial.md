@@ -104,19 +104,19 @@ Create Two Rooms, an Explore token and a Monster
 * Select 'Event'
     * In 'Dialog' Enter "Place a Cultist on the indicated space."
 
-## Tigger SpawnCultist from EventPlaceTile
+## Trigger SpawnCultist from EventPlaceTile
 * Select "EventPlaceTile"
 * Select 'Next Events'
     * Press '+' on the left under 'Confirm' and select "SpawnCultist"
 
-## Tigger EventPlaceTile from TokenExplore
+## Trigger EventPlaceTile from TokenExplore
 * Select "TokenExplore"
 * Select 'Event'
     * Select 'Next Events'
         * Select 'Confirm' and enter "{action} Explore"
         * Press '+' on the left under '{action} Explore' and select "EventPlaceTile"
 
-## Tigger EventInvestigators from EventAddToken
+## Trigger EventInvestigators from EventAddToken
 * Select "EventAddToken"
 * Select 'Next Events'
     * Press '+' on the left under 'Confirm' and select "EventInvestigators"
