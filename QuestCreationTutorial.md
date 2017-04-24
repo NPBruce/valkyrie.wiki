@@ -9,7 +9,7 @@ Create Two Rooms, a Door and a Monster Group
 ## Add a Tile
 * Select 'Quest' at the top left to access to component selection screen
 * Select 'Tile' to select a Tile
-* Select '{NEW:Tile}' To create a new Tile
+* Select '{New Tile}' To create a new Tile
 
 ## Configure Entry Tile
 * Select 'E' after "Tile0" and name the tile "Entry" (will show as "TileEntry")
@@ -18,7 +18,7 @@ Create Two Rooms, a Door and a Monster Group
 
 ## Add a Second tile
 * Select 'Entry' at the top left to access tile selection screen
-* Select '{NEW:Tile}' To create a new Tile
+* Select '{New Tile}' To create a new Tile
 
 ## Configure Second Tile
 * Select 'E' after "Tile0" and name the tile "Second" (will show as "TileSecond")
@@ -26,10 +26,10 @@ Create Two Rooms, a Door and a Monster Group
 * Select Rotation to rotate tile
 * Select '><' button then select a place on the board to locate
 
-## Add an Explore Token
+## Add a Door
 * Select 'Tile' at the top left to access to component selection screen
-* Select 'Token' to select a Token
-* Select '{NEW:Token}' To create a new Token
+* Select 'Door' to select a Door
+* Select '{New Door} to create a new Door
 
 ## Configure Explore Token
 * Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
