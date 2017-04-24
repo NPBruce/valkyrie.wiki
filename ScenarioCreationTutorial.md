@@ -32,7 +32,7 @@ Create Two Rooms, an Explore token and a Monster
 * Select '{New Token}' to create a new Token
 
 ## Configure Explore Token
-* Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
+* Select 'E' after "Token0" and name the token "Explore" (will show as "TokenExplore")
 * Select the "TokenSearch" button and pick "TokenExplore" from the list
 * Select '><' button then select a place on the board between the two tiles
 * Select 'Event' to go to the event configuration screen
