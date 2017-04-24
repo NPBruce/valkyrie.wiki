@@ -31,100 +31,79 @@ Create Two Rooms, a Door and a Monster Group
 * Select 'Door' to select a Door
 * Select '{New Door} to create a new Door
 
-## Configure Explore Token
-* Select 'E' after "Token0" and name the tile "Explore" (will show as "TokenExplore")
-* Select the "TokenSearch" button and pick "TokenExplore" from the list
-* Select '><' button then select a place on the board between the two tiles
+## Configure Door
+* Select 'E' after "Door0" and name the door "Entry" (will show as "DoorEntry")
+* Select Rotation to rotate door
+* Select '><' button then select a place to positions the door between the two tiles
+* Select 'Colour' and pick a colour for the door
 * Select 'Event' to go to the event configuration screen
-    * Under 'Dialog:' enter "Explore the next room."
+    * Under 'Dialog:' enter "This is a door."
 
 ## Create the First Event
-* Select 'Token' at the top left to access to component selection screen
+* Select 'Door' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Token
+* Select '{New Event}' To create a new Event
 
 ## Configure the First Event
 * Select 'E' to rename to "Start"
+* Select 'Unused' to set to 'Camera'
 * Select '`' and position event in the middle of the entry tile
-* Select 'Unused' until 'Camera' is displayed
-* In 'Dialog' Enter "Place the entry tile."
+* In 'Dialog' Enter "Place the entry tile and door."
 * Select 'Trigger' and select 'EventStart'
 * Select '+' after 'Add Components:' and select TileEntry
-* Select 'Vars'
-    * Select '+' next to 'Assign:' and select '$mythosFlavor'
-    * Select '=' next to and set to '1' next to '$mythosFlavor'
+* Select '+' after 'Add Components:' and select DoorEntry
 
-## Create Add Token Event
-* Select 'Event' at the top left to access to component selection screen
-* Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
+## Create Heroes Event
+* Select 'Start' at the top of the screen to select an Event
+* Select '{New Event}' To create a new Event
 
-## Configure Add Token Event
-* Select 'E' to rename to "AddToken"
-* Select '><' and position event on the Explore token
-* Select 'Unused' until 'Camera' is displayed
-* In 'Dialog' Enter "Place the an explore token."
-* Select '+' after 'Add Components:' and select TokenExplore
-
-## Create Investigators Event
-* Select 'Event' at the top left to access to component selection screen
-* Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
-
-## Configure Investigators Event
-* Select 'E' to rename to "Investigators"
-* Select '~' and position event on the starting space
+## Configure Heroes Event
+* Select 'E' to rename to "Heroes"
 * Select 'Unused' until 'Highlight' is displayed
-* In 'Dialog' Enter "Place investigators in the indicated space."
+* Select '><' and position event on the starting space
+* In 'Dialog' Enter "Place Heroes adjacent to the indicated space."
 
 ## Create Place Tile Event
-* Select 'Event' at the top left to access to component selection screen
-* Select 'Event' to select an Event
-* Select '{NEW:Event}' To create a new Event
+* Select 'Heroes' at the top of the screen to select an Event
+* Select '{New Event}' To create a new Event
 
 ## Configure Place Tile Event
 * Select 'E' to rename to "PlaceTile"
-* Select '~' and position event on the centre of the second tile
 * Select 'Unused' until 'Camera' is displayed
+* Select '~' and position event on the centre of the second tile
 * In 'Dialog' Enter "Place the second tile."
 * Select '+' after 'Add Components:' and select TileSecond
-* Select '+' after 'Remove Components:' and select TokenExplore
+* Select '+' after 'Remove Components:' and select DoorEntry
 
 ## Create Spawn
 * Select 'Event' at the top left to access to component selection screen
-* Select 'Spawn' to select a Monster
-* Select '{NEW:Spawn}' To create a new Monster
+* Select 'Spawn' to select a Monster Spawn
+* Select '{NEW:Spawn}' To create a new Monster Spawn
 
 ## Configure Spawn
-* Select 'E' to rename to "Cultist"
-* Select '~' and position on a space of the second tile
-* Select 'Unused' until 'Highlight' is displayed
-* Select '+' after 'Types:' and select 'MonsterCultist'
-* Select '-' after any other Types listed
+* Select 'E' to rename to "Cave"
+* Select '><' and position on a space of the second tile
+* Select '+' after 'Req.' and select 'Cave'
+* Select '-' before anything listed under 'Types:'
 * Select 'Event'
-    * In 'Dialog' Enter "Place a Cultist on the indicated space."
+    * In 'Dialog' Enter "Place {type} on the indicated space."
 
 ## Tigger SpawnCultist from EventPlaceTile
 * Select "EventPlaceTile"
 * Select 'Next Events'
     * Press '+' on the left under 'Confirm' and select "SpawnCultist"
 
-## Tigger EventPlaceTile from TokenExplore
-* Select "TokenExplore"
+## Trigger EventPlaceTile from DoorEntry
+* Select "DoorEntry"
 * Select 'Event'
     * Select 'Next Events'
-        * Select 'Confirm' and enter "{action} Explore"
-        * Press '+' on the left under '{action} Explore' and select "EventPlaceTile"
+        * Select 'Continue' and enter "{action} Open"
+        * Press '+' on the left under '{action} Open' and select "EventPlaceTile"
 
-## Tigger EventInvestigators from EventAddToken
-* Select "EventAddToken"
-* Select 'Next Events'
-    * Press '+' on the left under 'Confirm' and select "EventInvestigators"
-
-## Tigger EventAddToken from EventStart
+## Trigger EventHeroes from EventStart
 * Select "EventStart"
 * Select 'Next Events'
-    * Press '+' on the left under 'Confirm' and select "EventAddToken"
+    * Press '+' on the left under 'Continue' and select "EventHeroes"
 
 ## Further work
 ### Create A Win Condition
