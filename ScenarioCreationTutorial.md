@@ -41,7 +41,7 @@ Create Two Rooms, an Explore token and a Monster
 ## Create the First Event
 * Select 'Token' at the top left to access to component selection screen
 * Select 'Event' to select an Event
-* Select '{New Event}' To create a new Token
+* Select '{New Event}' To create a new Event
 
 ## Configure the First Event
 * Select 'E' to rename to "Start"
