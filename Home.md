@@ -5,7 +5,7 @@ Valkyrie GM for Fantasy Flight Board Games
 Includes editor for user built scenarios/quests.
 
 Download here:
-https://github.com/NPBruce/valkyrie/releases
+https://github.com/NPBruce/valkyrie/releases/latest
 
 Currently supports:
 * Descent: Journeys in the Dark (Second Edition) which requires Descent: Road to Legend to be installed.
