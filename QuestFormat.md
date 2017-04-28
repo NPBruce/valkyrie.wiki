@@ -11,6 +11,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 # Format 4
 IMPORTANT: This is unstable and likely to change
 * Changed #fire var to $fire
+* Added hidden to Quest
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
