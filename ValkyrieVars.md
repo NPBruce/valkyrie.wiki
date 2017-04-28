@@ -1,5 +1,6 @@
 # Written by Valkyrie
 * #rand\<number\>: A random integer from 1 to \<number\> inclusive, which is calculated each time it is used
+* #round: The round number
 * #monsters: Number of Monsters present
 * #heroes: Number of  Heroes selected
 * #eliminated:
