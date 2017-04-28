@@ -16,7 +16,7 @@
 * $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
-* $Morale - The current morale level
+* $morale - The current morale level
 
 # Used by Mythos events (MoM)
 Level (all have one of these):
