@@ -11,14 +11,14 @@ perils are only trigged once, even if the threat passes this level more than onc
 
 NOTE: For Mansions of Madness do not use RN or SM, use MoM1E/CotW/FA instead.
 
-### hidden
+### hidden (Format 4 only)
 If set to true the quest will not be available for user selection.  Useful for second encounters, campaign stages and sub quests such as alternative layouts.
 
 ## Text
 ### quest.name
 Name of the quest.
 
-## quest.description
+### quest.description
 Optional description, [[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
 
 Back to [[QuestIniDetails]].
