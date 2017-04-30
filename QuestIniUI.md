@@ -91,7 +91,7 @@ See [[Event|QuestIniEvent]].
 
 ## Text
 ### \<sectionname\>.text
-The text to be displayed when this token is selected.
+The text to be displayed when this UI is selected.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the token is selected.
 
