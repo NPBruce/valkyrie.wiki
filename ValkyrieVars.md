@@ -6,20 +6,26 @@
 * #eliminated:
     * 0: No investigators have been marked as eliminated
     * 1: An investigator has been marked as eliminated
-* #fire:
+* #fire (Format 3 only):
     * 0: Fire has not been marked as set
     * 1: Fire has been marked as set
 * #\<content\>: Set for all content packs by id
     * 0: Content pack is not enabled
     * 1: Content pack is enabled
 
-# Used by in D2E
+# Used by Valkyrie
+## Used in D2E
 * $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
 * $morale - The current morale level
 
-# Used by Mythos events (MoM)
+## Used in MoM
+* $fire (Format 4 only):
+    * 0: Fire has not been marked as set
+    * 1: Fire has been marked as set
+
+### Mythos events
 Level (all have one of these):
 * $mythosHelp - Events that help investigators (may have side effects)
 * $mythosFlavor - Events that do not have any game effect
