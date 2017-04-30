@@ -1,6 +1,8 @@
 # UI\<name\>
 Information on a UI element that can be displayed on the screen. Note that all UI elements are hidden until revealed with an event.  UIs work as events which are triggered when the UI is selected.  UI events however have an additional button to cancel the event.
 
+While a UI is placed next stage button and hero menus are not accessible.
+
 ## Functional
 ### image
 Either the name of a content data pack image to use or the relative path to a PNG or Jpeg image.
