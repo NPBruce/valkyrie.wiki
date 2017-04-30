@@ -8,6 +8,8 @@ The type of puzzle.  Options are "slide", "image" and "code".
 ### image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
+For code class puzzles set to "symbol" to display symbols rather than numbers (Format 4 only).
+
 ### skill
 The skill icon to display (see [[SpecialSymbols]]).
 
