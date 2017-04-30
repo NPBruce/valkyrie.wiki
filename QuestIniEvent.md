@@ -19,6 +19,8 @@ The number of buttons to display.
 ### event\<num\>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
+If the entry is a relative path to a quest.ini file, the quest will be started.  This will reset the round an hero state and clear all monsters, UI and board components (Format 4 only).
+
 ### buttoncolor\<num\>
 The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
 
