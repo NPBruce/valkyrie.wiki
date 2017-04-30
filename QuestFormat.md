@@ -14,6 +14,7 @@ IMPORTANT: This is unstable and likely to change
 * Added hidden to Quest
 * Added UI component
 * Allowed events to trigger new quests
+* Support for symbol image type on code puzzles
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
