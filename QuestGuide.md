@@ -14,9 +14,9 @@ Package Files are zip files with a .valkyrie extension that contain one or more 
 
 [[Manual Editing|QuestIniDetails]]
 
-[[Quest Creation Tutorial (D2E)|QuestCreationTutorial]]
-
 [[Scenario Creation Tutorial (MoM)|ScenarioCreationTutorial]]
+
+[[Quest Creation Tutorial (D2E)|QuestCreationTutorial]]
 
 [[Publishing|QuestPublish]]
 
