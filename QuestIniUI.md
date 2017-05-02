@@ -43,6 +43,9 @@ See valign.
 ### size
 How large the UI element is.  If vunits is false this is the fraction of horizontal screen space that the width of the UI element takes.  If vunits is true this is the fraction of vertical screen space that the height of the UI element takes.  In all cases image aspect ratio is preserved.
 
+### textsize
+How large text on the UI element is.  A value of 1 represents a size that will fit 30 lines on the screen, which is the same as most Valkyrie dialog.
+
 ### display
 See [[Event|QuestIniEvent]].
 
@@ -103,5 +106,14 @@ The text to be displayed when this UI is selected.
 
 ### \<sectionname\>.button\<num\>
 See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
+
+### \<sectionname\>.uitext
+Text to display on the UI element.
+
+```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the token is selected.
+
+```{var:<Var>}``` can be used to fill in a Var value.
+
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
 Back to [[QuestIniDetails]].
