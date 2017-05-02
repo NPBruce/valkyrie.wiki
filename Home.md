@@ -24,6 +24,8 @@ For MacOS Gatekeeper must be disabled:
 
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.
 
+If importing does not complete please attempt to run Valkyrie at elevated privileges.
+
 For Linux there is no automatic import either:
 
 1. Copy content/\<type\>/ffg from another imported installation or
