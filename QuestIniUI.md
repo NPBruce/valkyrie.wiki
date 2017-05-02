@@ -46,6 +46,9 @@ How large the UI element is.  If vunits is false this is the fraction of horizon
 ### textsize
 How large text on the UI element is.  A value of 1 represents a size that will fit 30 lines on the screen, which is the same as most Valkyrie dialog.
 
+### textcolor
+Color of text on the UI element.  HTML color names and #RRGGBB format can be used.
+
 ### display
 See [[Event|QuestIniEvent]].
 
@@ -109,8 +112,6 @@ See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the li
 
 ### \<sectionname\>.uitext
 Text to display on the UI element.  This is only used if an image is not provided.
-
-```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the token is selected.
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
