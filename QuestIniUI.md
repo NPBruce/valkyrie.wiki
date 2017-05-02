@@ -47,7 +47,7 @@ How large the UI element is.  If vunits is false this is the fraction of horizon
 How large text on the UI element is.  A value of 1 represents a size that will fit 30 lines on the screen, which is the same as most Valkyrie dialog.
 
 ### textcolor
-Color of text on the UI element.  HTML color names and #RRGGBB format can be used.
+Color of text on the UI element.  HTML color names and #RRGGBB format can be used.  Defaults to white.
 
 ### display
 See [[Event|QuestIniEvent]].
