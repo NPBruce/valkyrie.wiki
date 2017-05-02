@@ -108,7 +108,7 @@ The text to be displayed when this UI is selected.
 See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
 
 ### \<sectionname\>.uitext
-Text to display on the UI element.
+Text to display on the UI element.  This is only used if an image is not provided.
 
 ```{rnd:hero}``` can be used to fill in a random hero name.  If used more than once in the same event the names will match.  This will change each time the token is selected.
 
