@@ -16,6 +16,8 @@ IMPORTANT: This is unstable and likely to change
 * Allowed events to trigger new quests
 * Support for symbol image type on code puzzles
 * Added $%morale, $%gold and $%xp
+* StartingItem renamed to QItem, added 'starting' attribute, trait pool
+* QItems can be added in events
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
