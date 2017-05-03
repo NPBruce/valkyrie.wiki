@@ -24,7 +24,7 @@ These variables are read only and start with '#'
 
 ## Used by Valkyrie
 These variables can be written to by quests and start with '$'.
-* $restock - If set to 1 will cause all items to reroll a new random item
+* $restock - If set to 1 will cause all items to reroll a new random item, will then reset to 0
 
 ### Used in D2E
 * $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
