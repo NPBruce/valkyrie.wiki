@@ -40,7 +40,7 @@ Optional event name in which Heroes were selected to highlight during this event
 Can be set to true to trigger a highlight on the target location, defaults to false.
 
 ### add
-An optional space separated list of names of tokens, tiles, UIs and doors.  These will be added to the map at the start of the event.  Items already added will not be affected.
+An optional space separated list of names of tokens, tiles, UIs and doors.  These will be added to the map at the start of the event.  components already added will not be affected.  If a QItem is added it will be shown next to the event dialog (highlight false) or on the board (highlight true).
 
 ### remove
 An optional space separated list of names of tokens, tiles, UIs and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.  If a Spawn component is removed then all monsters of that type which are present will be removed (even if they weren't from that spawn event) and the defeated trigger will not occur.
