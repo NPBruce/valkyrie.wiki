@@ -18,6 +18,7 @@ IMPORTANT: This is unstable and likely to change
 * Added $restock, $%morale, $%gold and $%xp
 * StartingItem renamed to QItem, added 'starting' attribute, trait pool
 * QItems can be added in events
+* Events can remove #shop
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
