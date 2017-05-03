@@ -26,6 +26,8 @@ Section types:
 
 [[Puzzle|QuestIniPuzzle]]
 
-[[StartingItem|QuestIniStartingItem]]
+[[StartingItem (Format 3 only)|QuestIniStartingItem]]
+
+[[QItem (Format 4 only)|QuestIniQItem]]
 
 Back to [[QuestGuide]]
