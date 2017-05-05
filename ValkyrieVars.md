@@ -24,7 +24,7 @@ These variables are read only and start with '#'
 
 ## Used by Valkyrie
 These variables can be written to by quests and start with '$'.
-* $restock - If set to 1 will cause all items to reroll a new random item, will then reset to 0
+* $restock - If set to 1 will cause all items to reroll a new random item, will then reset to 0 any open stores must be closed
 
 ### Used in D2E
 * $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
@@ -33,6 +33,7 @@ These variables can be written to by quests and start with '$'.
 * $%morale - The current morale level (Format 4 only)
 * $%xp - XP for each hero (Format 4 only)
 * $%gold - Party gold level (Format 4 only)
+* $%sellratio - If non-0 is a multiplier of purchase cost items can be sold for
 
 ### Used in MoM
 * $fire (Format 4 only):
