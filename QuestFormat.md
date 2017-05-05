@@ -15,7 +15,7 @@ IMPORTANT: This is unstable and likely to change
 * Added UI component
 * Allowed events to trigger new quests
 * Support for symbol image type on code puzzles
-* Added $restock, $%morale, $%gold and $%xp
+* Added $restock, $%morale, $%gold, $%sellratio and $%xp
 * StartingItem renamed to QItem, added 'starting' attribute, trait pool
 * QItems can be added in events
 * Events can remove #shop
