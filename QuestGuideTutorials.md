@@ -1,3 +1,8 @@
-[[Scenario Creation Tutorial (MoM)|ScenarioCreationTutorial]]
+# Mansions of Madness
+[[Scenario Creation Tutorial|ScenarioCreationTutorial]]
 
-[[Quest Creation Tutorial (D2E)|QuestCreationTutorial]]
+# Descent Journeys in the Dark
+[[Quest Creation Tutorial|QuestCreationTutorial]]
+
+# Common
+[[Quota Events|TutorialQuotaEvents]]
