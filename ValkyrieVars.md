@@ -34,6 +34,11 @@ These variables can be written to by quests and start with '$'.
 * $%xp - XP for each hero (Format 4 only)
 * $%gold - Party gold level (Format 4 only)
 * $%sellratio - If non-0 is a multiplier of purchase cost items can be sold for
+* $%fame - Party fame level
+* $%fameimpressive - fame level required for impressive items (restock after setting)
+* $%famecelebrated - fame level required for celebrated items (restock after setting)
+* $%fameheroic - fame level required for heroic items (restock after setting)
+* $%famelegendary - fame level required for legendary items (restock after setting)
 
 ### Used in MoM
 * $fire (Format 4 only):
