@@ -13,6 +13,7 @@ IMPORTANT: This is unstable and likely to change
 * Changed #fire var to $fire
 * Added hidden to Quest
 * Added UI component
+* Languages now each have their own Localization file
 * Allowed events to trigger new quests
 * Support for symbol image type on code puzzles
 * Added $restock, $%morale, $%gold, $%sellratio and $%xp
