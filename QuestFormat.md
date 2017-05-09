@@ -16,7 +16,7 @@ IMPORTANT: This is unstable and likely to change
 * Languages now each have their own Localization file
 * Allowed events to trigger new quests
 * Support for symbol image type on code puzzles
-* Added $restock, $%morale, $%gold, $%sellratio and $%xp
+* Added $restock, $%morale, $%gold, $%sellratio, $%fame, $%xp and item fame thresholds
 * StartingItem renamed to QItem, added 'starting' attribute, trait pool
 * QItems can be added in events
 * Events can remove #shop
