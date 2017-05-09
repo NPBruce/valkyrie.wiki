@@ -1,7 +1,7 @@
 #Using Quota Events in Valkyrie
 As you are writing your scenario you might decide that you want to make your investigators work a little in order to accomplish the tasks that you are setting out for them. One way to accomplish this is by creating Quota based events. 
 
-There are two different types of Quota events that you can create, both of which are similar but have very different outcomes. 
+There are two different types of Quota events that you can create, both of which are similar but can have very different outcomes. 
 
 ## Event Requirement
 The first is event requirement. This is when you are creating an event that requires a skill roll of a certain number or higher to accomplish the task. Think of something like a strength roll to break down a door, or an observation roll to search through a stack of papers.
@@ -17,13 +17,13 @@ The first is event requirement. This is when you are creating an event that requ
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/3.png)
 
-This is lets our investigators know that they will need to try and break the door down using their character’s strength attribute. By adding the {} brackets the software will add the Test image for display. See Special Symbols for more information.
+This lets our investigators know that they will need to try and break the door down using their character’s strength attribute. By adding the {} brackets the software will add the Test image for display. See [Special Symbols](https://github.com/NPBruce/valkyrie/wiki/SpecialSymbols) for more information.
 
 * From here click Next Events
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/4.png)
 
-* This page allows you to set up how things are handled based off the number of passes rolled. Simply click in the box marked quota and type a number equal to how difficult you want the test to be.
+* This page allows you to set up how things are handled based off the number of passes rolled. Simply click in the box marked quota and type a number equal to how difficult you want the test to be. Once the investigators reach this number the test will pass. This can be done in one or multiple activations of the Token.
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/5.png)
 
@@ -42,12 +42,12 @@ This is lets our investigators know that they will need to try and break the doo
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/9.png)
 
 ## Pass/Fail
-The second type of Quota Testing is a Pass/Fail event. Now every Quota event is technically a Pass/Fail, but you have to assign a fail task. Say you have an item, but you only want to give your investigators one chance in which to grab it before it falls through the cracks of a wooden stairwell. Or you need to grab a book before flames engulf it.
-* Setup you event as above, however when you are in the next events you will need to click the + next to Buttons
+The second type of Quota Testing is a Pass/Fail event. Now every Quota event is technically a Pass/Fail, but you have to assign a fail event if you want something to happen if enough success are not rolled. Say you have an item, but you only want to give your investigators one chance in which to grab it before it falls through the cracks of a wooden stairwell. Or you need to grab a book before flames engulf it.
+* Setup you event as above, however when you are in the next events of your test, you will need to click the + next to Buttons
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/10.png)
 
-* This will spawn another line named Button 2, simply click in the line to rename it to Fail. Then create an Event to handle the fail condition.
+* This will create another line named Button 2, simply click in the line to rename it to Fail. Then create an Event to handle the fail condition.
 
 ![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/tutorials/quota/11.png)
 
