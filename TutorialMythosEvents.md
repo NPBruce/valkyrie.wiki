@@ -12,7 +12,7 @@ Remember that you can turn the events off as well.
 Here are a few examples showing how to set these types of things up.
 
 ## Exploration Related
-Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places room a room Tile.
+Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places a room Tile.
 
 * Under the Event that you want to have add the Mythos and click on the box near the top labeled ‘Vars’
 ![Mythos1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos1.png)
