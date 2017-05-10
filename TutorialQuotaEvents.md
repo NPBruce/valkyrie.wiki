@@ -1,4 +1,4 @@
-#Using Quota Events in Valkyrie
+# Using Quota Events in Valkyrie
 As you are writing your scenario you might decide that you want to make your investigators work a little in order to accomplish the tasks that you are setting out for them. One way to accomplish this is by creating Quota based events. 
 
 There are two different types of Quota events that you can create, both of which are similar but can have very different outcomes. 
