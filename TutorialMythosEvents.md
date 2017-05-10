@@ -4,15 +4,22 @@ So you’ve worked on building a great scenario and now just need to figure out 
 
 Each variable brings its own set of possible outcomes, very few are positive. Think of it as adding more cards to the stack with each one that you add. The variables are added into Events which can be activated in several manners, such as
 
-* Exploration – such as adding the $mythosKitchen when the kitchen of your manor is discovered.
+* Exploration – such as adding the $mythosKitchen when the kitchen of your manor is discovered. Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places a room Tile.
 * Round Count – by having an event test at the end of each round check to see what round they are up to and increase difficulty at a certain point.
 * Event Specific – you can ramp up the difficulty during the final battle. Or when the danger becomes more imminent. 
-Remember that you can turn the events off as well. 
+Remember that you can turn the events off if you have a break from one major battle to another. 
 
 Here are a few examples showing how to set these types of things up.
 
-## Exploration Related
-Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places a room Tile.
+## Setting a General Mythos Event
+There are 5 levels of difficulty that are used by the general mythos events. They are,
+* Help - which can provide assistance, but can have a negative outcome as well.
+* Flavor - provides a touch of flair without really affecting gameplay.
+* Minor - used to provide a small level of difficulty.
+* Major - these tend to have worse consequences than prior.
+* Deadly - these are events that usually affect a character to the point of almost breaking.
+
+So let's take a look at how you can get these events to activate in your scenario.
 
 * Open the Event that you want to have add the Mythos, then click on the box near the top labeled ‘Vars’
 ![Mythos1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos1.png)
@@ -20,7 +27,7 @@ Of the 33 mythos variables, 26 of them are location related. These tell the play
 * Click the plus button next to Assign 
 ![Mythos2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos2.png)
 
-* Click on the mythos variant that you want to activate. You can choose multiple events by adding more under the plus button.![Mythos3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos3.png)
+* Click on the mythos variant that you want to activate. You can add multiple variants by adding more with the plus button.![Mythos3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos3.png)
 
 * Click in the box next to the equals. Now select {Number} so that you can put a value in. This value is binary, 0 for off, 1 for on.![Mythos4](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos4.png)
 
@@ -47,7 +54,7 @@ For a difficulty increase, or decrease, at a certain round follow these steps.
 ![Mythos10](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos10.png)
 
 ## A few things to keep in mind
-* You can always have more than one danger level selected, this will keep things changing.
+* You can always have more than one danger level selected, this will keep things changing. Only one random Mythos will be sent back from the pool of all selected mythos variables.
 * Be mindful of your selections. If things get difficult too early on your scenario might suffer from players not being able to get too far.
-* You can change which Mythos events are active by performing as many tests as possible. Each Test will be checked to make sure it passes before any of the variables are assigned. Like #round > 5, BilliardFound = 1. BilliardFound would be a custom variable that is set by another event that places the BilliardRoom.
+* You can change which Mythos events are active by performing as many tests as possible. Each Test will be checked to make sure it passes before any of the variables are assigned. Like #round > 5, BilliardFound = 1. BilliardFound would be a custom variable that is set by another event that places the BilliardRoom. This would only activate if both those conditions are met.
 * For a full list of Mythos Variable fuctions please read up on [ValkyrieFlags](https://github.com/NPBruce/valkyrie/wiki/ValkyrieFlags). 
