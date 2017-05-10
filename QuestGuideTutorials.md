@@ -1,5 +1,6 @@
 # Mansions of Madness
 [[Scenario Creation Tutorial|ScenarioCreationTutorial]]
+
 [[Mythos Events|TutorialMythosEvents]]
 
 # Descent Journeys in the Dark
