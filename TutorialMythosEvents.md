@@ -1,0 +1,53 @@
+# Creating Mythos Related Events in Valkyrie
+
+So you’ve worked on building a great scenario and now just need to figure out how to fill it with moments of chill inducing terror. You can do this by adding some Mythos Effects into your creation. There are a total of 33 different variables that can be turned on and off depending on how many possible effects you want to have happen to the investigators. At the end of every round a random event from all possible active categories will be brought before everyone to resolve. 
+
+Each variable brings its own set of possible outcomes, very few are positive. Think of it as adding more cards to the stack with each one that you add. The variables are added into Events which can be activated in several manners, such as
+
+* Exploration – such as adding the $mythosKitchen when the kitchen of your manor is discovered.
+* Round Count – by having an event test at the end of each round check to see what round they are up to and increase difficulty at a certain point.
+* Event Specific – you can ramp up the difficulty during the final battle. Or when the danger becomes more imminent. 
+Remember that you can turn the events off as well. 
+
+Here are a few examples showing how to set these types of things up.
+
+## Exploration Related
+Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places room a room Tile.
+
+* Under the Event that you want to have add the Mythos and click on the box near the top labeled ‘Vars’
+![Mythos1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos1.png)
+
+* Click the plus button next to Assign 
+![Mythos2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos2.png)
+
+* Click on the mythos that you want to activate. You can choose multiple events by adding more under the plus button.![Mythos3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos3.png)
+
+* Click in the box next to the equals. Now select {Number} so that you can put a value in. This value is binary, 0 for off, 1 for on.![Mythos4](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos4.png)
+
+* That’s all it takes to create a mythos script!
+
+## Round Related Mythos Increase
+
+For a difficulty increase, or decrease, at a certain round follow these steps.
+* Make sure that you create an event that won’t impact any other part of the scenario. Set the Trigger to EndRound. This tells the software to check this event at the end of each round.
+![Mythos5](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos5.png)
+
+* Now go under Vars again and this time click the plus button next to Test.
+![Mythos6](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos6.png)
+
+* From here choose #round under the Select Var menu. This variable represents an ongoing round count.
+![Mythos7](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos7.png)
+
+* The system defaults the first selection to the greater than symbol. Just click it and change it to the double equals.
+![Mythos8](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos8.png)
+
+* Now click the box containing the 0 and select {Number} and put in the round number that you would like the change to take place.![Mythos9](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos9.png)
+
+* Now just choose the mythos that you want to activate. And remember that you can turn on and off in the same function.
+![Mythos10](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos10.png)
+
+## A few things to keep in mind
+* You can always have more than one danger level selected, this will keep things changing.
+* Be mindful of your selections. If things get difficult too early on your scenario might suffer from players not being able to get too far.
+* You can change which Mythos events are active by performing as many tests as possible. Each Test will be checked to make sure it passes before any of the variables are assigned. Like #round > 5, BilliardFound = 1. BilliardFound would be a custom variable that is set by another event that places the BilliardRoom.
+* For a full list of Mythos Variable fuctions please read up on [ValkyrieFlags](https://github.com/NPBruce/valkyrie/wiki/ValkyrieFlags). 
