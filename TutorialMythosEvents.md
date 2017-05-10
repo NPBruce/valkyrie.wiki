@@ -14,13 +14,13 @@ Here are a few examples showing how to set these types of things up.
 ## Exploration Related
 Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places a room Tile.
 
-* Under the Event that you want to have add the Mythos and click on the box near the top labeled ‘Vars’
+* Open the Event that you want to have add the Mythos, then click on the box near the top labeled ‘Vars’
 ![Mythos1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos1.png)
 
 * Click the plus button next to Assign 
 ![Mythos2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos2.png)
 
-* Click on the mythos that you want to activate. You can choose multiple events by adding more under the plus button.![Mythos3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos3.png)
+* Click on the mythos variant that you want to activate. You can choose multiple events by adding more under the plus button.![Mythos3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos3.png)
 
 * Click in the box next to the equals. Now select {Number} so that you can put a value in. This value is binary, 0 for off, 1 for on.![Mythos4](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/Mythos/mythos4.png)
 
