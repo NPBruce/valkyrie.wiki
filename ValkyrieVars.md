@@ -5,6 +5,9 @@ Quest variables start with a roman letter and are used within a quest only.
 ## Campaign Variables
 Campaign Variables start with a '%'.  They work just like quest variables, except that they are not cleared when changing to a new quest.
 
+## Trigger Vars
+Trigger vars start with a '@'.  They can be used to trigger an event by setting to 1 and are then set to 0 automatically.
+
 ## Written by Valkyrie
 These variables are read only and start with '#'
 
