@@ -53,7 +53,7 @@ An optional trigger for this event.  See [[list of supported triggers|EventTrigg
 ### audio
 Name of audio content to play when this event occurs, or relative path to an ogg file to play.
 
-### music
+### music (Format 4 only)
 A space separated list of audio content or relative paths to ogg files.  If more than 1 is specified the existing music track will fade out and this will be the new music play list.  If one is specified the existing track will fade out, this track will play and then the previous play list will start again at the first track.  To loop a single track enter it twice.
 
 ### conditions
