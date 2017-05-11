@@ -20,6 +20,7 @@ IMPORTANT: This is unstable and likely to change
 * StartingItem renamed to QItem, added 'starting' attribute, trait pool
 * QItems can be added in events
 * Events can remove #shop
+* Events can set music
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
