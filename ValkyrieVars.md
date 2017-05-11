@@ -42,7 +42,7 @@ These variables can be written to by quests and start with '$'.
 * $%famecelebrated - fame level required for celebrated items (restock after setting)
 * $%fameheroic - fame level required for heroic items (restock after setting)
 * $%famelegendary - fame level required for legendary items (restock after setting)
-* $@travelevent - used to trigger a travel event
+* $@travelevent - set to 1 to trigger a travel event, automatically resets to 0
 
 ### Used in MoM
 * $fire (Format 4 only):
