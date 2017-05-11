@@ -21,6 +21,7 @@ IMPORTANT: This is unstable and likely to change
 * QItems can be added in events
 * Events can remove #shop
 * Events can set music
+* Added '@' var type for event triggers
 
 # Format 3
 * Button colors can now be specified (no longer automatic for pass/fail)
