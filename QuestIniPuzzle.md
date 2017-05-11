@@ -36,6 +36,12 @@ See [[Event|QuestIniEvent]].
 ## trigger
 See [[Event|QuestIniEvent]].
 
+### audio
+See [[Event|QuestIniEvent]].
+
+### music
+See [[Event|QuestIniEvent]].
+
 ## flags
 See [[Event|QuestIniEvent]]..
 
