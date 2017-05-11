@@ -50,6 +50,8 @@ If #boardcomponents is used all tokens doors, UIs and tiles will be removed.  If
 ### trigger
 An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
 
+A trigger can also be "Var\<name\>" where name is the name of a var that starts with '@' (with the '@' removed).  In this case the event will trigger at the end of an event that sets the associated var to 1.  The var will be reset to 0 before this even occurs.  After this event and it's following events have been resolved any events following the calling event will be resolved.  Note that if vars have changed the possible outcomes from the calling event will NOT be redone, so this method of calling events is not recommended in most circumstances.
+
 ### audio
 Name of audio content to play when this event occurs, or relative path to an ogg file to play.
 
