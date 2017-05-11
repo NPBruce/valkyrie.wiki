@@ -31,6 +31,12 @@ See [[Event|QuestIniEvent]].
 ### quota
 See [[Event|QuestIniEvent]].
 
+### audio
+See [[Event|QuestIniEvent]].
+
+### music
+See [[Event|QuestIniEvent]].
+
 ### maxhero
 See [[Event|QuestIniEvent]].
 
