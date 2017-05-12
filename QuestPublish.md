@@ -1,3 +1,14 @@
+# Data Location
+
+User quest data is stored in %AppData%/Valkyrie/
+
+Quests can either be individual file(s) in their own directory or they can be included in a Valkyrie package file.
+
+# Package Files
+
+Package Files are zip files with a .valkyrie extension that contain one or more quests. To extract rename to .zip and use a zip extractor. To create zip one or more quests and rename the file to have a .valkyrie extension.
+
+# Download Store
 Quests are stored here:
 https://github.com/NPBruce/valkyrie-questdata/tree/master/source
 
