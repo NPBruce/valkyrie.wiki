@@ -14,7 +14,7 @@ Here are a few examples showing how to set these types of things up.
 ## Setting a General Mythos Event
 There are 5 levels of difficulty that are used by the general mythos events. They are,
 * Help - which can provide assistance, but can have a negative outcome as well.
-* Flavor - provides a touch of flair without really affecting gameplay.
+* Flavor - provides a touch of flair without affecting gameplay.
 * Minor - used to provide a small level of difficulty.
 * Major - these tend to have worse consequences than prior.
 * Deadly - these are events that usually affect a character to the point of almost breaking.
