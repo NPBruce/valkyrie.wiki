@@ -36,6 +36,12 @@ Sometimes you just want to have an item stumbeled on when a room is discovered. 
 ![QItem7](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem7.png)
 ![QItem8](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem8.png)
 
+## Using the Command c:Qitem
+There is also addition of a new command for the dialog box called {c:QItem(x)} where x is replaced with the whatever QItem you want referenced.  This will get the items actual name from within Valkyrie and add the information into the displayed text.
+![cQitem1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/cQItem1.png)
+![cQitem2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/cQItem2v2.png)
+
+
 ## A Few Things to Keep in Mind
 * You need a new QItem per item you are using.
 * If you plan to award an item through another event type it would still be a good idea to create a QItem as a place holder so that the item doesn’t get assigned through a random QItem.
