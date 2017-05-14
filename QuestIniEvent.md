@@ -109,9 +109,13 @@ The text to be displayed when this event is triggered.
 ```{var:<Var>}``` can be used to fill in a Var value.
 
 ```{c:\<QItemComponent\>}``` can be used to fill in the selected item name.
+
 ```{c:\<SpawnComponent\>}``` can be used to fill in the selected monster name.
+
 ```{c:\<CustomMonsterComponent\>}``` can be used to fill in the monster name.
+
 ```{c:\<TileComponent\>}``` can be used to fill in the tile name.
+
 ```{c:\<EventComponent\>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
