@@ -10,8 +10,8 @@ Items can be chosen at random or specifically selected by name. There are 3 sele
 * Item Name – when selected this way the item will spawn as exactly what you asked for.
 ![QItem1](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem1.png)
 
-* Traits – this allows you to choose different traits that you want your item to have. You can select one or multiple. Keep in mind that all attributes must be met otherwise the event will be wasted. 
-![QItem2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem2.png)
+* Traits – this allows you to choose different traits that you want your item to have. You can select one or multiple. Keep in mind that all attributes must be met otherwise the event will be wasted. If you have items selected they will be treated as exclusions. This means that if you select a trait of firearm, but list the Carbine Rifle, then that item will not be as part of the draw.
+![QItem2](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem2v2.png)
 
 * Pool Traits – using pool traits lets you create some randomness. By selecting options here Valkyrie will select one at random. This can be paired with regular Traits to spawn items that fall into similar but different categories on different playthroughs.
 ![QItem3](https://github.com/NPBruce/valkyrie/blob/master/wiki/tutorials/QItem/QItem3.png)
