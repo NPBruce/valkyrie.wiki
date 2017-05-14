@@ -40,3 +40,4 @@ Sometimes you just want to have an item stumbeled on when a room is discovered. 
 * You need a new QItem per item you are using.
 * If you plan to award an item through another event type it would still be a good idea to create a QItem as a place holder so that the item doesn’t get assigned through a random QItem.
 * Don’t set too many Traits under the regular traits tab. If Valkyrie can’t find an item that will meet the requirements for the drawing, then one will not be generated. This also applies if the Trait and Pool Traits cannot work out.
+* If you need use $restock to stock a store in D2e this will draw a new random item from those that haven't already been drawn.
