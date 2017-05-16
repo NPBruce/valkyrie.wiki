@@ -39,7 +39,7 @@ Go the the [[Next Events|QuestEditorGuideEventNextEvents]] configuration screen.
 
 ## Dialog
 
-Content of the event to be displayed
+Content of the event to be displayed. See [[SpecialSymbols]] for a list of default texts and symbols.
 
 ## Trigger
 
