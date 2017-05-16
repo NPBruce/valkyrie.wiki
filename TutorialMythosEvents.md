@@ -1,20 +1,20 @@
 # Creating Mythos Related Events in Valkyrie
 
-So you’ve worked on building a great scenario and now just need to figure out how to fill it with moments of chill inducing terror. You can do this by adding some Mythos Effects into your creation. There are a total of 33 different variables that can be turned on and off depending on how many possible effects you want to have happen to the investigators. At the end of every round a random event from all possible active categories will be brought before everyone to resolve. 
+So you’ve worked on building a great scenario and now just need to figure out how to fill it with moments of chill inducing terror. You can do this by adding some Mythos Effects into your creation. There are a total of 33 different variables that can be turned on and off depending on how many possible effects you want to have happen to the investigators. At the end of every round, a random event from all possible active categories will be selected and displayed for everyone to resolve. 
 
-Each variable brings its own set of possible outcomes, very few are positive. Think of it as adding more cards to the stack with each one that you add. The variables are added into Events which can be activated in several manners, such as
+Each variable brings its own set of possible outcomes, very few are positive. Think of it as adding more cards to the stack with each one that you add. The variables are added into Events by selecting the 'Vars' tab. These can be activated for several reasons, such as
 
-* Exploration – such as adding the $mythosKitchen when the kitchen of your manor is discovered. Of the 33 mythos variables, 26 of them are location related. These tell the players that an event affects the player in the matching locations. It's rather easy to add them into an event that places a room Tile.
-* Round Count – by having an event test at the end of each round check to see what round they are up to and increase difficulty at a certain point.
+* Exploration – such as adding the $mythosKitchen when the kitchen is discovered. Of the 33 mythos variables, 26 of them are location related. These are the events that tell players that an event affects someone in the matching locations. It's rather easy to add these into an event that places a room Tile on the board.
+* Round Count – by having an event test the round number at the end of each round, you can increase difficulty at a certain point.
 * Event Specific – you can ramp up the difficulty during the final battle. Or when the danger becomes more imminent. 
 Remember that you can turn the events off if you have a break from one major battle to another. 
 
 Here are a few examples showing how to set these types of things up.
 
 ## Setting a General Mythos Event
-There are 5 levels of difficulty that are used by the general mythos events. They are,
-* Help - which can provide assistance, but can have a negative outcome as well.
+There are 5 levels of intensity that are used by the general mythos events. In order for the location based events you must have Minor, Major, or Deadly events turned on. The 5 levels of intensity in order are,
 * Flavor - provides a touch of flair without affecting gameplay.
+* Help - which can provide assistance, but can have a negative outcome as well.
 * Minor - used to provide a small level of difficulty.
 * Major - these tend to have worse consequences than prior.
 * Deadly - these are events that usually affect a character to the point of almost breaking.
