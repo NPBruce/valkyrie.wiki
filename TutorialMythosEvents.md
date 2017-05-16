@@ -12,7 +12,7 @@ Remember that you can turn the events off if you have a break from one major bat
 Here are a few examples showing how to set these types of things up.
 
 ## Setting a General Mythos Event
-There are 5 levels of intensity that are used by the general mythos events. In order for the location based events you must have Minor, Major, or Deadly events turned on. The 5 levels of intensity in order are,
+There are 5 levels of intensity that are used by the general mythos events. In order for the location based events to work you must have Minor, Major, or Deadly events turned on. The 5 levels of intensity in order are,
 * Flavor - provides a touch of flair without affecting gameplay.
 * Help - which can provide assistance, but can have a negative outcome as well.
 * Minor - used to provide a small level of difficulty.
