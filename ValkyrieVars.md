@@ -50,7 +50,7 @@ These variables can be written to by quests and start with '$'.
     * 1: Fire has been marked as set
 
 #### Mythos events
-Level (all have one of these):
+Intensity (all have one of these):
 * $mythosHelp - Events that help investigators (may have side effects)
 * $mythosFlavor - Events that do not have any game effect
 * $mythosMinor - Events that do not have a large impact
