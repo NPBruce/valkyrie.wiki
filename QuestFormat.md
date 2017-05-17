@@ -2,11 +2,17 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 5      | 1.2.0a          | -               |
 | 4      | 1.1.0a          | -               |
-| 3      | 0.9             | 1.2 (planned)   |
+| 3      | 0.9             | -               |
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 5
+NOTE: This is in development and subject to change
+* Added authors, difficulty, length and hero count controls to Quest
+* Support quota var output
 
 # Format 4
 * Changed #fire var to $fire
