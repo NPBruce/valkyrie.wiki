@@ -19,7 +19,7 @@ FFG apps can be downloaded from steam:
 ## Windows
 Copy the installation from the zip file into a folder like `C:\Program Files (x86)\valkyrie`. 
 
-The import might take a minute, so don't be too hasty. If importing does not complete please run the valkyrie.exe as Administrator (right click → Run As administrator).
+The import might take a minute, so don't be too hasty. If importing does not complete, please run the valkyrie.exe as Administrator (right click → Run As administrator).
 
 ## Mac OS
 
