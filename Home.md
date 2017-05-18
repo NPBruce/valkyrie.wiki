@@ -16,15 +16,24 @@ FFG apps can be downloaded from steam:
 * __Descent: Road to Legend:__ http://store.steampowered.com/app/477200/
 * __Mansions of Madness:__ http://store.steampowered.com/app/478980/
 
-For MacOS Gatekeeper must be disabled:
+## Windows
+Copy the installation from the zip file into a folder like `C:\Program Files (x86)\valkyrie`. 
 
-1. In the Finder, locate the app you want to open.  Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
+The import might take a minute, so don't be too hasty. If importing does not complete please run the valkyrie.exe as Administrator (right click → Run As administrator).
+
+## Mac OS
+
+Mac OS Gatekeeper must be disabled:
+
+1. In the Finder, locate the app you want to open. Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
 1. Press the Control key and click the app icon, then choose Open from the shortcut menu.
 1. Click Open.
 
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.
 
 If importing does not complete please attempt to run Valkyrie at elevated privileges.
+
+## Linux
 
 For Linux there is no automatic import either:
 
