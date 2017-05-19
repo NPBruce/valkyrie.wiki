@@ -5,6 +5,7 @@ Valkyrie GM for Fantasy Flight Board Games
 Includes editor for user built scenarios/quests.
 
 [![][2]][1]
+
 (https://github.com/NPBruce/valkyrie/releases/latest)
 
 Requires the install of the FGG app related to the boardgame you want to play:
