@@ -12,6 +12,6 @@ This guide contains information on creating Quests and Scenarios for Valkyrie.
 
 # Help
 
-Pressing alt+d when the log is open will show dev log entries and the variable list, which can be edited.
+Pressing <kbd>alt</kbd>+<kbd>d</kbd> when the log is open will show dev log entries and the variable list, which can be edited.
 
-If you are still running into issues please provide "valkyrie_Data/output_log.txt" and a save game (.vSave in %AppData%/Valkyrie/Save) of the problem and report [[here|https://github.com/NPBruce/valkyrie/issues]].
+If you are still running into issues please provide `valkyrie_Data/output_log.txt` and a save game (`.vSave` file in `%AppData%/Valkyrie/Save`) of the problem and [[report an issue|https://github.com/NPBruce/valkyrie/issues]].
