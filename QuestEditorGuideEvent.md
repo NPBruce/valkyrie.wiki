@@ -52,11 +52,11 @@ An audio content or quest ogg file to play when this event occurs.
 
 Optional event that had hero selection, these heroes will be highlighted.
 
-## Min
+### Min
 
 Minimum number of heroes that must be selected to complete the event.  Unused if Max is 0.
 
-## Max
+### Max
 
 Maximum number of heroes that must be selected to complete the event.  This turns on hero selection if not 0.  If a Selection event is also present this will setup the selection, which can then be changed.
 
