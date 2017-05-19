@@ -1,8 +1,25 @@
-* EventStart - Called at the start of the quest
-* EndRound - Called at the end of each round
-* StartRound - called the the start of each round
-* Defeated\<monster\> - Called when that type of monster is defeated
-* DefeatedUnique\<monster\> - Called when that type of monster is defeated or the unique in that group
-* NoMorale - The party has run out of morale (less than 0)
-* Eliminated - Called at the end of the round after an investigator is marked as eliminated
-* Mythos - Called during the mythos phase
+<dl>
+  <dt>EventStart</dt>
+  <dd>Called at the start of the quest</dd>
+  
+  <dt>EndRound</dt>
+  <dd>Called at the end of each round</dd>
+
+  <dt>StartRound</dt>
+  <dd>Called the the start of each round</dd>
+
+  <dt>Defeated&lt;monster&gt;</dt>
+  <dd>Called when that type of monster is defeated</dd>
+
+  <dt>DefeatedUnique&lt;monster&gt;</dt>
+  <dd>Called when that type of monster is defeated or the unique in that group</dd>
+
+  <dt>NoMorale</dt>
+  <dd>The party has run out of morale (less than 0)</dd>
+
+  <dt>Eliminated</dt>
+  <dd>Called at the end of the round after an investigator is marked as eliminated</dd>
+
+  <dt>Mythos</dt>
+  <dd>Called during the mythos phase</dd>
+<dl>
