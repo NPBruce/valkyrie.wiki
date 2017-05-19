@@ -52,19 +52,19 @@ An audio content or quest ogg file to play when this event occurs.
 
 Optional event that had hero selection, these heroes will be highlighted.
 
-# Min
+## Min
 
 Minimum number of heroes that must be selected to complete the event.  Unused if Max is 0.
 
-# Max
+## Max
 
 Maximum number of heroes that must be selected to complete the event.  This turns on hero selection if not 0.  If a Selection event is also present this will setup the selection, which can then be changed.
 
-# Add Components
+## Add Components
 
 List of Doors, Tokens and Tiles to add to the board.  Items already on the board will have no effect.
 
-# Remove Components
+## Remove Components
 
 List of Doors, Tokens and Tiles to remove from the board.  Items not on the board will have no effect.
 
