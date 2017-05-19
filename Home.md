@@ -4,14 +4,12 @@ Valkyrie GM for Fantasy Flight Board Games
 
 Includes editor for user built scenarios/quests.
 
-Download here:
-https://github.com/NPBruce/valkyrie/releases/latest
+[![][2]][1]
+(https://github.com/NPBruce/valkyrie/releases/latest)
 
 Requires the install of the FGG app related to the boardgame you want to play:
-* **Descent: Journeys in the Dark (Second Edition)** requires the **Descent: Road to Legend** app.
-  * Download from Steam: http://store.steampowered.com/app/477200/
-* **Mansions of Madness Second Edition** requires the **Mansions of Madness** app.
-  * Download from Steam: http://store.steampowered.com/app/478980/
+* **Descent: Journeys in the Dark (Second Edition)** requires the [Descent: Road to Legend app](http://store.steampowered.com/app/477200/).
+* **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
 
 ## Windows
 Copy the installation from the zip file into a folder like `C:\Program Files (x86)\valkyrie`. 
@@ -41,3 +39,6 @@ For Linux there is no automatic import either:
 [[Quest Creation Guide|QuestGuide]]
 
 [[Roadmap|https://github.com/NPBruce/valkyrie/milestones]]
+
+[1]: https://github.com/NPBruce/valkyrie/releases/latest
+[2]: https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ButtonDownload.png (https://github.com/NPBruce/valkyrie/releases/latest)
