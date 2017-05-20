@@ -33,7 +33,7 @@ And the final display will look something like this:
 
 ## Using Custom Images in UI Elements
 
-You can add custom artwork to your UI if you chose to. Simply find the following location on your computer:
+You can add custom artwork to your UI if you cho0se to. Simply find the following location on your computer:
 
 C:\Users\<username>\AppData\Roaming\Valkyrie\EditorScenario<numberofscenario>
 
