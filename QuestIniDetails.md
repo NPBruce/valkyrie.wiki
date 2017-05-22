@@ -10,7 +10,7 @@ Section types:
 
 [[Event|QuestIniEvent]]
 
-[[UI (Format 4 only)|QuestIniUI]]
+[[UI|QuestIniUI]]
 
 [[Token|QuestIniToken]]
 
