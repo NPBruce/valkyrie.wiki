@@ -14,6 +14,24 @@ NOTE: For Mansions of Madness do not use RN or SM, use MoM1E/CotW/FA instead.
 ### hidden
 If set to true the quest will not be available for user selection.  Useful for second encounters, campaign stages and sub quests such as alternative layouts.
 
+### image (Format 5+)
+Optional relative path to a jpeg or PNG file to display on quest selection.  Will be displayed at 1:1 aspect.
+
+### difficulty (Format 5+)
+Optional quest difficulty from 0 (easiest) to 1 (hardest).  If provided and not 0 will add a difficulty display to quest selection.
+
+### minhero (Format 5+)
+Optional minimum hero count for quest, defaults to 2.
+
+### maxhero (Format 5+)
+Optional maximum hero count for quest.  Defaults to 4 for D2E and 5 for MoM, cannot be set higher than the default.
+
+### lengthmin (Format 5+)
+Optional quest duration to show on quest selection.
+
+### lengthmax (Format 5+)
+Optional quest duration to show on quest selection.
+
 ## Text
 ### quest.name
 Name of the quest.
