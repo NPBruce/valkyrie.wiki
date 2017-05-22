@@ -27,6 +27,8 @@ The color of the associated button number.  If not provided defaults to white.  
 ### quota
 An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
 
+If quota is set to a var name that variable will be used for the initial number setting and will be written to on completion.  In this situation event1 will always trigger (Format 5+).
+
 ### maxhero
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
 
