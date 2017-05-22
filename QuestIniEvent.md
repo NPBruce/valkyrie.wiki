@@ -19,7 +19,7 @@ The number of buttons to display.
 ### event\<num\>
 A space separated list of events to call if the associated button is pressed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
-If the entry is a relative path to a quest.ini file, the quest will be started.  This will reset the round an hero state and clear all monsters, UI and board components (Format 4 only).
+If the entry is a relative path to a quest.ini file, the quest will be started.  This will reset the round an hero state and clear all monsters, UI and board components.
 
 ### buttoncolor\<num\>
 The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
@@ -55,7 +55,7 @@ A trigger can also be "Var\<name\>" where name is the name of a var that starts 
 ### audio
 Name of audio content to play when this event occurs, or relative path to an ogg file to play.
 
-### music (Format 4 only)
+### music
 A space separated list of audio content or relative paths to ogg files.  If more than 1 is specified the existing music track will fade out and this will be the new music play list.  If one is specified the existing track will fade out, this track will play and then the previous play list will start again at the first track.  To loop a single track enter it twice.
 
 ### conditions
