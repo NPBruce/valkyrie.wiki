@@ -35,8 +35,10 @@ And the final display will look something like this:
 
 You can add custom artwork to your UI if you cho0se to. Simply find the following location on your computer:
 
-* PC uses
+* PC users
 C:\Users\<username>\AppData\Roaming\Valkyrie\EditorScenario<numberofscenario>
+* MAC users
+~/.config/Valkyrie/EditorScenrio<numberofscenario>
 
 The UI supports JPG and PNG file types. Simply move the image file into the correctly numbered scenario folder. 
 
