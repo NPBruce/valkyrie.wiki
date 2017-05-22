@@ -30,9 +30,9 @@ These variables can be written to by quests and start with '$'.
 * $perilMinor - A Minor peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilMajor - A Major peril will occur at the end of the round if this is >0, then this will be set to 0
 * $perilDeadly - A Deadly peril will occur at the end of the round if this is >0, then this will be set to 0
-* $%morale - The current morale level (Format 4 only)
-* $%xp - XP for each hero (Format 4 only)
-* $%gold - Party gold level (Format 4 only)
+* $%morale - The current morale level
+* $%xp - XP for each hero
+* $%gold - Party gold level
 * $%sellratio - If non-0 is a multiplier of purchase cost items can be sold for
 * $%fame - Party fame level
 * $%fameimpressive - fame level required for impressive items (restock after setting)
