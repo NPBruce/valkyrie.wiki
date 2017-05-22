@@ -18,9 +18,6 @@ These variables are read only and start with '#'
 * #eliminated:
     * 0: No investigators have been marked as eliminated
     * 1: An investigator has been marked as eliminated
-* #fire (Format 3 only):
-    * 0: Fire has not been marked as set
-    * 1: Fire has been marked as set
 * #\<content\>: Set for all content packs by id
     * 0: Content pack is not enabled
     * 1: Content pack is enabled
@@ -45,7 +42,7 @@ These variables can be written to by quests and start with '$'.
 * $@travelevent - set to 1 to trigger a travel event, automatically resets to 0
 
 ### Used in MoM
-* $fire (Format 4 only):
+* $fire:
     * 0: Fire has not been marked as set
     * 1: Fire has been marked as set
 
