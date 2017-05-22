@@ -21,4 +21,7 @@ Name of the quest.
 ### quest.description
 Optional description, [[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
 
+### quest.authors
+Optional authors, [[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
+
 Back to [[QuestIniDetails]].
