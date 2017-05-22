@@ -13,7 +13,7 @@ A list of traits that the provided item must match at least one of.
 ## starting
 If true this will be provided to investigators at the start for MoM.
 
-## inspect
+## inspect (Format 5+)
 If set to an event this item will appear in the inventory page after being given to the investigators and selecting will trigger the event (MoM only).
 
 Back to [[QuestIniDetails]].
