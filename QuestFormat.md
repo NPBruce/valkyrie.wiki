@@ -11,8 +11,9 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 # Format 5
 NOTE: This is in development and subject to change
-* Added authors, difficulty, length and hero count controls to Quest
+* Added image, authors, difficulty, length and hero count controls to Quest
 * Support quota var output
+* MoM: inspect added to QItem
 
 # Format 4
 * Changed #fire var to $fire
