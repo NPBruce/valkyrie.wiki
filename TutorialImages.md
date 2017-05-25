@@ -4,4 +4,8 @@ The art design prefers colorfull drawings with realistic, non-cartoony character
 
 Here is an example of such an image:
 
-![CC0 licensed image](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt.jpg)
+![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-weiblich-1338815/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt.jpg)
+
+## Licenses
+
+Most of the images you find online are not free to distribute, even if it states on the site, that is is a free image. If you don't want to find yourself in trouble, pick images that are public domain, licensed as [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) or [CC-BY](https://creativecommons.org/licenses/by/2.0/). You might find images at [pixabay](https://pixabay.com).
