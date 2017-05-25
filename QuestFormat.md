@@ -14,6 +14,7 @@ NOTE: This is in development and subject to change
 * Added image, authors, difficulty, length and hero count controls to Quest
 * Support quota var output
 * MoM: inspect added to QItem
+* MoM: Added horrorevent and evadeevent to CustomMonster
 
 # Format 4
 * Changed #fire var to $fire
