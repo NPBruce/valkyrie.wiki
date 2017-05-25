@@ -19,10 +19,10 @@ Amount of health the monster has.
 ### healthperhero
 Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
 
-### horrorevent (MoM only)
+### horrorevent (Format 5+, MoM only)
 If provided is a name of an event to trigger when a horror check is performed.  This will happen instead of any standard checks.
 
-### evadeevent (MoM only)
+### evadeevent (Format 5+, MoM only)
 If provided is a name of an event to trigger when an evade check is performed.  This will happen instead of any standard checks.
 
 ## Text
