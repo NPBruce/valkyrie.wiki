@@ -19,6 +19,12 @@ Amount of health the monster has.
 ### healthperhero
 Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
 
+### horrorevent
+If provided is a name of an event to trigger when a horror check is performed.  This will happen instead of any standard checks.
+
+### evadeevent
+If provided is a name of an event to trigger when an evade check is performed.  This will happen instead of any standard checks.
+
 ## Text
 ### \<sectionname\>.name
 Display name for the monster.
