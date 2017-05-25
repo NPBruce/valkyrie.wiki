@@ -49,5 +49,6 @@ When you click the blank line to add an image in the UI you will find the new im
 * Stack your UI layers in the correct order. In the event you are using a matte make sure that it is put on after your picture layer.
 * Don’t forget to make an event that removes the components when done. Otherwise the board will be obscured.
 * When using custom artwork keep fair use in mind. At least try to give the creator a chance to allow you to use their work with a credit in your scenario before just taking something off the internet.
+* Check out the [[Image Tutorial|TutorialImages]] for more tips how to pick good images.
 
 
