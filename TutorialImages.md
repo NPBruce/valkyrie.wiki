@@ -1,6 +1,6 @@
-When picking images for scenarios and quests, you might want to make sure, your art is fitting to the rest of the original content. The Decent and Mansions Of Madness art is from the artist [Henning Ludvigsen](http://henning.deviantart.com/), [Anthony Foti](http://anthonyfoti.deviantart.com/) and others. You might want to check out their deviantart galleries for [Call Of Cthulhu](http://henning.deviantart.com/gallery/23644278/Call-of-Cthulhu) and [Descent](http://henning.deviantart.com/gallery/23644323/Board-Games) to get a better idea whats best.
+When picking images for scenarios and quests, you might want to make sure, your art is fitting to the rest of the original content. The Decent and Mansions Of Madness art is from the artist [Henning Ludvigsen](http://henning.deviantart.com/), [Anthony Foti](http://anthonyfoti.deviantart.com/) and others. You might want to check out their deviantart galleries for [Call Of Cthulhu](http://henning.deviantart.com/gallery/23644278/Call-of-Cthulhu) and [Descent](http://henning.deviantart.com/gallery/23644323/Board-Games) to get a better idea of the art style.
 
-The art design prefers colorfull drawings with realistic, non-cartoony characters and [is used in most Fantasy Flight Games boardgames](http://www.deviantart.com/tag/fantasyflightgames). 
+The art design prefers colorfull drawings with realistic, non-cartoony characters and [is used in most Fantasy Flight Games boardgames](http://www.deviantart.com/tag/fantasyflightgames). Most of the scenes are well lit, they may appear dark to you, but everything in it is quite visible.
 
 Here is an example of such an image:
 
