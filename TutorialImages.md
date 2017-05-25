@@ -8,4 +8,4 @@ Here is an example of such an image:
 
 ## Licenses
 
-Most of the images you find online are not free to distribute, even if it states on the site, that is is a free image. If you don't want to find yourself in trouble, pick images that are public domain, licensed as [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) or [CC-BY](https://creativecommons.org/licenses/by/2.0/). You might find images at [pixabay](https://pixabay.com).
+Most of the images you find online are not free to distribute, even if it states on the site, that it is a free image. If you don't want to find yourself in trouble, pick images that are public domain, licensed as [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) or [CC-BY](https://creativecommons.org/licenses/by/2.0/). You might find images at [pixabay](https://pixabay.com).
