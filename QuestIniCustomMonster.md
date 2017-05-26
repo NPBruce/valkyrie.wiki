@@ -11,7 +11,11 @@ Relative path to image to use for the monster.
 Relative path to image to use for the monster placement (medium and massive monsters).
 
 ### activation
+D2E:
 A space separated list of monster activations, can include standard and custom activations.
+
+MoM:
+If provided is a name of an event to trigger when a monster activates.  This will happen instead of any standard activations.
 
 ### health
 Amount of health the monster has.
