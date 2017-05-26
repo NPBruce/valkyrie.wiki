@@ -8,7 +8,7 @@ Here is an example of an image that comes close:
 
 You can use online tools like [Photo Mania](https://photomania.net), to convert a foto into a drawing. Here is an example of such a conversion using the "Sharp Paint" effect, download, reupload and using the "Wash Paint" effect.
 
-![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-macabre-1320072/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt2.jpg
+![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-macabre-1320072/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt2.jpg)
 
 ## Licenses
 
