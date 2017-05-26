@@ -1,14 +1,16 @@
 When picking images for scenarios and quests, you might want to make sure, your art is fitting to the rest of the original content. The Decent and Mansions Of Madness art is from the artists [Henning Ludvigsen](http://henning.deviantart.com/), [Anthony Foti](http://anthonyfoti.deviantart.com/), [Tiziano Baracchi](http://thaldir.deviantart.com) and others. You might want to check out their deviantart galleries for [Call Of Cthulhu](http://henning.deviantart.com/gallery/23644278/Call-of-Cthulhu) and [Descent](http://henning.deviantart.com/gallery/23644323/Board-Games) to get a better idea of the art style.
 
-The art design prefers colorfull drawings with realistic, non-cartoony characters and [is used in most Fantasy Flight Games boardgames](http://www.deviantart.com/tag/fantasyflightgames). Most of the scenes are well lit, they may appear dark to you, but everything in it is quite visible.
+The art design prefers colorfull drawings with realistic, non-cartoony characters and [is used in most Fantasy Flight Games boardgames](http://www.deviantart.com/tag/fantasyflightgames). Most of the scenes are well lit. They may appear dark to you, but everything in it is quite visible.
 
 Here is an example of an image that comes close:
 
 ![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-weiblich-1338815/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt.jpg)
 
-You can use online tools like [Photo Mania](https://photomania.net), to convert a foto into a drawing. Here is an example of such a conversion using the "Sharp Paint" effect, download, reupload and using the "Wash Paint" effect. If you are skilled enough, you can use the foto as a template and draw over it, adding lights and white highlights.
+You can use online tools like [Photo Mania](https://photomania.net), to convert a foto into a drawing. Here is an example of such a conversion using the "Sharp Paint" effect, download, reupload and using the "Wash Paint" effect.
 
 ![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-macabre-1320072/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt2.jpg)
+
+If you are skilled enough, you can use the foto as a template and draw over it, adding lights and highlights.
 
 ## Licenses
 
