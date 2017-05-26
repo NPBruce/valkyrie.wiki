@@ -15,6 +15,7 @@ NOTE: This is in development and subject to change
 * Support quota var output
 * MoM: inspect added to QItem
 * MoM: Added horrorevent and evadeevent to CustomMonster
+* MoM: New monster activation system uses events, Activation components are Depriciated
 
 # Format 4
 * Changed #fire var to $fire
