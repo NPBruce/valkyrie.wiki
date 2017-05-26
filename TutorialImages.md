@@ -2,9 +2,11 @@ When picking images for scenarios and quests, you might want to make sure, your 
 
 The art design prefers colorfull drawings with realistic, non-cartoony characters and [is used in most Fantasy Flight Games boardgames](http://www.deviantart.com/tag/fantasyflightgames). Most of the scenes are well lit, they may appear dark to you, but everything in it is quite visible.
 
-Here is an example of such an image:
+Here is an example of an image that comes close:
 
 ![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-weiblich-1338815/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt.jpg)
+
+You can use online tools like [Photo Mania](https://photomania.net), to convert a foto into a drawing.
 
 ## Licenses
 
