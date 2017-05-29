@@ -10,7 +10,7 @@ You can use online tools like [Photo Mania](https://photomania.net), to convert 
 
 ![CC0 licensed image (source: https://pixabay.com/de/gothic-fantasie-dunkel-macabre-1320072/)](https://github.com/NPBruce/valkyrie/blob/master/wiki/ExampleArt2.jpg)
 
-If you are skilled enough, you can use the foto as a template and draw over it, adding lights and highlights.
+If you are skilled enough, you can use the foto as a template and draw over it, adding lights and highlights. Henning Ludvigsen also has tons of tutorials on [his homepage](http://www.henningludvigsen.com/tutorials/).
 
 ## Licenses
 
