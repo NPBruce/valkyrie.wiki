@@ -1,5 +1,5 @@
 # Mansions of Madness
-[[Scenario Creation Tutorial|ScenarioCreationTutorial]]
+[[Scenario Creation Tutorial|TutorialScenarioCreation]]
 
 [[Mythos Events|TutorialMythosEvents]]
 
