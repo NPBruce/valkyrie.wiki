@@ -50,5 +50,5 @@ When you click the blank line to add an image in the UI you will find the new im
 * Don’t forget to make an event that removes the components when done. Otherwise the board will be obscured.
 * When using custom artwork keep fair use in mind. At least try to give the creator a chance to allow you to use their work with a credit in your scenario before just taking something off the internet.
 * Check out the [[Image Tutorial|TutorialImages]] for more tips how to pick good images.
-
+* Test your layout at 16x9 and 19x10 resolution.  If you want it stretched vertically not horizontally change the units, but make sure that everything that needs to line up uses the same units.
 
