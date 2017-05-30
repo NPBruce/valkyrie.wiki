@@ -1,10 +1,10 @@
 # Mansions of Madness
-[[Scenario Creation Tutorial|TutorialScenarioCreation]]
+[[Scenario Creation|TutorialScenarioCreation]]
 
 [[Mythos Events|TutorialMythosEvents]]
 
 # Descent Journeys in the Dark
-[[Quest Creation Tutorial|QuestCreationTutorial]]
+[[Quest Creation|QuestCreationTutorial]]
 
 # Common
 [[Quota Events|TutorialQuotaEvents]]
