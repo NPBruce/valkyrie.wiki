@@ -26,7 +26,3 @@
 * {MAD21}
 * {MAD22}
 * {MAD23}
-
-[[Base Game|SpecialSymbolsMomBaseGame]]
-
-[[Beyond The Threshold|SpecialSymbolsMomBeyondTheThreshold]]
