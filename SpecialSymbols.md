@@ -101,7 +101,7 @@
 * {c:QItemSpellWither}
 * {c:QItemSpellWrack}
 
-##Beyond the Threshold
+## Beyond the Threshold
 
 ### Common Items
 * {c:QItemCommon25Automatic}
