@@ -99,4 +99,4 @@
 * {c:QItemSpellInstillBravery}
 * {c:QItemSpellShriveling}
 * {c:QItemSpellWither}
-* {c:QItemSpellWrack
+* {c:QItemSpellWrack}
