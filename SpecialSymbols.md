@@ -27,7 +27,7 @@
 * {MAD22}
 * {MAD23}
 
-[[Roadmap|SpecialSymbolsMomBaseGame]]
+[[Base Game|SpecialSymbolsMomBaseGame]]
 
 ## Beyond the Threshold
 
