@@ -53,9 +53,6 @@ See [[Event|QuestIniEvent]].
 ### trigger
 See [[Event|QuestIniEvent]].
 
-### conditions
-See [[Event|QuestIniEvent]]..
-
 ### operations
 See [[Event|QuestIniEvent]].
 
