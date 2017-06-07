@@ -2,12 +2,16 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 6      | 1.3.0b          | -               |
 | 5      | 1.2.0a          | -               |
 | 4      | 1.1.0a          | -               |
 | 3      | 0.9             | -               |
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 6
+* QItem can be removed in an event
 
 # Format 5
 * Added image, authors, difficulty, length and hero count controls to Quest
