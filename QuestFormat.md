@@ -11,6 +11,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 | 0      | -               | 0.9             |
 
 # Format 6
+NOTE: This is under development and subject to change
 * QItem can be removed in an event
 
 # Format 5
