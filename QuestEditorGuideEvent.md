@@ -39,7 +39,7 @@ Go the the [[Next Events|QuestEditorGuideEventNextEvents]] configuration screen.
 
 ## Dialog
 
-Content of the event to be displayed. See [[list of default texts and symbols|SpecialSymbols]]. You can reference other dialog text by writing `{qst:<event name>.text}`.
+Content of the event to be displayed. See [[list of default texts and symbols|SpecialSymbols]]. You can reference  dialog text of another event by writing `{qst:<event name>.text}`. This function comes in handy if you have more than one event with the same dialog text.
 
 ## Trigger
 
