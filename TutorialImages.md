@@ -14,7 +14,7 @@ If you are skilled enough, you can use the foto as a template and draw over it, 
 
 ### Mansions of Madness
 
-Most of the characters and scenes combine the action pulp setting with lovecraftian horror. The offical concept book called [The Investigators of Arkham](https://www.fantasyflightgames.com/en/the-investigators-of-arkham-horror/) is a compelling guide if you want to delve deeper into the character concept.
+Most of the characters and scenes combine the [action pulp](https://en.wikipedia.org/wiki/Pulp_noir) setting with lovecraftian horror. The offical concept book called [The Investigators of Arkham](https://www.fantasyflightgames.com/en/the-investigators-of-arkham-horror/) is a compelling guide if you want to delve deeper into the character concept.
 
 ## Licenses
 
