@@ -14,6 +14,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 NOTE: This is under development and subject to change
 * QItem can be removed in an event
 * Var conditions no longer available on Tokens
+* MoM: Conversion kit requirements split into components
 
 # Format 5
 * Added image, authors, difficulty, length and hero count controls to Quest
