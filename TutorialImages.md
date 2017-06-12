@@ -16,6 +16,8 @@ If you are skilled enough, you can use the foto as a template and draw over it, 
 
 Most of the characters and scenes combine the [action pulp](https://en.wikipedia.org/wiki/Pulp_noir) setting with lovecraftian horror. The offical concept book called [The Investigators of Arkham](https://www.fantasyflightgames.com/en/the-investigators-of-arkham-horror/) is a compelling guide if you want to delve deeper into the character concept.
 
+**Fonts:**
+* Text = [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html)
 ## Licenses
 
 Most of the images you find online are not free to distribute, even if it states on the site, that it is a free image. If you don't want to find yourself in trouble, pick images that are public domain, licensed as [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) or [CC-BY](https://creativecommons.org/licenses/by/2.0/). You might find images at [pixabay](https://pixabay.com) or [flickr](https://www.flickr.com/search/?license=9&advanced=1&safe_search=3&text=enter%20your%20search%20terms%20via%20the%20link%20in%20your%20browsers%20adress%20bar%20because%20flickrs%20search%20sucks).
