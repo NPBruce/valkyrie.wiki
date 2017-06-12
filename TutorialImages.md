@@ -18,7 +18,7 @@ Most of the characters and scenes combine the [action pulp](https://en.wikipedia
 
 **Fonts:**
 * Text = [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html) (Public Domain)
-* Investigator Sheet Numbers = [Old Newspaper Types By Manfred Klein](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) (Free for personal use only)
+* Numeric Text = [Old Newspaper Types By Manfred Klein](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) (Free for personal use only)
 
 ## Licenses
 
