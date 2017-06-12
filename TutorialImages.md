@@ -18,6 +18,8 @@ Most of the characters and scenes combine the [action pulp](https://en.wikipedia
 
 **Fonts:**
 * Text = [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html)
+* Investigator Sheet Numbers = [Old Newspaper Types By Manfred Klein](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes)
+
 ## Licenses
 
 Most of the images you find online are not free to distribute, even if it states on the site, that it is a free image. If you don't want to find yourself in trouble, pick images that are public domain, licensed as [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) or [CC-BY](https://creativecommons.org/licenses/by/2.0/). You might find images at [pixabay](https://pixabay.com) or [flickr](https://www.flickr.com/search/?license=9&advanced=1&safe_search=3&text=enter%20your%20search%20terms%20via%20the%20link%20in%20your%20browsers%20adress%20bar%20because%20flickrs%20search%20sucks).
