@@ -16,7 +16,8 @@ If you are skilled enough, you can use the foto as a template and draw over it, 
 
 Most of the characters and scenes combine the [action pulp](https://en.wikipedia.org/wiki/Pulp_noir) setting with lovecraftian horror. The offical concept book called [The Investigators of Arkham](https://www.fantasyflightgames.com/en/the-investigators-of-arkham-horror/) is a compelling guide if you want to delve deeper into the character concept.
 
-**Fonts:**
+#### Fonts
+
 * Text = [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html) (Public Domain)
 * Numeric Text = [Old Newspaper Types By Manfred Klein](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) (Free for personal use, commercial use requires donation)
 
