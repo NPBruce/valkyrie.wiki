@@ -19,7 +19,7 @@ Most of the characters and scenes combine the [action pulp](https://en.wikipedia
 #### Fonts
 
 * Text = [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html) (Public Domain)
-* Numeric Text = [Old Newspaper Types By Manfred Klein](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) (Free for personal use, commercial use requires donation)
+* Numeric Text = [Old Newspaper Types](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) By [Manfred Klein](http://manfred-klein.ina-mar.com/) (Manfred’s fonts are free for private and charity use. They are even free for commercial use – but if there’s any profit, pls make a donation to organizations like Doctors Without Borders. These fonts can NOT be included in any compilation CDs, disks or products, either commercial or shareware unless prior permission granted. All typefaces were created by Manfred Klein 2001-2008.)
 
 ## Licenses
 
