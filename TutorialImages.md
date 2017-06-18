@@ -19,6 +19,7 @@ Most of the characters and scenes combine the [action pulp](https://en.wikipedia
 #### Fonts
 
 * [Old Newspaper Types](https://www.fontzillion.com/fonts/manfred-klein/old-newspaper-types?utm_source=fontsquirrel.com&utm_medium=matcherator_link&utm_campaign=oldnewspapertypes) By [Manfred Klein](http://manfred-klein.ina-mar.com/) for most of the Texts (Free for non-comercial use. Commercial use requires charity donation.<a href="#font1" id="font1"><sup>1</sup></a>)
+* [Bleeding Cowboys](http://www.dafont.com/de/bleeding-cowboys.font) is used in the Mansions of Madness Logo (Free for private use.<a href="#font2" id="font2"><sup>2</sup></a>) 
 * [Caslon Antique](http://www.1001fonts.com/caslon-antique-font.html) for Texts (Public Domain)
 
 ## Licenses
@@ -27,3 +28,5 @@ Most of the images you find online are not free to distribute, even if it states
 
 ## Footnotes
 <a id="font1" href="#font1"><sup>1</sup></a> Manfred’s fonts are free for private and charity use. They are even free for commercial use – but if there’s any profit, pls make a donation to organizations like Doctors Without Borders. These fonts can NOT be included in any compilation CDs, disks or products, either commercial or shareware unless prior permission granted. All typefaces were created by Manfred Klein 2001-2008
+
+<a id="font2" href="#font2"><sup>2</sup></a> "Bleeding Cowboys" by Segments Design is free for private use. Commercial use requires you to contact the author at: gyom.typo@gmail.com
