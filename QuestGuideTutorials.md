@@ -3,6 +3,12 @@
 
 [[Mythos Events|TutorialMythosEvents]]
 
+## Portuguese
+
+[Scenario Creation](https://www.youtube.com/watch?v=u5nkbid91gE)
+
+[Scenario Editor](https://www.youtube.com/watch?v=WqYUwvvCM-Q)
+
 # Descent Journeys in the Dark
 [[Quest Creation|QuestCreationTutorial]]
 
