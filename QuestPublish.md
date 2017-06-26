@@ -13,7 +13,7 @@ Users can create a pull request to add their quest, or send it to a developer to
 To publish by pull request, you just have to:
 1. Goto https://github.com/NPBruce/valkyrie-questdata press the "Fork" Button. Click on your user icon and goto "Your Profile". Click on your own "valkyrie-questdata" repository.
 1. Navigate to: `https://github.com/<your username here>/valkyrie-questdata/tree/master/source/<game type here ("MoM" or "D2E")>`
-1. Add a sub folder with your scenario name and place your files in it.
+1. Add a sub folder with by pressing on "Create New File", input `<scenario name>/`. Then drag your files in the window.
 1. After that go from "Code" to "Pull Request" and create one in `NPBruce/master` there. 
 
 Once the new files are added, the build script is used to create a valkyrie package of the quest and add the package to the online store here:
