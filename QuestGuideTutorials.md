@@ -13,6 +13,8 @@
 [[Quest Creation|QuestCreationTutorial]]
 
 # Common
+[[Image Usage|TutorialImages]]
+
 [[Quota Events|TutorialQuotaEvents]]
 
 [[QItem Usage|TutorialQItemUsage]]
