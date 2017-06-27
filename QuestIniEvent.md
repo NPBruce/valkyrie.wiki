@@ -91,6 +91,7 @@ Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|Val
 * "+" Add Value to Var
 * "*" Multiply Var by Value
 * "/" Divide Var by Value
+* "%" Modulus Var by Value
 
 #### Value
 Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
