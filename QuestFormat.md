@@ -14,6 +14,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 # Format 7
 WARNING: Development format, subject to change
 * Modulus operation added to vars
+* MoM: Added tower puzzle
 
 # Format 6
 * QItem can be removed in an event
