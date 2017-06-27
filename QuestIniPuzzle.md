@@ -3,7 +3,7 @@ A puzzle event displays a puzzle to be solved.  The puzzle can be closed and puz
 
 ## Functional
 ### class
-The type of puzzle.  Options are "slide", "image" and "code".
+The type of puzzle.  Options are "slide", "image", "code" and "tower" (Format 7+).
 
 ### image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
@@ -18,6 +18,7 @@ Puzzle difficulty level (default 4):
 * slide: Minimum moves required to solve puzzle (if not available, the closest easier puzzle will be picked)
 * image: Number of horizontal puzzle pieces
 * code: Length of code
+* tower: Mimimum moves required to sovle puzzle
 
 ### puzzlealtlevel
 Secondary puzzle difficulty level (default 3):
