@@ -24,7 +24,9 @@ Optional quest difficulty from 0 (easiest) to 1 (hardest).  If provided and not 
 Optional minimum hero count for quest, defaults to 2.
 
 ### maxhero (Format 5+)
-Optional maximum hero count for quest.  Defaults to 4 for D2E and 5 for MoM, cannot be set higher than the default.
+Optional maximum hero count for quest.  Defaults to 4 for D2E and 5 for MoM.
+
+Maximum of 4 for D2E and 5/10 (format 7+) for MoM.
 
 ### lengthmin (Format 5+)
 Optional quest duration to show on quest selection.
