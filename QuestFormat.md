@@ -16,6 +16,7 @@ WARNING: Development format, subject to change
 * Modulus operation added to vars
 * MoM: Added tower puzzle
 * MoM: Allow 10 investigators
+* MoM: CustomMonsters can set horror/awareness
 
 # Format 6
 * QItem can be removed in an event
