@@ -29,6 +29,12 @@ If provided is a name of an event to trigger when a horror check is performed.  
 ### evadeevent (Format 5+, MoM only)
 If provided is a name of an event to trigger when an evade check is performed.  This will happen instead of any standard checks.
 
+### horror (Format 7+, MoM only)
+The horror rating shown on during horror checks.
+
+### awareness (Format 7+, MoM only)
+The awareness shown during evade checks.
+
 ## Text
 ### \<sectionname\>.name
 Display name for the monster.
