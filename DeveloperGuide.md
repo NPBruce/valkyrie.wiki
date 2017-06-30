@@ -39,13 +39,19 @@ There are some things you can do without Unity, but most things will require you
 ### Visual Studio
 Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor.  The free version is fine.  Additionally there is a solution under 'libraries' which is a a visual studio product, but this can be edited without VS if required.
 
-## Editing
-
 ## Building
+### All
 On windows the entire project can be built for all supported platforms using the provided build.bat provided:
 
 1. .NET framework 4.0.30319 is installed
 1. Unity is installed
 
 For packaging 7-zip must be  installed in "C:\Program Files\7-Zip\" and nsis must be installed.
+
+### Libraries
+The libraries solution can be built in visual studio, or using msbuild.  Note that the output of this build is also under version control, so that unity can be used without needing to build this.
+
+### Unity
+The unity project can be built in unity manually.
+
 
