@@ -1,0 +1,44 @@
+# Developer Guide
+This contains key information to work on Valkyrie, but may not be complete and/or up to date.  If in doubt, just ask.  Before making changes it is a good idea to get in contact, to avoid duplicated work or conflicting design direction.
+
+## Source Control
+Valkyrie is stored on github, you are here!  The official page is a person page from NPBruce, but anyone can fork it, make changes and submit pull requests.  Issues are also open for bug reports and feature requests.
+
+### master
+The master branch contains the stable version of Valkyrie.  When a development version is ready for release it is merged to this branch.  When a bug fix is applied to the stable release it is branched from and merged to here, and merged to the development branch.
+
+### development
+This branch is where all non critical bugs and features are done.  As a general rule all work is branched from and merged to this branch.  It is recommended that you use NPBruce/development and <user>/feature branches without multiple origins in git.
+
+### tags
+All releases are tagged when built and uploaded.  Once an upload is made the version must be changed and a new tag created if any changes are required.
+
+## Versions
+### Major Versions
+Currently 1, this will update on significant milestones worthy of external note.  Adding stable Imperial Assault support is the current target for version 2.
+
+### Minor Versions
+This is incremented for all features and non-critical bug fix releases.  It may have a quest format increment as part of the release.  As far as possible existing save games are to be supported.
+
+### Patch Versions
+This is incremented for critical bug fixes that cannot wait for the next minor release.  It is not allowed to increment the quest format.
+
+### Quest Format
+Incremented whenever non back compatible changes are made to the quest data.  See [[QuestFormat]].
+
+## Development Environment
+### Git
+You will need Git to work on the project.  A GUI like Sourcetree may also be helpful.
+
+### Text Editor
+You will need one for various things, as a general rule all files are unicode, so any unicode editor will be fine.  Please do not use notepad, it is very good at breaking file formatting.
+
+### Unity
+There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1.  The free version of Unity is required.
+
+### Visual Studio
+Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor.  The free version is fine.  Additionally there is a solution under 'libraries' which is a a visual studio product, but this can be edited without VS if required.
+
+## Editing
+
+
