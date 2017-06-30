@@ -34,6 +34,8 @@ There is a create package option in the tools menu of the editor.  It will creat
 
 It is important to ensure that there are no spaces in any file names.  If there are spaces in the package name rename the directory from inside `%AppData%/Valkyrie`.  If there are spaces in the thumbnail image rename it and update any references to the image in the editor.
 
+Also note that any quests which are included in the pacakged quest directory will be included in the same package.
+
 ## Upload
 These three files must be uploaded to the internet with the same path, and so that public http/https requests can be used to download the files.  It is recommended to use github, you can create your own repository add the files, though other services can also be used.
 
