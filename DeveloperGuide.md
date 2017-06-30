@@ -23,6 +23,9 @@ This is incremented for all features and non-critical bug fix releases.  It may 
 ### Patch Versions
 This is incremented for critical bug fixes that cannot wait for the next minor release.  It is not allowed to increment the quest format.
 
+### Prerelease Versions
+All builds ending in a letter are prerelease builds for testing.
+
 ### Quest Format
 Incremented whenever non back compatible changes are made to the quest data.  See [[QuestFormat]].
 
@@ -54,4 +57,34 @@ The libraries solution can be built in visual studio, or using msbuild.  Note th
 ### Unity
 The unity project can be built in unity manually.
 
+## Release
 
+### PreRelease
+1. Update version number
+1. Update questdata version (if required)
+1. build.bat
+1. Test
+1. Tag
+1. Write changelog against tag
+1. Upload build against tag
+1. Release
+
+### Minor Release
+1. Merge to master from development
+1. Update version number
+1. build.bat
+1. Test
+1. Tag
+1. Write changelog against tag
+1. Upload build against tag
+1. Release
+
+### Patch Release
+1. Merge to master from fix branch
+1. Update version number
+1. build.bat
+1. Test
+1. Tag
+1. Write changelog against tag
+1. Upload build against tag
+1. Release
