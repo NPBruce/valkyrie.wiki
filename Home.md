@@ -41,5 +41,7 @@ For Linux there is no automatic import either:
 
 [[Roadmap|https://github.com/NPBruce/valkyrie/milestones]]
 
+[[Valkyrie Development|DeveloperGuide]]
+
 [1]: https://github.com/NPBruce/valkyrie/releases/latest
 [2]: https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ButtonDownload.png (https://github.com/NPBruce/valkyrie/releases/latest)
