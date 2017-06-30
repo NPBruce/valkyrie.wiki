@@ -41,4 +41,11 @@ Visual Studio is used to edit code within Unity, however there are other options
 
 ## Editing
 
+## Building
+On windows the entire project can be built for all supported platforms using the provided build.bat provided:
+
+1. .NET framework 4.0.30319 is installed
+1. Unity is installed
+
+For packaging 7-zip must be  installed in "C:\Program Files\7-Zip\" and nsis must be installed.
 
