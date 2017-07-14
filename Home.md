@@ -15,7 +15,7 @@ Requires the install of the FGG app related to the boardgame you want to play:
 ## Windows
 Copy the installation from the zip file into a folder like `C:\Program Files (x86)\valkyrie`. 
 
-If you want to play Mansions Of Madness, you need the app version 1.3.5 from Steam. First download the latest version (1.3.6). Then open the Steam Console (Copy `steam://nav/console` to your browsers adress bar and hit Enter) and paste in `download_depot 478980 478981 1649879936853175581` and hit Enter. After the download, the console will point you to the location, where your installation is stored (Usually `C:\Program Files (x86)\Steam\steamapps\common\Mansions of Madness`). Delete the files in your current Mansions Of Madness installation and replace them with the files from the Steam Console.
+If you want to play Mansions Of Madness, you need the app version 1.3.5 from Steam. First download the latest version (1.3.6). Then open the Steam Console (Copy `steam://nav/console` to your browsers adress bar and hit Enter) and paste in `download_depot 478980 478981 1649879936853175581` and hit Enter. After the download, the console will point you to the location, where your installation is stored. Delete the files in your current Mansions Of Madness installation (Usually `C:\Program Files (x86)\Steam\steamapps\common\Mansions of Madness`) and replace them with the files from the Steam Console.
 
 The import might take a minute, so don't be too hasty. If importing does not complete, please run the valkyrie.exe as Administrator (right click → Run As administrator).
 
