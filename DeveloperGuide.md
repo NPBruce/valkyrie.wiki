@@ -1,6 +1,10 @@
 # Developer Guide
 This contains key information to work on Valkyrie, but may not be complete and/or up to date.  If in doubt, just ask.  Before making changes it is a good idea to get in contact, to avoid duplicated work or conflicting design direction.
 
+## Translations
+
+See the specific [[Translations]] page.
+
 ## Source Control
 Valkyrie is stored on github, you are here!  The official page is a personal page of NPBruce, but anyone can fork it, make changes and submit pull requests.  Issues are also open for bug reports and feature requests.
 
