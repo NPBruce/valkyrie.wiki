@@ -13,15 +13,11 @@ Requires the install of the FGG app related to the boardgame you want to play:
 * **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
 
 ## Windows
-Copy the installation from the zip file into a folder like `C:\Program Files (x86)\valkyrie`. 
-
-If you want to play Mansions Of Madness, you need the app version 1.3.5 from Steam or you can try the [latest prerelease of Valkyrie](https://github.com/NPBruce/valkyrie/releases/tag/prerelease%2F1.4%2Fv1.4.0b). First download the latest version (1.3.6). Then open the Steam Console (Copy `steam://nav/console` to your browsers adress bar and hit Enter) and paste in `download_depot 478980 478981 1649879936853175581` and hit Enter. After the download, the console will point you to the location, where your installation is stored. Delete the files in your current Mansions Of Madness installation (Usually `C:\Program Files (x86)\Steam\steamapps\common\Mansions of Madness`) and replace them with the files from the Steam Console.
+Run the installer and install to desired location, then start Valkyrie.
 
 The import might take a minute, so don't be too hasty. If importing does not complete, please run the valkyrie.exe as Administrator (right click → Run As administrator).
 
 ## Mac OS
-
-If you want to play Mansions Of Madness, you need the app version 1.3.5 from Steam or you can try the [latest prerelease of Valkyrie](https://github.com/NPBruce/valkyrie/releases/tag/prerelease%2F1.4%2Fv1.4.0b). First download the latest version (1.3.6). Then open the Steam Console (Copy `steam://nav/console` to your browsers adress bar and hit Enter) and paste `download_depot 478980 478982 1383085296775849223` and hit Enter. After the download, the console will point you to the location, where your installation is stored. Delete the files in your current Mansions Of Madness installation and replace them with the files from the Steam Console.
 
 Mac OS Gatekeeper must be disabled:
 
