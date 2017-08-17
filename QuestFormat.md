@@ -2,11 +2,11 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 7      | 1.4.0a          | -               |
-| 6      | 1.3.0b          | -               |
-| 5      | 1.2.0a          | -               |
-| 4      | 1.1.0a          | -               |
-| 3      | 0.9             | 1.4.0c          |
+| 7      | 1.4.0           | -               |
+| 6      | 1.3.0           | -               |
+| 5      | 1.2.0           | -               |
+| 4      | 1.1.0           | -               |
+| 3      | 0.9             | 1.4.0           |
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
