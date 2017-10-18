@@ -1,11 +1,24 @@
 This is a link list of various external sources for games supported by Valkyrie.
 
+# Descent: Journeys in the Dark (Second Edition)
+
+* [FGG Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition)
+* [FGG Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition)
+* [Steam Portal Page](http://store.steampowered.com/app/477200/Descent_Road_to_Legend)
+* [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
+* [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
+
+# German
+* [Heidelberger Spieleverlag Portal Page](http://www.heidelbaer.de/dyn/products/detail?ArtNr=HEi0600)
+* [Heidelberger Spieleverlag Forum](https://forum.asmodee.de/viewforum.php?f=853)
+
 # Mansions Of Madness Second Edition
 
-* [FFG Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition/)
-* [FFG Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition/)
+* [FFG Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition)
+* [FFG Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition)
+* [Steam Portal Page](http://store.steampowered.com/app/478980/Mansions_of_Madness)
+* [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
 * [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
-* [Steam Portal Page](http://store.steampowered.com/app/478980/Mansions_of_Madness/)
 
 ## German
 
