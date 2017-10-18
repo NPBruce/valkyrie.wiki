@@ -19,6 +19,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * [Steam Portal Page](http://store.steampowered.com/app/478980/Mansions_of_Madness)
 * [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
 * [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
+* [Reddit](https://www.reddit.com/r/MansionsOfMadness2E/)
 
 ## German
 
