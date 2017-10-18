@@ -4,8 +4,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 * [FGG Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition)
 * [FGG Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition)
-* [Steam Portal Page](http://store.steampowered.com/app/477200/Descent_Road_to_Legend)
-* [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
+* Apps [Windows](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
 * [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
 
 ## German
@@ -16,8 +15,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 * [FFG Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition)
 * [FFG Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition)
-* [Steam Portal Page](http://store.steampowered.com/app/478980/Mansions_of_Madness)
-* [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
+* Apps [Windows](http://store.steampowered.com/app/478980/Mansions_of_Madness), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
 * [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
 * [Reddit](https://www.reddit.com/r/MansionsOfMadness2E/)
 
