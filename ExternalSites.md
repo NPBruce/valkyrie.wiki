@@ -8,7 +8,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * [Google Play App](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
 * [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
 
-# German
+## German
 * [Heidelberger Spieleverlag Portal Page](http://www.heidelbaer.de/dyn/products/detail?ArtNr=HEi0600)
 * [Heidelberger Spieleverlag Forum](https://forum.asmodee.de/viewforum.php?f=853)
 
