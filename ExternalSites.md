@@ -5,6 +5,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **FGG** [Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition), [Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition)
 * **Apps** [Windows](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
 * **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
+* **Reddit** [r/JourneysInTheDark](https://www.reddit.com/r/JourneysInTheDark)
 
 ## German
 * **Heidelberger Spieleverlag** [Portal Page](http://www.heidelbaer.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
