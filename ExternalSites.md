@@ -24,5 +24,6 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 ## Portuguese
 
+* **Facebook** [Scenario Creation Group](https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F178924655968738%2F#_=)
 * [Scenario Creation Tutorial #1](https://www.youtube.com/watch?v=u5nkbid91gE) [#2](https://www.youtube.com/watch?v=kIejWq2xXQc) [#3](https://www.youtube.com/watch?v=nAnooPkcrxg) [#4](https://www.youtube.com/watch?v=pDEiK_d4gW8) [#5](https://www.youtube.com/watch?v=TVo638_QYpE)
 * [Scenario Editor Tutorial](https://www.youtube.com/watch?v=WqYUwvvCM-Q)
