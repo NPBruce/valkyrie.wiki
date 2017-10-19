@@ -2,27 +2,23 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 # Descent: Journeys in the Dark (Second Edition)
 
-* [FGG Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition)
-* [FGG Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition)
-* Apps [Windows](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
-* [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
+* **FGG** [Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition), [Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition)
+* **Apps** [Windows](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
+* **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition)
 
 ## German
-* [Heidelberger Spieleverlag Portal Page](http://www.heidelbaer.de/dyn/products/detail?ArtNr=HEi0600)
-* [Heidelberger Spieleverlag Forum](https://forum.asmodee.de/viewforum.php?f=853)
+* **Heidelberger Spieleverlag** [Portal Page](http://www.heidelbaer.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
 
 # Mansions Of Madness Second Edition
 
-* [FFG Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition)
-* [FFG Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition)
-* Apps [Windows](http://store.steampowered.com/app/478980/Mansions_of_Madness), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
-* [BoardGameGeek Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
-* [Reddit](https://www.reddit.com/r/MansionsOfMadness2E/)
+* **FFG** [Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition), [FFG Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition)
+* **Apps** [Windows](http://store.steampowered.com/app/478980/Mansions_of_Madness), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
+* **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
+* **Reddit** [r/MansionsOfMadness2E](https://www.reddit.com/r/MansionsOfMadness2E/)
 
 ## German
 
-* [Heidelberger Spieleverlag Portal Page](https://www.heidelbaer.de/dyn/products/detail?ArtNr=HE622)
-* [Heidelberger Spieleverlag Forum](https://forum.asmodee.de/viewforum.php?f=869)
+* **Heidelberger Spieleverlag** [Portal Page](https://www.heidelbaer.de/dyn/products/detail?ArtNr=HE622), [Forum](https://forum.asmodee.de/viewforum.php?f=869)
 
 ## Portuguese
 
