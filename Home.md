@@ -19,7 +19,7 @@ The import might take a minute, so don't be too hasty. If importing does not com
 
 ## Mac OS
 
-Mac OS Gatekeeper must be disabled:
+Mac OS [Gatekeeper](https://support.apple.com/en-us/HT202491) must be disabled:
 
 1. In the Finder, locate the app you want to open. Don’t use Launchpad to do this. Launchpad doesn’t allow you to access the shortcut menu.
 1. Press the Control key and click the app icon, then choose Open from the shortcut menu.
