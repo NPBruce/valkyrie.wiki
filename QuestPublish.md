@@ -18,7 +18,7 @@ Also note that any quests which are included in the packaged quest directory wil
 # Upload
 These three files must be uploaded to the internet with the same path, and so that public http/https requests can be used to download the files. It is recommended to use github, you can create your own repository add the files, though other services can also be used.
 
-If you go for github, it is a good idea, to place the extracted package files somewhere in the same repository. That way changes to the source files can be tracked better and other users might supply fixes, collaborative changes or translations of your scenario (only if you wish).
+If you go for github, it is a good idea, to also place the extracted package files somewhere in the same repository. That way changes to the source files can be tracked better and other users might supply fixes, collaborative changes or translations of your scenario (only if you wish).
 
 # Add to Listing
 Submit an issue here:
