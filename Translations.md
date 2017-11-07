@@ -19,3 +19,19 @@ Submit changes as above, additional language files are added into content_pack.i
 ## Scenarios/Quests
 
 Each quest has a set of Localization files that can be translated.  Any text edited in Valkyrie will be saved as your current language setting.  Please see the author for submitting translations.
+
+The translation files have lines in the format `<key>,<value>` In next to all scenarios the `Localization.English.txt` file is the master file. For example: All keys that are missing in the `Localization.German.txt` (child file) will be taken from the master file. That's the reason, why most child files are much smaller. In most of the cases all lines with the value `{qst:<key>}` don't have to be copied to the child file. All lines that don't need to be translated, don't need to be copied over. Make sure to add your language file to the `quest.ini`:
+
+```
+...
+
+[QuestText]
+Localization.English.txt
+Localization.Spanish.txt
+Localization.German.txt
+Localization.French.txt
+
+...
+```
+
+If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all double values with `{qst:<key>}` references and add new keys for values that appear alot like "Continue".
