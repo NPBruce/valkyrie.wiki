@@ -21,6 +21,8 @@ These variables are read only and start with '#'
 * #\<content\>: Set for all content packs by id
     * 0: Content pack is not enabled
     * 1: Content pack is enabled
+* #Hero\<hero\>: Set if hero is present
+* #Class\<class\>: Set if class is present
 
 ## Used by Valkyrie
 These variables can be written to by quests and start with '$'.
