@@ -8,6 +8,12 @@ Includes editor for user built scenarios/quests.
 
 (https://github.com/NPBruce/valkyrie/releases/latest)
 
+# IMPORTANT!
+
+FFG Just released MoM 1.4, which doesn't work with the current stable release.  You can try the prerelease (which will probably work) here:
+
+https://github.com/NPBruce/valkyrie/releases/
+
 Requires the install of the FGG app related to the boardgame you want to play:
 * **Descent: Journeys in the Dark (Second Edition)** requires the [Descent: Road to Legend app](http://store.steampowered.com/app/477200/).
 * **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
