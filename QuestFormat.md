@@ -12,7 +12,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
-# Format 8
+# Format 8 (PRERELEASE)
 * Add #Hero variables
 * D2E: Add #Class variables
 * MoM: Removed 'ImageDeskBlood' (no longer in import)
