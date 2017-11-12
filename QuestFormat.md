@@ -15,6 +15,8 @@ As a general rule quests and scanarios can be openned and resaved to update form
 # Format 8 (PRERELEASE)
 * Add #Hero variables
 * D2E: Add #Class variables
+* MoM: Add SoA
+* MoM: element images to code puzzle
 * MoM: Removed 'ImageDeskBlood' (no longer in import)
 
 # Format 7
