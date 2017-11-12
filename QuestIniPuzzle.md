@@ -8,7 +8,7 @@ The type of puzzle.  Options are "slide", "image", "code" and "tower" (Format 7+
 ### image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
-For code class puzzles set to "symbol" to display symbols rather than numbers.
+For code class puzzles set to "symbol" to display symbols rather than numbers, or 'element' to display chemical symbols (Format 8+).
 
 ### skill
 The skill icon to display (see [[SpecialSymbols]]).
