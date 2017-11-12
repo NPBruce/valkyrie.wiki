@@ -89,6 +89,7 @@ Some happen in locations:
 * $mythosAtticStorage
 * $mythosClassroom
 * $mythosChapel
+* $mythosExhibit
 
 Some have other specifics:
 * #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
