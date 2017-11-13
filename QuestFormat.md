@@ -66,3 +66,6 @@ As a general rule quests and scanarios can be openned and resaved to update form
 * Rename 'UniqueMonster' to 'CustomMonster'
 * Allow another Spawn to be used as a monster type inside a Spawn
 * Add traitpool to spawn
+
+# Format 1
+First defined format level.
