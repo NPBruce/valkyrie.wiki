@@ -2,7 +2,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 8      | 1.6.0           | -               |
+| 8      | 1.6.0b          | -               |
 | 7      | 1.4.0           | -               |
 | 6      | 1.3.0           | -               |
 | 5      | 1.2.0           | -               |
