@@ -2,7 +2,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 8      | 1.6.0b          | -               |
+| 8      | 1.6.0           | -               |
 | 7      | 1.4.0           | -               |
 | 6      | 1.3.0           | -               |
 | 5      | 1.2.0           | -               |
@@ -12,7 +12,7 @@ As a general rule quests and scanarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
-# Format 8 (PRERELEASE)
+# Format 8
 * Add #Hero variables
 * D2E: Add #Class variables
 * MoM: Add Streets of Arkham components
