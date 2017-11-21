@@ -23,4 +23,4 @@ See also: [[DeveloperGuide]]
 
 ## Screenshots
 
-Screenshots can be made by holding <kdb>Vol-</kbd> + <kdb>Power</kdb>.
+Screenshots can be made by holding <kbd>Vol-</kbd> + <kbd>Power</kbd>.
