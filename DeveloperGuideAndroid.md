@@ -23,4 +23,4 @@ See also: [[DeveloperGuide]]
 
 ## Screenshots
 
-Screenshots can be made by holding <kbd>Vol-</kbd> + <kbd>Power</kbd>.
+Screenshots can be made by holding <kbd>Vol-</kbd> + <kbd>Power</kbd>. Some devices need <kbd>Home</kbd> + <kbd>Power</kbd> for it to work.
