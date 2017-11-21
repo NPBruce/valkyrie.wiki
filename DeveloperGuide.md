@@ -92,3 +92,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 1. Write changelog against tag
 1. Upload build against tag
 1. Release
+
+## Android
+
+See: [[DeveloperGuideAndroid]]
