@@ -4,7 +4,7 @@ See also: [[DeveloperGuide]]
 
 ## Android SDK
 
-1. To develop apps, you need the Android SDK. Just install [Android Studio](https://developer.android.com/studio/index.html).
+1. To develop apps, you need the Android SDK. Just install and update [Android Studio](https://developer.android.com/studio/index.html).
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd> and type in `control sysdm.cpl` and press <kbd>Enter</kbd>. Goto Advanced → Environment Variables. Under the System Variables add the entry named `ANDROID_HOME` with the value `%userprofile%\AppData\Local\Android\sdk`. Modify the `PATH `variable and add the path %ANDROID_HOME%\platform-tools and %ANDROID_HOME%\tools (remember to separate the paths with a semicolon ";" on Windows 7 or below).
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd> type in `cmd ` and press <kbd>Enter</kbd>. Type in `adb version` and press <kbd>Enter</kbd>. The command should succeed and display the ADB version.
 1. [Activate the Developer Options](https://www.greenbot.com/article/2457986/android/how-to-enable-developer-options-on-your-android-phone-or-tablet.html) on your Android device by entering Settings → About Device → Build number → Tap it 10 times. You will then find a new entry Settings → Developer Options on your device. Inside activate Android Debugging.
