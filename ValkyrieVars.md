@@ -26,6 +26,7 @@ These variables are read only and start with '#'
 
 ## Used by Valkyrie
 These variables can be written to by quests and start with '$'.
+* $end - After the current event end the quest (Format 9+)
 * $restock - If set to 1 will cause all items to reroll a new random item, will then reset to 0 any open stores must be closed
 
 ### Used in D2E
