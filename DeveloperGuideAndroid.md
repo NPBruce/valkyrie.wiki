@@ -17,7 +17,7 @@ See also: [[DeveloperGuide]]
 1. To see your console debug output press <kbd>Windows</kbd> + <kbd>R</kbd>. 
     1. Type in `cmd ` and press <kbd>Enter</kbd>. Type in `monitor` and press <kbd>Enter</kbd>. 
     1. Look at the logcat tab for the logs.
-    1. You may add a filter for the App Name `com.bruce.valkyrie` to only see the debug messages of the valkyrie app.
+    1. You may add a filter for the Application Name `com.bruce.valkyrie` to only see the debug messages of the valkyrie app.
     1. You can add a log output by using `ValkyrieDebug.Log("Hallo World");` inside the source.
 1. If you have no Android device or you want to test on different Android versions, you can [use Android Studio to setup an emulator](https://developer.android.com/studio/run/managing-avds.html).
 
