@@ -36,6 +36,15 @@ For Linux there is no automatic import either:
 1. Copy content/\<type\>/ffg from another imported installation or
 1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data
 
+# Android
+
+Install the official app using the Google Play Store. Start the official app and wait until the loading is complete (wait cursor inside the main menu). Enable Unknown Sources under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named Valkyrie in the App Launcher. Run it. Press import inside the app, it might take a while. After the import you are able to run the desired app.
+
+Remark: The current version is only a Pre Release with some known issues:
+
+* MOM 3x2 tiles are not scaled right
+* No pinch to zoom
+
 # See Also
 [[Quest Creation Guide|QuestGuide]]
 
