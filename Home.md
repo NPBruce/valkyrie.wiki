@@ -36,7 +36,7 @@ For Linux there is no automatic import either:
 1. Copy content/\<type\>/ffg from another imported installation or
 1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data
 
-# Android
+## Android
 
 Install the official app using the Google Play Store. Start the official app and wait until the loading is complete (wait cursor inside the main menu). Enable Unknown Sources under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Press import inside the app. The import might take a while. After the import you are able to run the desired app.
 
