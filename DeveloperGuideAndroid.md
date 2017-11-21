@@ -18,3 +18,4 @@ See also: [[DeveloperGuide]]
     1. Type in `cmd ` and press <kbd>Enter</kbd>. Type in `monitor` and press <kbd>Enter</kbd>. 
     1. Look at the logcat tab for the logs.
     1. You may add a filter for the App Name `com.bruce.valkyrie` to only see the debug messages of the valkyrie app.
+    1. You can add a log output by using `ValkyrieDebug.Log("Hallo World");` inside the source.
