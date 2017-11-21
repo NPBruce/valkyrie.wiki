@@ -38,7 +38,7 @@ For Linux there is no automatic import either:
 
 # Android
 
-Install the official app using the Google Play Store. Start the official app and wait until the loading is complete (wait cursor inside the main menu). Enable Unknown Sources under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named Valkyrie in the App Launcher. Run it. Press import inside the app, it might take a while. After the import you are able to run the desired app.
+Install the official app using the Google Play Store. Start the official app and wait until the loading is complete (wait cursor inside the main menu). Enable Unknown Sources under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Press import inside the app. The import might take a while. After the import you are able to run the desired app.
 
 Remark: The current version is only a Pre Release with some known issues:
 
