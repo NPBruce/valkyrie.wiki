@@ -8,7 +8,7 @@ See also: [[DeveloperGuide]]
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd> and type in `control sysdm.cpl` and press <kbd>Enter</kbd>. 
     1. Goto Advanced → Environment Variables. 
     1. Under the System Variables add an entry named `ANDROID_HOME` with the value `%userprofile%\AppData\Local\Android\sdk`. 
-    1. Modify the System Variable named `PATH` variable and add the path `%ANDROID_HOME%\platform-tools` and `%ANDROID_HOME%\tools` (remember to separate the paths with a semicolon ";" on Windows 7 or below. Windows 10 will show you a list, no manual separation needed).
+    1. Modify the System Variable named `PATH` and add the path `%ANDROID_HOME%\platform-tools` and `%ANDROID_HOME%\tools` (remember to separate the paths with a semicolon ";" on Windows 7 or below. Windows 10 will show you a list, no manual separation needed).
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd> type in `cmd ` and press <kbd>Enter</kbd>. Type in `adb version` and press <kbd>Enter</kbd>. The command should succeed and display the ADB version.
 1. [Activate the Developer Options](https://www.greenbot.com/article/2457986/android/how-to-enable-developer-options-on-your-android-phone-or-tablet.html) on your Android device by entering Settings → About Device → Build number → Tap it 10 times. You will then find a new entry Settings → Developer Options on your device. Inside activate Android Debugging.
 1. Connect your device to your computer via USB. A popup may appear on your Android device, asking for permission to connect to your PC via ADB. Allow it.
