@@ -35,12 +35,18 @@ The horror rating shown on during horror checks.
 ### awareness (Format 7+, MoM only)
 The awareness shown during evade checks.
 
+### attacks (Format 9+, MoM only)
+A space separated list of custom attack types and the number of custom attacks, with type and number ':' separated.  If a type is not provided default investigator attacks will be used.
+
 ## Text
 ### \<sectionname\>.name
 Display name for the monster.
 
 ### \<sectionname\>.info
 Text to display for monster info.
+
+### \<sectionname\>.Attack_\<type\>_\<num\>
+Text to display for investigator attack.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
