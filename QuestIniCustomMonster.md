@@ -52,6 +52,6 @@ Text to display for monster info.
 ### \<sectionname\>.Attack_\<type\>_\<num\>
 Text to display for investigator attack.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used/
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
 
 Back to [[QuestIniDetails]].
