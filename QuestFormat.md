@@ -16,6 +16,8 @@ As a general rule quests and scanarios can be openned and resaved to update form
 # Format 9 (PRERELEASE)
 * Add $end var
 * EventEnd component names no longer ends quest
+* MoM: Added spellattack and spelldefence item traits
+* MoM: Added custom investigator attacks
 
 # Format 8
 * Add #Hero variables
