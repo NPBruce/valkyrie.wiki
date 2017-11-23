@@ -45,11 +45,13 @@ Display name for the monster.
 ### \<sectionname\>.info
 Text to display for monster info.
 
-### \<sectionname\>.Attack_\<type\>_\<num\>
-Text to display for investigator attack.
-
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
+
+### \<sectionname\>.Attack_\<type\>_\<num\>
+Text to display for investigator attack.
+
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used/
 
 Back to [[QuestIniDetails]].
