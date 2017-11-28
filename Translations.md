@@ -34,4 +34,6 @@ Localization.French.txt
 ...
 ```
 
+The first line of your language file should start with `.,<language name>` like `.,German` for a german language file.
+
 If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all double values with `{qst:<key>}` references and add new lines with unique keys for values that appear alot like "Continue".
