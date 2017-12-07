@@ -43,6 +43,10 @@ https://github.com/NPBruce/valkyrie/releases
 
 Install the official app using the [Google Play Store](https://play.google.com/store). Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
 
+## iOS
+
+While we don't ship a client due to Apples forced App Store requirements, you can stream Valkyrie to iOS from your Windows PC using [KinoConsole](http://kinoconsole.kinoni.com). Just install Valkyrie and [KinoConsole Server](http://kinoconsole.kinoni.com/#server) on your PC. Start fresh installed "Kinoni Streamer" application, go to "Quick Launch", "Browse..." and add the Valkyrie.exe (usually found under `C:\Program Files (x86)\Valkyrie\Valkyrie.exe`). Install the App [KinoConsole](https://itunes.apple.com/de/app/kinoconsole-stream-pc-games/id965075144) from the App Store. If your iOS device and the PC are in the same WLAN, it should automatically detect the server and you will find "Valkyrie" in the list of launchable Apps. See also: [Official Setup Guide](http://kinoconsole.kinoni.com/iossetup.html).
+
 # See Also
 [[Quest Creation Guide|QuestGuide]]
 
