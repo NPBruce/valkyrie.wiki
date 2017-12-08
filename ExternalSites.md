@@ -3,7 +3,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 # Descent: Journeys in the Dark (Second Edition)
 
 * **FGG** [Portal Page](https://www.fantasyflightgames.com/en/products/descent-journeys-in-the-dark-second-edition), [Forum](https://community.fantasyflightgames.com/forum/224-descent-journeys-in-the-dark-second-edition), [Trailer](https://www.youtube.com/watch?v=zB-wXMjwwf4), [FAQ and Errata](https://images-cdn.fantasyflightgames.com/filer_public/11/98/11988124-5517-42a5-8048-1c8aa739fb52/descent_second_edition_faq_v16.pdf)
-* **Apps** [Windows/Mac](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
+* **Apps** [Windows/Mac](http://store.steampowered.com/app/477200/Descent_Road_to_Legend), Android ([Google Play](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl), [Amazon](https://www.amazon.com/Fantasy-Flight-Games-Road-Legend/dp/B01FG6TMLK)), [iOS](https://itunes.apple.com/de/app/road-to-legend/id1098000926?mt=8)
 * **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition), [Files](https://boardgamegeek.com/files/thing/104162), [Unofficial FAQ](https://boardgamegeek.com/wiki/page/Descent_Second_Edition_Unofficial_FAQ)
 * **Wikia** [descent2e](http://descent2e.wikia.com/wiki/Descent:_Journeys_in_the_Dark_(Second_Edition)_Wiki)
 * **Reddit** [r/JourneysInTheDark](https://www.reddit.com/r/JourneysInTheDark)
@@ -14,7 +14,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 # Mansions Of Madness Second Edition
 
 * **FFG** [Portal Page](https://www.fantasyflightgames.com/en/products/mansions-of-madness-second-edition), [Forum](https://community.fantasyflightgames.com/forum/506-mansions-of-madness-second-edition), [Trailer](https://www.youtube.com/watch?v=AWNyDHQUcMQ&feature=youtu.be)
-* **Apps** [Windows/Mac](http://store.steampowered.com/app/478980/Mansions_of_Madness), [Android](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
+* **Apps** [Windows/Mac](http://store.steampowered.com/app/478980/Mansions_of_Madness), Android ([Google Play](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [Amazon](https://www.amazon.com/Fantasy-Flight-Games-Villen-Wahnsinns/dp/B01JGO19QY)), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
 * **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
 * **Reddit** [r/MansionsOfMadness2E](https://www.reddit.com/r/MansionsOfMadness2E/)
 
