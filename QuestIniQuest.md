@@ -17,7 +17,7 @@ NOTE: For Mansions of Madness do not use RN or SM, use MoM1E/CotW/FA instead.
 ### hidden
 If set to true the quest will not be available for user selection.  Useful for second encounters, campaign stages and sub quests such as alternative layouts.
 
-###defaultlanguage
+### defaultlanguage
 The default language file. Missing keys from non default language files will be resolved from this file.
 
 ### image (Format 5+)
