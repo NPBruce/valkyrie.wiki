@@ -20,7 +20,7 @@ If set to true the quest will not be available for user selection.  Useful for s
 ### defaultlanguage
 The default language file. Missing keys from non default language files will be resolved from this file.
 
-See also: [[Translations]].
+See also: [[QuestIniQuestText]], [[Translations]].
 
 ### image (Format 5+)
 Optional relative path to a jpeg or PNG file to display on quest selection.  Will be displayed at 1:1 aspect.
