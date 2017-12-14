@@ -6,6 +6,8 @@ Section types:
 
 [[QuestData|QuestIniQuestData]]
 
+[[QuestText|QuestIniQuestText]]
+
 [[Tile|QuestIniTile]]
 
 [[Event|QuestIniEvent]]
