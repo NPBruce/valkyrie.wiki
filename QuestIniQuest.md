@@ -2,6 +2,9 @@
 The Quest section defines general quest information. Must exist in quest.ini.
 
 ## Functional
+### format
+See: [[QuestFormat]]
+
 ### type
 Can be D2E or MoM.
 
