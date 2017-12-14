@@ -12,3 +12,5 @@ Localization.Spanish.txt
 Localization.German.txt
 Localization.French.txt
 ```
+
+Back to [[QuestIniDetails]].
