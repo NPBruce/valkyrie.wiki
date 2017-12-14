@@ -1,4 +1,4 @@
-As a general rule quests and scanarios can be openned and resaved to update format automatically.  This page exists for developers who want to understand the changes and/or update manually (not recommended).
+As a general rule quests and scenarios can be openned and resaved to update format automatically.  This page exists for developers who want to understand the changes and/or update manually (not recommended).
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
