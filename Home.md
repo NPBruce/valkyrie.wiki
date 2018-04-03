@@ -50,7 +50,7 @@ https://github.com/NPBruce/valkyrie/releases
 
 You have to download and install the official OBB file manually (You can get it at https://apkplz.com) 
 
-Copy the file to `<storage>/Android/obb/<game>`. 
+Copy the file to `<storage>/Android/obb/<game>`
 * `<storage>` should be `/storage/emulated/0` in most of the cases. 
 * `<game>` must be either 
 ** `com.fantasyflightgames.mom/main.760.com.fantasyflightgames.mom.obb` for Mansions of Madness
