@@ -47,6 +47,7 @@ Install the official app using the [Google Play Store](https://play.google.com/s
 
 Currently in beta, available here:
 https://github.com/NPBruce/valkyrie/releases
+(Download the Android version)
 
 You have to download and install the official OBB file manually (You can get it at https://apkplz.com) 
 
