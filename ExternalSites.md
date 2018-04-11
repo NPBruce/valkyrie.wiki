@@ -17,6 +17,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **Apps** [Windows/Mac](http://store.steampowered.com/app/478980/Mansions_of_Madness), Android ([Google Play](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom), [Amazon](https://www.amazon.com/Fantasy-Flight-Games-Villen-Wahnsinns/dp/B01JGO19QY)), [iOS](https://itunes.apple.com/us/app/mansions-of-madness/id1120754903?mt=8)
 * **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
 * **Reddit** [r/MansionsOfMadness2E](https://www.reddit.com/r/MansionsOfMadness2E/)
+* [Scenario Creation Tutorial](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8) by [@scrubbless](https://github.com/scrubbless)
 
 ## German
 
