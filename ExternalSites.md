@@ -9,7 +9,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **Reddit** [r/JourneysInTheDark](https://www.reddit.com/r/JourneysInTheDark)
 
 ## German
-* **Heidelberger Spieleverlag** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
+* **Asmodee** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
 
 # Mansions Of Madness Second Edition
 
@@ -21,7 +21,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 ## German
 
-* **Heidelberger Spieleverlag** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HE622), [Forum](https://forum.asmodee.de/viewforum.php?f=869)
+* **Asmodee** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HE622), [Forum](https://forum.asmodee.de/viewforum.php?f=869)
 
 ## Portuguese
 
