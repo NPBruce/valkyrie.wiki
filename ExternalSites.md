@@ -9,7 +9,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **Reddit** [r/JourneysInTheDark](https://www.reddit.com/r/JourneysInTheDark)
 
 ## French
-* **FFG** [Portal Page](http://www.fantasyflightgames.fr/juegos/coleccion/descent_viaje_a_las_tinieblas), [Forum](http://www.fantasyflightgames.fr/dans_forum/descent_voyages_dans_les_tenebres_seconde_edition)
+* **FFG** [Portal Page](http://www.fantasyflightgames.fr/jeux/collection/descent_voyages_dans_les_tenebres_seconde_edition), [Forum](http://www.fantasyflightgames.fr/dans_forum/descent_voyages_dans_les_tenebres_seconde_edition)
 
 ## German
 * **Asmodee** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
