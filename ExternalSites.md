@@ -9,7 +9,7 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **Reddit** [r/JourneysInTheDark](https://www.reddit.com/r/JourneysInTheDark)
 
 ## French
-* **FFG** [Portal Page](http://www.fantasyflightgames.fr/jeux/collection/les_demeures_de_lepouvante_2nde_edition), [Forum](http://www.fantasyflightgames.fr/dans_forum/les_demeures_de_lepouvante_2nde_edition)
+* **FFG** [Portal Page](www.fantasyflightgames.fr/juegos/coleccion/descent_viaje_a_las_tinieblas), [Forum](http://www.fantasyflightgames.fr/dans_forum/descent_voyages_dans_les_tenebres_seconde_edition)
 
 ## German
 * **Asmodee** [Portal Page](https://spiele.asmodee.de/dyn/products/detail?ArtNr=HEi0600), [Forum](https://forum.asmodee.de/viewforum.php?f=853)
@@ -24,6 +24,9 @@ This is a link list of various external sources for games supported by Valkyrie.
 * **BoardGameGeek** [Portal Page](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
 * **Reddit** [r/MansionsOfMadness2E](https://www.reddit.com/r/MansionsOfMadness2E/)
 * [Scenario Creation Tutorial](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8) by [@scrubbless](https://github.com/scrubbless)
+
+## French
+* **FFG** [Portal Page](http://www.fantasyflightgames.fr/jeux/collection/les_demeures_de_lepouvante_2nde_edition), [Forum](http://www.fantasyflightgames.fr/dans_forum/les_demeures_de_lepouvante_2nde_edition)
 
 ## German
 
