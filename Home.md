@@ -43,7 +43,7 @@ https://github.com/NPBruce/valkyrie/releases
 
 Install the official app using the Google Play Store:
 * [Mansions Of Madness](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
-* [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
+* [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
 
 Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
 
