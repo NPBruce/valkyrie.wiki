@@ -21,7 +21,6 @@ As a general rule quests and scenarios can be openned and resaved to update form
 # Format 9
 * Add $end var
 * EventEnd component names no longer ends quest
-* Added #Hero vars
 * MoM: Added spellattack and spelldefence item traits
 * MoM: Added custom investigator attacks
 
