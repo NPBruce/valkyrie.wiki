@@ -2,6 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 10     | 1.7.0e          | -               |
 | 9      | 1.7.0           | -               |
 | 8      | 1.6.0           | -               |
 | 7      | 1.4.0           | -               |
@@ -13,9 +14,14 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
-# Format 9 (PRERELEASE)
+# Format 10
+* Add {c: notation support to UI Elements
+* MoM: Added support for Sanctum of Twilight
+
+# Format 9
 * Add $end var
 * EventEnd component names no longer ends quest
+* Added #Hero vars
 * MoM: Added spellattack and spelldefence item traits
 * MoM: Added custom investigator attacks
 
