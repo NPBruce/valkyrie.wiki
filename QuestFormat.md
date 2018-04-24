@@ -16,7 +16,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 # Format 10
 * Add {c: notation support to UI Elements
-* MoM: Added Tiles, Images and Monster from Sanctum of Twilight
+* MoM: Added content from Sanctum of Twilight
 
 # Format 9
 Note: Format 9 was only even used in a prerelease build, upgrading to Format 10 is recommended.
