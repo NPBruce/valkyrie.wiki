@@ -2,7 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 10     | 1.7.0e          | -               |
+| 10     | 2.0.0           | -               |
 | 9      | 1.7.0           | -               |
 | 8      | 1.6.0           | -               |
 | 7      | 1.4.0           | -               |
