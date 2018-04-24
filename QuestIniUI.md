@@ -135,17 +135,17 @@ See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the li
 ### \<sectionname\>.uitext
 Text to display on the UI element.  This is only used if an image is not provided.
 
-```{var:<Var>}``` can be used to fill in a Var value.
+```{var:<Var>}``` can be used to fill in a Var value (Format 10+).
 
-```{c:<QItemComponent>}``` can be used to fill in the selected item name.
+```{c:<QItemComponent>}``` can be used to fill in the selected item name (Format 10+).
 
-```{c:<SpawnComponent>}``` can be used to fill in the selected monster name.
+```{c:<SpawnComponent>}``` can be used to fill in the selected monster name (Format 10+).
 
-```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name.
+```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name (Format 10+).
 
-```{c:<TileComponent>}``` can be used to fill in the tile name.
+```{c:<TileComponent>}``` can be used to fill in the tile name (Format 10+).
 
-```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
+```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero (Format 10+).
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
