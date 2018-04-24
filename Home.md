@@ -44,6 +44,8 @@ Install the official app using the Google Play Store:
 
 Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
 
+If you get a black screen, please go to app settings and check that storage permissions are on.
+
 ## Fire OS
 
 Currently in beta, available here:
