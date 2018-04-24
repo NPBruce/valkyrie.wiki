@@ -19,6 +19,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * MoM: Added Tiles, Images and Monster from Sanctum of Twilight
 
 # Format 9
+Note: Format 9 was only even used in a prerelease build, upgrading to Format 10 is recommended.
 * Add $end var
 * EventEnd component names no longer ends quest
 * MoM: Added spellattack and spelldefence item traits
