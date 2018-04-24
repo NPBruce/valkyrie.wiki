@@ -22,6 +22,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 Note: Format 9 was only even used in a prerelease build, upgrading to Format 10 is recommended.
 * Add $end var
 * EventEnd component names no longer ends quest
+* Add {c: notation support to Event buttons
 * MoM: Added spellattack and spelldefence item traits
 * MoM: Added custom investigator attacks
 
