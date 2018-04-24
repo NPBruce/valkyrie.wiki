@@ -128,14 +128,14 @@ The text to be displayed when this event is triggered.
 ### <sectionname\>.button\<num\>
 button text to display for the event.  button1 is the first button in the list.  If one or more buttons do not fit in the standard size button size is increased and buttons are moved to the centre.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.  ```{var:<Var>}``` can be used to fill in a Var value.
 
-```{c:<QItemComponent>}``` can be used to fill in the selected item name.
+```{c:<QItemComponent>}``` can be used to fill in the selected item name (Format 9+).
 
-```{c:<SpawnComponent>}``` can be used to fill in the selected monster name.
+```{c:<SpawnComponent>}``` can be used to fill in the selected monster name (Format 9+).
 
-```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name.
+```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name (Format 9+).
 
-```{c:<TileComponent>}``` can be used to fill in the tile name.
+```{c:<TileComponent>}``` can be used to fill in the tile name (Format 9+).
 
-```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
+```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero (Format 9+).
 
 Back to [[QuestIniDetails]].
