@@ -19,7 +19,7 @@ All releases are tagged when built and uploaded.  Once an upload is made the ver
 
 ## Versions
 ### Major Versions
-Currently 1, this will update on significant milestones worthy of external note.  Adding stable Imperial Assault support is the current target for version 2.
+Tthis will update on significant milestones worthy of external note, such as Android support.
 
 ### Minor Versions
 This is incremented for all features and non-critical bug fix releases.  It may have a quest format increment as part of the release.  As far as possible existing save games are to be supported.
