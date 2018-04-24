@@ -38,9 +38,6 @@ For Linux there is no automatic import either:
 
 ## Android
 
-Currently in beta, available here:
-https://github.com/NPBruce/valkyrie/releases
-
 Install the official app using the Google Play Store:
 * [Mansions Of Madness](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
 * [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
