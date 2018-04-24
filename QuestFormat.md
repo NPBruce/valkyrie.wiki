@@ -16,7 +16,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 # Format 10
 * Add {c: notation support to UI Elements
-* MoM: Added support for Sanctum of Twilight
+* MoM: Added Tiles, Images and Monster from Sanctum of Twilight
 
 # Format 9
 * Add $end var
