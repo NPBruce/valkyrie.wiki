@@ -48,9 +48,7 @@ If you get a black screen, please go to app settings and check that storage perm
 
 ## Fire OS
 
-Currently in beta, available here:
-https://github.com/NPBruce/valkyrie/releases
-(Download the Android version)
+Use the Android version of Valkyrie, it will also work on Fire OS.
 
 You have to download and install the official OBB file manually (You can get it at https://apkplz.com) 
 
