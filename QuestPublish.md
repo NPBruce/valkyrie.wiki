@@ -16,7 +16,7 @@ It is important to ensure that there are no spaces in any file names.  If there 
 Also note that any quests which are included in the packaged quest directory will be included in the same package.
 
 # Upload
-These three files must be uploaded to the internet with the same path, and so that public http/https requests can be used to download the files. It is recommended to use github, you can create your own repository add the files, though other services can also be used.
+These three files must be uploaded to the internet with the same path (as individual files, not a zip), and so that public http/https requests can be used to download the files. It is recommended to use github, you can create your own repository add the files, though other services can also be used.
 
 If you go for github, it is a good idea, to also place the extracted package files somewhere in the same repository. That way changes to the source files can be tracked better and other users might supply fixes, collaborative changes or [[translations|Translations]] of your scenario (only if you wish).
 
