@@ -46,6 +46,8 @@ Start the official app and wait until the loading is complete (the wait cursor i
 
 If you get a black screen, please go to app settings and check that storage permissions are on.
 
+If the import fails, make sure, you have enough internal storage space available. Each game type requires up to 300 MB.
+
 ## Fire OS
 
 Use the Android version of Valkyrie, it will also work on Fire OS.
