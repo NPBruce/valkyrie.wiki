@@ -73,5 +73,7 @@ While we don't ship a client due to Apples forced App Store requirements, you ca
 
 [[Valkyrie Development|DeveloperGuide]]
 
+[[Discord|https://discord.gg/yrVeSVt]]
+
 [1]: https://github.com/NPBruce/valkyrie/releases/latest
 [2]: https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ButtonDownload.png (https://github.com/NPBruce/valkyrie/releases/latest)
