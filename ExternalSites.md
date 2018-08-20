@@ -41,3 +41,4 @@ This is a link list of various external sources for games supported by Valkyrie.
 ## Spanish
 
 * **FFG** [Portal Page](http://www.fantasyflightgames.es/juegos/coleccion/las_mansiones_de_la_locura_segunda_edicion), [Forum](http://www.fantasyflightgames.es/foro/las_mansiones_de_la_locura_segunda_edicion)
+* [Scenario Creation Tutorial](https://docs.google.com/document/d/1yogKLaSEFFZvnJ0VdVDMKzohv2k0XPsHlVxW30qha8g/edit) translated to spanish by [@EtiCarasoft](https://github.com/EtiCarasoft) from the original autor [@scrubbless](https://github.com/scrubbless)
