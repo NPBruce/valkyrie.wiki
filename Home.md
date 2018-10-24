@@ -54,7 +54,7 @@ If the import fails, make sure you have enough internal storage space available.
 
 Use the Android version of Valkyrie, it will also work on Fire OS.
 
-You have to download and install the official OBB file manually (You can get it at https://apkplz.com) 
+You have to download and install the official OBB file manually (You can get it at https://apk-dl.com) 
 
 Copy the file to `<storage>/Android/obb/<game>` (If the path doesn't exist, create it)
 * `<storage>` should be the "Internal Storage". `/storage/emulated/0` in most of the cases. 
