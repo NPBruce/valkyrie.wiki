@@ -68,6 +68,8 @@ Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy t
 
 While we don't ship a client due to Apples forced App Store requirements, you can stream Valkyrie to iOS from your Windows PC using [KinoConsole](http://kinoconsole.kinoni.com). Just install Valkyrie and [KinoConsole Server](http://kinoconsole.kinoni.com/#server) on your PC (restart your PC as required). Start the new, installed "Kinoni Streamer" application. Go to "Quick Launch", "Browse..." and add the Valkyrie.exe (usually found under `C:\Program Files (x86)\Valkyrie\Valkyrie.exe`). Install the App [KinoConsole](https://itunes.apple.com/app/kinoconsole-stream-pc-games/id965075144) from the App Store. If your iOS device and the PC are in the same WLAN, it should automatically detect the server and you will find "Valkyrie" in the list of launchable Apps. See also: [Official Setup Guide](http://kinoconsole.kinoni.com/iossetup.html).
 
+Older iOS versions (< iOS 10) don't support KinoKonsole. You can try to use [Splashtop Personal](https://www.splashtop.com/personal) on those.
+
 # See Also
 [[Quest Creation Guide|QuestGuide]]
 
