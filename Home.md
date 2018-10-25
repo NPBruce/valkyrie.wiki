@@ -38,7 +38,7 @@ For Linux there is no automatic import either:
 
 ## Android
 
-If you already have a version of Valkyrie installed, please deinstall it first.
+If you already have a version of Valkyrie installed, please uninstall it first.
 
 Install the official app using the Google Play Store:
 * [Mansions Of Madness](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
