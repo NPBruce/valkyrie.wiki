@@ -48,7 +48,7 @@ Visual Studio is used to edit code within Unity, however there are other options
 
 ### Java Development Kit
 
-Java Development Kit 1.8 (64 bit) is used to sign the Android release. Or you can point your `%JDK_HOME%` environment variable to a later version. By default, it points to `%ProgramFiles%\Java\jdk1.8.0_192\bin`.
+Java Development Kit 1.8 (64 bit) is used to sign the Android release. By default, it points to `%ProgramFiles%\Java\jdk1.8.0_192\bin`.
 
 ### Android Studio
 
