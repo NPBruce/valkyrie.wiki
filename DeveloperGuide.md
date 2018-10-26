@@ -72,7 +72,7 @@ On windows the entire project can be built for all supported platforms using the
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
 ### Libraries
-The libraries solution can be built in Visual Studio, or using msbuild.  Note that the output of this build is also under version control, so that unity can be used without needing to build this.
+The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemlies.
 
 ### Unity
 The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
