@@ -44,14 +44,12 @@ You will need one for various things, as a general rule all files are unicode, s
 There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`.
 
 ### Visual Studio
-Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free version is fine. Additionally there is a solution under 'libraries' which is a a Visual Studio product, but this can be edited without VS if required.
+_Visual Studio 2017_ is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _Visual Studio 2017 Community_ version is fine. There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required.
 
 ### Java Development Kit
-
 Java Development Kit 1.8 (64 bit) is used to sign the Android release. By default, it points to `%ProgramFiles%\Java\jdk1.8.0_192\bin`. You can change it by adding a %JDK_HOME% environment variable.
 
 ### Android Studio
-
 Android Studio is used to keep the Android SDK up to date, sinced Google deprecated other GUI Updater. The Android SDK location can be changed via the `%ANDROID_SDK_ROOT%` environment variable. The default dir points to `%LOCALAPPDATA%\Android\Sdk`.
 
 The current build tools used are `%ANDROID_SDK_ROOT%\build-tools\28.0.3`, you can changed the path to your own location via the environment variable `%ANDROID_BUILD_TOOLS%`.
@@ -72,7 +70,7 @@ On windows the entire project can be built for all supported platforms using the
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
 ### Libraries
-The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemlies.
+The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
 ### Unity
 The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
