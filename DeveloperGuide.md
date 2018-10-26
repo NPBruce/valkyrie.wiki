@@ -52,7 +52,7 @@ Java Development Kit 1.8.0 192 (64 bit) is used to sign the Android release. Or 
 
 ### Android Studio
 
-Android Studio is used to keep the Android SDK up to date, sinced Google deprecated other GUI Updater. The Android SDK location can be changed via the `%ANDROID_SDK_ROOT%` environment variable.
+Android Studio is used to keep the Android SDK up to date, sinced Google deprecated other GUI Updater. The Android SDK location can be changed via the `%ANDROID_SDK_ROOT%` environment variable. The default dir points to `%LOCALAPPDATA%\Android\Sdk`.
 
 The current build tools used are `%ANDROID_SDK_ROOT%\build-tools\28.0.3`, you can changed the path to your own location via the environment variable `%ANDROID_BUILD_TOOLS%`.
 
