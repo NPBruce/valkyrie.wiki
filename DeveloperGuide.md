@@ -41,7 +41,7 @@ You will need Git to work on the project.  A GUI like Sourcetree may also be hel
 You will need one for various things, as a general rule all files are unicode, so any unicode editor will be fine.  Please do not use notepad, it is very good at breaking file formatting.
 
 ### Unity
-There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1. The free version of Unity is required. It is recommended to install it to the default dir `C:\Program Files\Unity`.
+There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`.
 
 ### Visual Studio
 Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free version is fine. Additionally there is a solution under 'libraries' which is a a Visual Studio product, but this can be edited without VS if required.
