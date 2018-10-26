@@ -44,7 +44,21 @@ You will need one for various things, as a general rule all files are unicode, s
 There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1. The free version of Unity is required. It is recommended to install it to the default dir `C:\Program Files\Unity`.
 
 ### Visual Studio
-Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor.  The free version is fine.  Additionally there is a solution under 'libraries' which is a a Visual Studio product, but this can be edited without VS if required.
+Visual Studio is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free version is fine. Additionally there is a solution under 'libraries' which is a a Visual Studio product, but this can be edited without VS if required.
+
+### Java Development Kit
+
+Java Development Kit 1.8.0 192 (64 bit) is used to sign the Android release. Or you can point your `%JDK_HOME%` environment variable to a later version.
+
+### Android Studio
+
+Android Studio is used to keep the Android SDK up to date, sinced Google deprecated other GUI Updater. The Android SDK location can be changed via the `%ANDROID_SDK_ROOT%` environment variable.
+
+The current build tools used are `%ANDROID_SDK_ROOT%\build-tools\28.0.3`, you can changed the path to your own location via the environment variable `%ANDROID_BUILD_TOOLS%`.
+
+### Nullsoft Scriptable Install System (NSIS)
+
+Is used to build the Windows installer
 
 ## Building
 ### All
@@ -52,8 +66,10 @@ On windows the entire project can be built for all supported platforms using the
 
 1. .NET framework 4.0.30319 is installed
 1. Unity is installed
+1. Android Studio is installed
+1. Java JDK 1.8.0 192 is installed
 
-For packaging 7-zip must be  installed in `C:\Program Files\7-Zip\` and nsis must be installed.
+For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
 ### Libraries
 The libraries solution can be built in Visual Studio, or using msbuild.  Note that the output of this build is also under version control, so that unity can be used without needing to build this.
