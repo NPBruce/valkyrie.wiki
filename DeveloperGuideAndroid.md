@@ -21,6 +21,9 @@ See also: [[DeveloperGuide]]
     1. You can add a log output by using `ValkyrieDebug.Log("Hallo World");` inside the source.
 1. If you have no Android device or you want to test on different Android versions, you can [use Android Studio to setup an emulator](https://developer.android.com/studio/run/managing-avds.html).
 
+## Release
+To build a release APK it should be signed. This is done automatically using the `build.bat` in the projects root dir. The process involves `jarsigner.exe`, which will use the `user.keystore` (keystore password: valkyrie, keypair password: valkyrie) from the JDK and the `zipalign.exe` from the Android build tools.
+
 ## Screenshots
 
 Screenshots can be made by holding <kbd>Vol-</kbd> + <kbd>Power</kbd>. Some devices need <kbd>Home</kbd> + <kbd>Power</kbd> for it to work.
