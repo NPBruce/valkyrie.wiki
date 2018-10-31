@@ -77,7 +77,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 
 ## Logs
 * Debug build: `%LOCALLOWAPPDATA%\Unity\Editor\Editor.log`
-* Release build: `%LOCALAPPDATA%Low\NA\Valkyrier\output_log.txt`
+* Release build: `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 ## Release
 Logs of a release build are stored under 
