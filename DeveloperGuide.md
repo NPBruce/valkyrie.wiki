@@ -76,7 +76,7 @@ The libraries solution can be built in Visual Studio, or using msbuild. Note tha
 The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
 
 ## Logs
-* Debug build: `%LOCALLOWAPPDATA%\Unity\Editor\Editor.log`
+* Debug build: `%LOCALAPPDATA%\Unity\Editor\Editor.log`
 * Release build: `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 ## Release
