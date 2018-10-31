@@ -80,7 +80,6 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 * Release build: `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 ## Release
-Logs of a release build are stored under 
 
 ### PreRelease
 1. Update version number
