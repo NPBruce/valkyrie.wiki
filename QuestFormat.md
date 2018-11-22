@@ -2,7 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 10     | 2.0.0           | -               |
+| 10     | 2.2.0           | -               |
 | 9      | 1.7.0           | -               |
 | 8      | 1.6.0           | -               |
 | 7      | 1.4.0           | -               |
@@ -15,11 +15,12 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 0      | -               | 0.9             |
 
 # Format 10
-* Add {c: notation support to UI Elements
-* MoM: Added content from Sanctum of Twilight
+* add support for complex test format with AND/OR/(...)
 
 # Format 9
 Note: Format 9 was only even used in a prerelease build, upgrading to Format 10 is recommended.
+* Add {c: notation support to UI Elements
+* MoM: Added content from Sanctum of Twilight
 * Add $end var
 * EventEnd component names no longer ends quest
 * Add {c: notation support to Event buttons
