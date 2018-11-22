@@ -79,5 +79,7 @@ Older iOS versions (< iOS 10) don't support KinoKonsole. You can try to use [Spl
 
 [[Discord|https://discord.gg/yrVeSVt]]
 
+[[Valkyrie Play Statistics|https://goo.gl/xgxdMb]]
+
 [1]: https://github.com/NPBruce/valkyrie/releases/latest
 [2]: https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ButtonDownload.png (https://github.com/NPBruce/valkyrie/releases/latest)
