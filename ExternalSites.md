@@ -34,11 +34,12 @@ This is a link list of various external sources for games supported by Valkyrie.
 
 ## Portuguese
 
-* **Facebook** [Scenario Creation Group](https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F178924655968738%2F#_=)
+* **Facebook** [Scenario Creation Group](https://www.facebook.com/groups/178924655968738/)
 * [Scenario Creation Tutorial #1](https://www.youtube.com/watch?v=u5nkbid91gE) [#2](https://www.youtube.com/watch?v=kIejWq2xXQc) [#3](https://www.youtube.com/watch?v=nAnooPkcrxg) [#4](https://www.youtube.com/watch?v=pDEiK_d4gW8) [#5](https://www.youtube.com/watch?v=TVo638_QYpE)
 * [Scenario Editor Tutorial](https://www.youtube.com/watch?v=WqYUwvvCM-Q)
 
 ## Spanish
 
 * **FFG** [Portal Page](http://www.fantasyflightgames.es/juegos/coleccion/las_mansiones_de_la_locura_segunda_edicion), [Forum](http://www.fantasyflightgames.es/foro/las_mansiones_de_la_locura_segunda_edicion)
+* **Facebook** [Argentinian Scenario Group](https://www.facebook.com/groups/751425155206740/)
 * [Scenario Creation Tutorial](https://docs.google.com/document/d/1yogKLaSEFFZvnJ0VdVDMKzohv2k0XPsHlVxW30qha8g/edit) translated to spanish by [@EtiCarasoft](https://github.com/EtiCarasoft) from the original autor [@scrubbless](https://github.com/scrubbless)
