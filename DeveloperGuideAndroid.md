@@ -4,7 +4,7 @@ See also: [[DeveloperGuide]]
 
 ## Android SDK
 
-1. To develop apps, you need the Android SDK. Just install and update [Android Studio](https://developer.android.com/studio/index.html).
+1. To develop apps, you need the Android SDK, so install and update [Android Studio](https://developer.android.com/studio/index.html).
 1. Press <kbd>Windows</kbd> + <kbd>R</kbd> and type in `control sysdm.cpl` and press <kbd>Enter</kbd>. 
     1. Goto Advanced → Environment Variables. 
     1. Under the System Variables add an entry named `ANDROID_SDK_ROOT` with the value `%LOCALAPPDATA%\Android\sdk`. 
