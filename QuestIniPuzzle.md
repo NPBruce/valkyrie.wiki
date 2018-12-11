@@ -25,6 +25,10 @@ Secondary puzzle difficulty level (default 3):
 * image: Number of vertical puzzle pieces
 * code: Number of symbols
 
+### puzzlesolution
+Pre-determined solution for a code puzzle (can only be used with code puzzles).
+The input is a set of space-separated integers that specify the solution. For example, the input "1 3 4 1" specifies the solution as [1,3,4,1] for a code puzzle of level 4 with puzzlealtlevel>=4
+
 ## event1
 A space separated list of events to call when the puzzle is completed.  The first event which is not disabled due to flags will be triggered, the rest will be ignored (see randomevents for alternate opertaion).
 
