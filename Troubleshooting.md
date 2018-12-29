@@ -1,4 +1,4 @@
-# Troubleshooting on Import
+## Troubleshooting on Import
 
 Valkyrie does not find the content for Descent / Mansions of Madness : import button is not available.
 You get the message "Unable to Locate Road to Legend, install via Steam" or "Unable to Locate Mansions of Madness, install via Steam".
@@ -9,13 +9,13 @@ You should follow those steps to fix the problem:
 0) Make sure you have installed Descent / Mansions of madness in Steam (of course)
 1) Create an empty valkyrie.txt file
 2) Copy this into it:
-Windows Registry Editor Version 5.00
+`Windows Registry Editor Version 5.00`
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 477200]
-"InstallLocation"="D:\\Steam\\steamapps\\common\\Descent Road to Legend"
+`[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 477200]`
+`"InstallLocation"="D:\\Steam\\steamapps\\common\\Descent Road to Legend"`
 
-[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 478980]
-"InstallLocation"="D:\\Steam\\steamapps\\common\\Mansions of Madness"
+`[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 478980]`
+`"InstallLocation"="D:\\Steam\\steamapps\\common\\Mansions of Madness"`
 
 3) Change the path, so it fits your steam / application installation
 4) rename the file to .reg
