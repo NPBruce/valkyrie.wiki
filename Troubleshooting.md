@@ -18,11 +18,11 @@ You should follow those steps to fix the problem:
 1) Create an empty valkyrie.txt file
 2) Copy below content into the file:
 
-`Windows Registry Editor Version 5.00
-[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 477200]
-"InstallLocation"="D:\\Steam\\steamapps\\common\\Descent Road to Legend"
-[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 478980]
-"InstallLocation"="D:\\Steam\\steamapps\\common\\Mansions of Madness"`
+`Windows Registry Editor Version 5.00`
+`[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 477200]`
+`"InstallLocation"="D:\\Steam\\steamapps\\common\\Descent Road to Legend"`
+`[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 478980]`
+`"InstallLocation"="D:\\Steam\\steamapps\\common\\Mansions of Madness"`
 
 3) Change the path in the text file, so it fits your steam / application installation
 4) rename the file to .reg
