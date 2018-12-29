@@ -8,7 +8,7 @@ This can happen, and you are probably missing a key in the Windows Registry (or 
 You should follow those steps to fix the problem:
 0) Make sure you have installed Descent / Mansions of madness in Steam (of course)
 1) Create an empty valkyrie.txt file
-2) Copy this into it:
+2) Copy below content into the file:
 
 `Windows Registry Editor Version 5.00`
 
