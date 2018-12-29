@@ -16,7 +16,7 @@ Requires the install of the FGG app related to the boardgame you want to play:
 Run the installer and install to desired location, then start Valkyrie.
 
 The import might take a minute, so don't be too hasty.
-If import does not complete or is not working, please check out : [Troubleshooting]
+If import does not complete or is not working, please check out : [[Troubleshooting]]
 
 ## Mac OS
 
