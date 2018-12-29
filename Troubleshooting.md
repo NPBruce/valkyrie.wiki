@@ -18,7 +18,7 @@ You should follow those steps to fix the problem:
 `[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\Steam App 478980]`
 `"InstallLocation"="D:\\Steam\\steamapps\\common\\Mansions of Madness"`
 
-3) Change the path, so it fits your steam / application installation
+3) Change the path in the text file, so it fits your steam / application installation
 4) rename the file to .reg
 5) Double click on it, and confirm you want to add those keys.
 6) Restart Valkryie : you should now be able to import content button.
