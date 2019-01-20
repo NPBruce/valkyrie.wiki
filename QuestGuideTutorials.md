@@ -5,7 +5,7 @@
 
 [MoM Wiki Guide](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8/edit)
 
-* [Scenario Creation Tutorial](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8) by [@scrubbless](https://github.com/scrubbless)
+(_External_) [Scenario Creation Tutorial](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8) by [@scrubbless](https://github.com/scrubbless)  (Probably the most complete and updated doc)
 
 
 # Descent Journeys in the Dark
