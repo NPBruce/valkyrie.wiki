@@ -35,7 +35,7 @@ If importing does not complete please attempt to run Valkyrie at elevated privil
 For Linux there is no automatic import either:
 
 1. Copy content/\<type\>/ffg from another imported installation or
-1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data. For example `/home/username/.local/share/Steam/steamapps/common/Descent Road to Legend' for Road to Legend.
+1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data. For example `/home/username/.local/share/Steam/steamapps/common/Descent Road to Legend` for Road to Legend.
 
 ## Android
 
