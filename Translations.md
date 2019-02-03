@@ -35,4 +35,37 @@ Localization.French.txt
 ...
 ```
 
-If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all double values with `{qst:<key>}` references and add new lines with unique keys for values that appear alot like "Continue".
+If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all double values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like "Continue".
+
+**To replace Pictures and audio content** (supported in V2.2)
+
+You can add translation for your audio and pictures by adding a new directory per languages in your scenario directory.
+Files should have the exact same name as the file they should replace.
+
+Example:
+You create scenario in your native language (this would be the default language for your scenario)
+
+```
+-- [Scenario1]`
+----- quest.ini (default language - your native language)`
+----- events.ini (path to file)`
+----- UI.ini (path to file)`
+----- sound1.ogg (your native language)`
+----- image1.jpg (your native language)`
+```
+
+next you want add translate
+
+```
+-- [Scenario1]
+----- quest.ini (default language - your native language, add new language)
+----- events.ini (path to file)
+----- UI.ini (path to file)
+----- sound1.ogg (your native language)
+----- image1.jpg (your native language)
+----- [New language] (example Spanish, create new folder "Spanish")
+--------- sound1.ogg (add file)
+--------- image1.jpg (add file)
+```
+
+A scenario example is available here : 
