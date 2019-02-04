@@ -46,7 +46,7 @@ Example:
 You create scenario in your native language (this would be the default language for your scenario)
 
 ```
--- [Scenario1]`
+-- [Scenario1]
 ----- quest.ini (default language - your native language)`
 ----- events.ini (path to file)`
 ----- UI.ini (path to file)`
