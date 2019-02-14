@@ -16,7 +16,7 @@ Requires the install of the FGG app related to the boardgame you want to play:
 Run the installer and install to desired location, then start Valkyrie.
 
 The import might take a minute, so don't be too hasty.
-If import does not complete or is not working, please check out : [[Troubleshooting]]
+If import does not complete or is not working, please check out: [[Troubleshooting]]
 
 ## Mac OS
 
@@ -35,7 +35,7 @@ If importing does not complete please attempt to run Valkyrie at elevated privil
 For Linux there is no automatic import either:
 
 1. Copy content/\<type\>/ffg from another imported installation or
-1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data. For example `/home/username/.local/share/Steam/steamapps/common/Descent Road to Legend` for Road to Legend.
+1. Run with -import \<location\> where \<location\> is Road to Legend or Mansions of Madness data. For example `/home/<username>/.local/share/Steam/steamapps/common/Descent Road to Legend` for Road to Legend.
 
 ## Android
 
