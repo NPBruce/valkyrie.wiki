@@ -60,7 +60,7 @@ You have to download and install the official OBB file manually (You can get it 
 Copy the file to `<storage>/Android/obb/<game>` (If the path doesn't exist, create it)
 * `<storage>` should be the "Internal Storage". `/storage/emulated/0` in most of the cases. 
 * `<game>` must be either 
-  * Mansions of Madness: `com.fantasyflightgames.mom/main.821.com.fantasyflightgames.mom.obb`
+  * Mansions of Madness: `com.fantasyflightgames.mom/main.826.com.fantasyflightgames.mom.obb`
   * Road to Legend: `com.fantasyflightgames.rtl/main.423.com.fantasyflightgames.rtl.obb`
 
 Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
