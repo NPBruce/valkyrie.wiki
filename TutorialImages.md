@@ -30,7 +30,7 @@ Most of the images you find online are not free to distribute, even if it states
 The Decent and Mansions Of Madness art is from the artists [Henning Ludvigsen](http://henning.deviantart.com/), [Anthony Foti](http://anthonyfoti.deviantart.com/), [Tiziano Baracchi](http://thaldir.deviantart.com) [[2]](https://thaldir.cgsociety.org/), [Ignacio Bazan Lazcano](https://neisbeis.deviantart.com/), [Adam S. Doyle](https://adamsdoyle.com) and others. You might want to check out their deviantart galleries for [Call Of Cthulhu](http://henning.deviantart.com/gallery/23644278/Call-of-Cthulhu) and [Descent](http://henning.deviantart.com/gallery/23644323/Board-Games) to get a better idea of the art style.
 
 ## 3D-Artists
-Some MOM Miniatures are done by [Rowena Frenzel](https://www.artstation.com/rowenafrenzel)
+Some MoM miniatures are done by [Rowena Frenzel](https://www.artstation.com/rowenafrenzel).
 
 ## Footnotes
 <a id="font1" href="#font1"><sup>1</sup></a> Manfred’s fonts are free for private and charity use. They are even free for commercial use – but if there’s any profit, pls make a donation to organizations like Doctors Without Borders. These fonts can NOT be included in any compilation CDs, disks or products, either commercial or shareware unless prior permission granted. All typefaces were created by Manfred Klein 2001-2008
