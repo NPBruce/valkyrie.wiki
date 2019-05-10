@@ -41,7 +41,7 @@ You will need Git to work on the project.  A GUI like Sourcetree may also be hel
 You will need one for various things, as a general rule all files are unicode, so any unicode editor will be fine.  Please do not use notepad, it is very good at breaking file formatting.
 
 ### Unity
-There are some things you can do without Unity, but most things will require you do build/run with Unity. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`.
+There are some things you can do without Unity, but most things will require you do build/run with Unity. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`. Don't use Unity Hub (or some paths to build won't work), use the default Unity installation.
 
 ### Visual Studio
 _Visual Studio 2017_ is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _Visual Studio 2017 Community_ version is fine. There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required.
