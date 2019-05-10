@@ -41,13 +41,13 @@ You will need Git to work on the project.  A GUI like Sourcetree may also be hel
 You will need one for various things, as a general rule all files are unicode, so any unicode editor will be fine.  Please do not use notepad, it is very good at breaking file formatting.
 
 ### Unity
-There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 5.6.1f1. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`.
+There are some things you can do without Unity, but most things will require you do build/run with Unity.  At the time of writing Valkyrie uses 2018.3.14f1. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`.
 
 ### Visual Studio
 _Visual Studio 2017_ is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _Visual Studio 2017 Community_ version is fine. There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required.
 
-### Java Development Kit
-Java Development Kit 1.8 (64 bit) is used to sign the Android release. By default, it points to `%ProgramFiles%\Java\jdk1.8.0_192\bin`. You can change it by adding a %JDK_HOME% environment variable.
+### Open JDK
+`java-1.8.0-openjdk-1.8.0.212-3` is used to sign the Android release. By default, it points to `%ProgramFiles%\RedHat\java-1.8.0-openjdk-1.8.0.212-3\bin`. You can change it by adding a %JDK_HOME% environment variable. You can get it from [RedHat](https://developers.redhat.com/products/openjdk/download/).
 
 ### Android Studio
 Android Studio is used to keep the Android SDK up to date, sinced Google deprecated other GUI Updater. The Android SDK location can be changed via the `%ANDROID_SDK_ROOT%` environment variable. The default dir points to `%LOCALAPPDATA%\Android\Sdk`.
@@ -63,9 +63,10 @@ Is used to build the Windows installer
 On windows the entire project can be built for all supported platforms using the provided build.bat provided:
 
 1. .NET framework 4.0.30319 is installed
-1. Unity is installed
+1. Unity 2018.3.14f1 is installed
 1. Android Studio is installed
-1. Java JDK 1.8.0 192 is installed
+1. Android build tools 28.0.3 are installed (29.0.0-rc3 must be deleted if present or Unity won't build)
+1. Open JDK 1.8.0 212-3 is installed
 
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
