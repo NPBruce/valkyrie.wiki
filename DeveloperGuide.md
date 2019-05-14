@@ -115,3 +115,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 ## Android
 
 See: [[DeveloperGuideAndroid]]
+
+## Repository Mirrors
+
+https://gitlab.com/redwolf2/valkyrie
