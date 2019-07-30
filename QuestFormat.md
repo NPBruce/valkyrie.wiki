@@ -2,6 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 11     | 2.3.990         | -               |
 | 10     | 2.2.0           | -               |
 | 9      | 1.7.0           | -               |
 | 8      | 1.6.0           | -               |
@@ -13,6 +14,9 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 11
+* Add support for {MAD27} symbol
 
 # Format 10
 * add support for complex test format with AND/OR/(...)
