@@ -23,9 +23,10 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
 * Music changes
 * Preset puzzle code
+* add support for complex test format with AND/OR/(...)
 
 # Format 10
-* add support for complex test format with AND/OR/(...)
+Format 10 supports a subset of features from Format 11 depending on the specific Valkyrie version. To ensure feature is available, use Format 11.
 
 # Format 9
 Note: Format 9 was only even used in a prerelease build, upgrading to Format 10 is recommended.
