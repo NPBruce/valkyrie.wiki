@@ -20,6 +20,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * UI:textbackgroundcolor
 * Operations and conditions into all components
 * vartests
+* quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
 
 # Format 10
 * add support for complex test format with AND/OR/(...)
