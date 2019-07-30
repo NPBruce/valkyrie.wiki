@@ -18,6 +18,8 @@ As a general rule quests and scenarios can be openned and resaved to update form
 # Format 11
 * Add support for {MAD27} symbol
 * UI:textbackgroundcolor
+* Operations and conditions into all components
+* vartests
 
 # Format 10
 * add support for complex test format with AND/OR/(...)
