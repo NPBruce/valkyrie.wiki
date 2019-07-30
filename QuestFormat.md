@@ -22,6 +22,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * vartests
 * quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
 * Music changes
+* Preset puzzle code
 
 # Format 10
 * add support for complex test format with AND/OR/(...)
