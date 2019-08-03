@@ -49,6 +49,9 @@ How large text on the UI element is.  A value of 1 represents a size that will f
 ### textcolor
 Color of text on the UI element.  HTML color names and #RRGGBB format can be used.  Defaults to white.
 
+### textbackgroundcolor (Format 10+)
+Color of text on the UI element.  HTML color names and #RRGGBB format can be used.  Defaults to transparent.
+
 ### textaspect
 If using a text box this is the aspect ratio of the box (width/height).
 
