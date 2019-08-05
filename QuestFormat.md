@@ -19,12 +19,10 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * Add support for {MAD27} symbol
 * Added UI component textbackgroundcolor
 * Code puzzle fixed solutions
-* add support for complex test format with AND/OR/(...)
+* Replaced event conditions with vartests
 
-* Operations and conditions into all components
-* vartests
+* Added vartest support to items, activations
 * quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
-
 
 # Format 10
 Format 10 supports a subset of features from Format 11 depending on the specific Valkyrie version. To ensure feature is available, use Format 11.
