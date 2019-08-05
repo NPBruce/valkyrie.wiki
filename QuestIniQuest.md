@@ -42,6 +42,22 @@ Optional quest duration to show on quest selection.
 ### lengthmax (Format 5+)
 Optional quest duration to show on quest selection.
 
+### version (Format 11+)
+Unique string identifier, if different to version on remote listing will prompt user for available update.
+
+### languages_name.<lang> (Format 11+)
+The name of the quest in the associated language.
+
+### languages_synopsys.<lang> (Format 11+)
+The synopsys of the quest in the associated language.
+
+### languages_authors_short.<lang> (Format 11+)
+The author(s) in short form of the quest in the associated language.
+
+
+
+### version (Format 11+)
+
 ## Text
 ### quest.name
 Name of the quest.
