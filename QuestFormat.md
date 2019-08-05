@@ -21,9 +21,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * Code puzzle fixed solutions
 * Replaced event conditions with vartests
 * Added vartest to Activation and QItem
-
-To document:
-* quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
+* Quest component added: version, languages_name, languages_synopsys, languages_authors_short, package_url and latest_update
 
 # Format 10
 Format 10 supports a subset of features from Format 11 depending on the specific Valkyrie version. To ensure feature is available, use Format 11.
