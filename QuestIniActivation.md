@@ -6,26 +6,26 @@ If set to true minions will always activate first.  If this and masterfirst are 
 ### masterfirst
 If set to true masters will always activate first.  If this and minionfirst are false order will be random.
 
-## vartests (Format 11+)
+### vartests (Format 11+)
 
 An optional space separated list of condition data which must be met for this activation to be used. Note that at least one activation must be available when a monster is activated. Each entry begins with an entry classification, followed by ':', followed by the entry data.
 
-### VarTestsParenthesis
+#### VarTestsParenthesis
 
 Data may be '(' or ')', will affect order of resolving conditions.
 
-### VarTestsLogicalOperator
+#### VarTestsLogicalOperator
 
 Data my be "OR" or "AND", will affect logical treatment of surrounding conditions.
 
-### VarOperation
+#### VarOperation
 
 Each VarOperationis a comma separated list of:
 
-#### Var
+##### Var
 Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
 
-#### Operator
+##### Operator
 * "==" Var and Value match
 * "!=" Var and Value do not match
 * ">=" Var greater than or equal to Value
@@ -33,7 +33,7 @@ Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [
 * ">" Var greater than Value
 * "<" Var smaller than Value
 
-#### Value
+##### Value
 Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
 ## Text
