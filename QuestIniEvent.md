@@ -62,13 +62,26 @@ Name of audio content to play when this event occurs, or relative path to an ogg
 ### music
 A space separated list of audio content or relative paths to ogg files.  If more than 1 is specified the existing music track will fade out and this will be the new music play list.  If one is specified the existing track will fade out, this track will play and then the previous play list will start again at the first track.  To loop a single track enter it twice.
 
-### conditions
-An optional space separated list of event conditions which must be met for this event to trigger.  Each condition is a comma separated list of:
+### vartests (Format 11+)
 
-#### Var
+An optional space separated list of condition data which must be met for this event to trigger.  Each entry begins with an entry classification, followed by ':', followed by the entry data.
+
+#### VarTestsParenthesis
+
+Data may be '(' or ')', will affect order of resolving conditions.
+
+#### VarTestsLogicalOperator
+
+Data my be "OR" or "AND", will affect logical treatment of surrounding conditions.
+
+#### VarOperation
+
+Each VarOperationis a comma separated list of:
+
+##### Var
 Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
 
-#### Operator
+##### Operator
 * "==" Var and Value match
 * "!=" Var and Value do not match
 * ">=" Var greater than or equal to Value
@@ -76,7 +89,7 @@ Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [
 * ">" Var greater than Value
 * "<" Var smaller than Value
 
-#### Value
+##### Value
 Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
 ### operations
