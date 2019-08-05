@@ -61,8 +61,7 @@ The author(s) in short form of the quest in the associated language.
 Location from which to download quest
 
 ### latest_update (Format 11+)
-A date string showing when quest was updated, uses [this[https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netframework-4.8#StringToParse]] documentation for format:
-https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netframework-4.8#StringToParse
+A date string showing when quest was updated, uses [[this|https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netframework-4.8#StringToParse]] documentation for format.
 
 ## Text
 ### quest.name
