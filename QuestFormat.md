@@ -23,7 +23,6 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * Added vartest to Activation and QItem
 
 To document:
-* Added vartest support to items, activations
 * quest: version, languages_name, languages_synopsys, languages_authors_short, package_url, latest_update
 
 # Format 10
