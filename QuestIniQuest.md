@@ -54,7 +54,13 @@ The synopsys of the quest in the associated language.
 ### languages_authors_short.<lang> (Format 11+)
 The author(s) in short form of the quest in the associated language.
 
+### languages_authors_short.<lang> (Format 11+)
+The author(s) in short form of the quest in the associated language.
 
+### package_url (Format 11+)
+Location from which to download quest
+
+latest_update
 
 ### version (Format 11+)
 
