@@ -20,6 +20,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * Added UI component textbackgroundcolor
 * Code puzzle fixed solutions
 * Replaced event conditions with vartests
+* Added vartest to Activation and QItem
 
 To document:
 * Added vartest support to items, activations
