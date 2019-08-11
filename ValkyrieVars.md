@@ -38,6 +38,7 @@ These variables can be written to by quests and start with '$'.
 * $%gold - Party gold level
 * $%sellratio - If non-0 is a multiplier of purchase cost items can be sold for
 * $%fame - Party fame level
+* $%famenoteworthy- fame level required for impressive items (restock after setting)
 * $%fameimpressive - fame level required for impressive items (restock after setting)
 * $%famecelebrated - fame level required for celebrated items (restock after setting)
 * $%fameheroic - fame level required for heroic items (restock after setting)
