@@ -16,7 +16,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
-# Format 11
+# Format 12
 * Add support for Horrific Journeys monsters
 
 # Format 11
