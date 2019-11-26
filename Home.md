@@ -29,7 +29,7 @@ Mac OS [Gatekeeper](https://support.apple.com/en-us/HT202491) must be disabled:
 The app is saved as an exception to your security settings, and you can open it in the future by double-clicking it just as you can any registered app.
 
 If importing does not complete please attempt to run Valkyrie at elevated privileges. 
-Also make sure, you have folder permissions. Move your Valkyrie download to the folder Applications inside the `Finder` app. Then run `chmod +x /Applications/Valkyrie.app/Contents/MacOS/Valkyrie` in the `Terminal` app.
+Also make sure, you have folder permissions. Move your Valkyrie download to the folder Applications inside the Finder app. Then run `chmod +x /Applications/Valkyrie.app/Contents/MacOS/Valkyrie` in the Terminal app.
 
 ## Linux
 
