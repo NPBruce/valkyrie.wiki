@@ -4,6 +4,8 @@ Valkyrie GM for Fantasy Flight Board Games
 
 Includes editor for user built scenarios/quests.
 
+See [this video](https://www.youtube.com/watch?v=9X4OnSGBMlU) for a short introduction.
+
 [![][2]][1]
 
 (https://github.com/NPBruce/valkyrie/releases/latest)
@@ -57,7 +59,7 @@ If the import fails, make sure you have enough internal storage space available.
 
 Use the Android version of Valkyrie, it will also work on Fire OS.
 
-You have to download and install the official OBB file manually (You can get it at https://www.1clickobbapk.com) 
+You have to download and install the official OBB file manually (You can get it at https://apkplz.net) 
 
 Copy the file to `<storage>/Android/obb/<game>` (If the path doesn't exist, create it)
 * `<storage>` should be the "Internal Storage". `/storage/emulated/0` in most of the cases. 
