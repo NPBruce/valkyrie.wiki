@@ -2,9 +2,7 @@
 
 Valkyrie GM for Fantasy Flight Board Games
 
-Includes editor for user built scenarios/quests.
-
-See [this video](https://www.youtube.com/watch?v=9X4OnSGBMlU) for a short introduction.
+Includes editor for user built scenarios/quests. See [this video](https://www.youtube.com/watch?v=9X4OnSGBMlU) for a short introduction.
 
 [![][2]][1]
 
