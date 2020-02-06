@@ -13,10 +13,13 @@ Requires the install of the FGG app related to the boardgame you want to play:
 * **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
 
 ## Windows
+
+[Demonstration Video](https://www.youtube.com/watch?v=NGMZqCx6YoA)
+
 Run the installer and install to desired location, then start Valkyrie.
 
 The import might take a minute, so don't be too hasty.
-If import does not complete or is not working, please check out: [[Troubleshooting]]
+If import does not complete or is not working, please check out the [[Troubleshooting]] section.
 
 ## Mac OS
 
