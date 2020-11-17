@@ -67,6 +67,7 @@ On windows the entire project can be built for all supported platforms using the
 1. Android Studio is installed
 1. Android build tools 28.0.3 are installed (29.0.0-rc3 must be deleted if present or Unity won't build)
 1. Open JDK 1.8.0 212-3 is installed
+1. Android SDK 29 target or higher is installed.
 
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
