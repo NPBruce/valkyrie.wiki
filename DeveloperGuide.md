@@ -63,7 +63,7 @@ Is used to build the Windows installer
 On windows the entire project can be built for all supported platforms using the provided build.bat provided:
 
 1. .NET framework 4.0.30319 is installed
-1. [Unity 2018.4.27f1](https://unity3d.com/es/unity/whats-new/2018.4.27) is installed
+1. [Unity 2018.4.29f1](https://unity3d.com/es/unity/whats-new/2018.4.29) is installed
 1. Android Studio is installed
 1. Android build tools 28.0.3 are installed (29.0.0-rc3 must be deleted if present or Unity won't build)
 1. Open JDK 1.8.0 212-3 is installed
