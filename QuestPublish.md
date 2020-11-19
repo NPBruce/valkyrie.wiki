@@ -1,3 +1,5 @@
+[Video Guide for Windows](https://www.youtube.com/watch?v=_buzx5pU4Bg)
+
 # Data Location
 
 On Windows the user quest data is stored in `%AppData%/Valkyrie` (just copy this line and paste it into your Windows Explorer adress bar. It should lead you to `C:\Users\<user>\AppData\Roaming\Valkyrie`).  Linux and MacOS use `~/.config/Valyrie`.
