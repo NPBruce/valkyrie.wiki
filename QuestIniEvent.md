@@ -22,7 +22,7 @@ A space separated list of events to call if the associated button is pressed.  T
 If the entry is a relative path to a quest.ini file, the quest will be started.  This will reset the round an hero state and clear all monsters, UI and board components.
 
 ### event\<num\>Condition
-A condition to place the button under. If this condition is not met event\<num\>ConditionAction is used to determine results.
+A condition to place the button under. If this condition is not met event\<num\>ConditionAction is used to determine results. Format is the same as VarTests.
 
 ### event\<num\>ConditionAction
 If the button condition is not met take this action:
