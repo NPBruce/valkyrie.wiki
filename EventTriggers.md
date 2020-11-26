@@ -28,4 +28,10 @@
 
   <dt>Mythos</dt>
   <dd>Called during the mythos phase</dd>
+
+  <dt>EndInvestigatorTurn</dt>
+  <dd>Called during after investigators have finished and before mythos phase</dd>
+
+  <dt>BeforeMonsterActivation</dt>
+  <dd>Called after Mythos and before monsters activate</dd>
 <dl>
