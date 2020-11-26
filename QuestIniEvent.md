@@ -11,7 +11,7 @@ Optional, if provided will move the camera to the horizontal position in squares
 Optional, if provided will move the camera to the vertical position in squares.
 
 ### display
-Boolean to indicate if the event is displayed or automatically confirmed as if button1 was pressed, defaults to true.
+Boolean to indicate if the event is displayed or automatically confirmed as if the first button which has conditions met was pressed, defaults to true.
 
 ### buttons
 The number of buttons to display.
