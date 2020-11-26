@@ -14,6 +14,12 @@
   <dt>DefeatedUnique&lt;monster&gt;</dt>
   <dd>Called when that type of monster is defeated or the unique in that group</dd>
 
+  <dt>Defeated&lt;spawn&gt;</dt>
+  <dd>Called when that type of monster spawned from the specified event is defeated</dd>
+
+  <dt>DefeatedUnique&lt;spawn&gt;</dt>
+  <dd>Called when that type of monster spawned from the specified event is defeated or the unique in that group</dd>
+
   <dt>NoMorale</dt>
   <dd>The party has run out of morale (less than 0)</dd>
 
