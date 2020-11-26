@@ -20,8 +20,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 # Format 15
 * Pre condition button tests
-* EndInvestigatorTurn
-* EndMythosTrigger
+* Added EndInvestigatorTurn and BeforeMonsterActivation event triggers
 
 # Format 13
 * Added support for Path of the Serpent
