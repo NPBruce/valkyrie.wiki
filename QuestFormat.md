@@ -19,7 +19,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 0      | -               | 0.9             |
 
 # Format 15
-* Pre condition button tests
+* Added event\<num\>Condition and event\<num\>Condition Action to events
 * Added EndInvestigatorTurn and BeforeMonsterActivation event triggers
 
 # Format 13
