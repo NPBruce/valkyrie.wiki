@@ -2,6 +2,8 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 15     | 2.5.0           | -               |
+| 13     | 2.4.10          | -               |
 | 12     | 2.4.5           | -               |
 | 11     | 2.4.3           | -               |
 | 10     | 2.2.0           | -               |
@@ -15,6 +17,12 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 13
+* Added support for Path of the Serpent
+* Added 'monster' trait to all D2E monsters
+* Added 'undead' trait to all D2E undead monsters
+* Random monster group changes***
 
 # Format 12
 * Add support for Horrific Journeys monsters
