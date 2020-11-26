@@ -22,7 +22,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 * Added support for Path of the Serpent
 * Added 'monster' trait to all D2E monsters
 * Added 'undead' trait to all D2E undead monsters
-* Random monster group changes***
+* Monster defeated triggers can now refer to the spawning event
 
 # Format 12
 * Add support for Horrific Journeys monsters
