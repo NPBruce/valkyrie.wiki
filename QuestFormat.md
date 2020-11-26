@@ -18,6 +18,11 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
+# Format 15
+* Pre condition button tests
+* EndInvestigatorTurn
+* EndMythosTrigger
+
 # Format 13
 * Added support for Path of the Serpent
 * Added 'monster' trait to all D2E monsters
