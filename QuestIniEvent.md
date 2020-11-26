@@ -21,6 +21,15 @@ A space separated list of events to call if the associated button is pressed.  T
 
 If the entry is a relative path to a quest.ini file, the quest will be started.  This will reset the round an hero state and clear all monsters, UI and board components.
 
+### event\<num\>Condition
+
+### event\<num\>ConditionAction
+If the button condition is not met take this action:
+
+* "NONE": No action
+* "DISABLE": Button becomes gray (buttoncolor is not used) and cannot be selected
+* "HIDE": Button is not listed for player
+
 ### buttoncolor\<num\>
 The color of the associated button number.  If not provided defaults to white.  Colors can be HTML names or #RRGGBB format.
 
