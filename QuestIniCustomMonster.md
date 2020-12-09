@@ -1,4 +1,4 @@
-# UniqueCustom\<name\>
+# CustomMonster\<name\>
 
 ## Functional
 ### base
