@@ -22,7 +22,7 @@ A space separated list of MPlace sections.  If this is provided and 4 heroes are
 /placement3/placement4
 
 ### unique
-Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.  If the monsters are grouped and this type is already in the list it will become unique.  For custom activations or other monster changes [[UniqueMonster|QuestIniUniqueMonster]] should be used instead.
+Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.  If the monsters are grouped and this type is already in the list it will become unique.  For custom activations or other monster changes [[CustomMonster|QuestIniCustomMonster]] should be used instead.
 
 ### uniquehealth
 
