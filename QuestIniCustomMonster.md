@@ -23,19 +23,19 @@ Amount of health the monster has.
 ### healthperhero
 Multiply this by the number of heroes and add the health value.  These values are floats and the final value is rounded to the nearest int.
 
-### horrorevent (Format 5+, MoM only)
+### horrorevent (MoM only)
 If provided is a name of an event to trigger when a horror check is performed.  This will happen instead of any standard checks.
 
-### evadeevent (Format 5+, MoM only)
+### evadeevent (MoM only)
 If provided is a name of an event to trigger when an evade check is performed.  This will happen instead of any standard checks.
 
-### horror (Format 7+, MoM only)
+### horror (MoM only)
 The horror rating shown on during horror checks.
 
-### awareness (Format 7+, MoM only)
+### awareness (MoM only)
 The awareness shown during evade checks.
 
-### attacks (Format 9+, MoM only)
+### attacks (MoM only)
 A space separated list of custom attack types and the number of custom attacks, with type and number ':' separated.  If a type is not provided default investigator attacks will be used.
 
 ## Text
