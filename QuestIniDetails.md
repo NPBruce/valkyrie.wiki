@@ -24,7 +24,7 @@ Section types:
 
 [[CustomMonster|QuestIniCustomMonster]]
 
-[[Activation (Depreciated for MoM)|QuestIniActivation]]
+[[Activation|QuestIniActivation]]
 
 [[Puzzle|QuestIniPuzzle]]
 
