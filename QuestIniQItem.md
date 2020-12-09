@@ -13,7 +13,7 @@ A list of traits that the provided item must match at least one of.
 ## starting
 If true this will be provided to investigators at the start for MoM.
 
-## vartests (Format 11+)
+## vartests
 
 An optional space separated list of condition data which must be met for this item to be included in starting equipment.  Each entry begins with an entry classification, followed by ':', followed by the entry data.
 
@@ -43,7 +43,7 @@ Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [
 #### Value
 Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
 
-## inspect (Format 5+)
+## inspect
 If set to an event this item will appear in the inventory page after being given to the investigators and selecting will trigger the event (MoM only).
 
 Back to [[QuestIniDetails]].
