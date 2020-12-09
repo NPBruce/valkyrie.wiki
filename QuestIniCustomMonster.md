@@ -39,7 +39,7 @@ The awareness shown during evade checks.
 A space separated list of custom attack types and the number of custom attacks, with type and number ':' separated.  If a type is not provided default investigator attacks will be used.
 
 ## Text
-### \<sectionname\>.name
+### \<sectionname\>.monstername
 Display name for the monster.
 
 ### \<sectionname\>.info
