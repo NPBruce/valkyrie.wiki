@@ -1,7 +1,5 @@
 This guide contains information on creating Quests and Scenarios for Valkyrie.
 
-[[Graphical Editor|QuestEditorGuide]]
-
 [[Manual Editing|QuestIniDetails]]
 
 [[Tutorials|QuestGuideTutorials]]
