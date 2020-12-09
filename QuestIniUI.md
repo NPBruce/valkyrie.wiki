@@ -49,7 +49,7 @@ How large text on the UI element is.  A value of 1 represents a size that will f
 ### textcolor
 Color of text on the UI element.  HTML color names and #RRGGBB format can be used.  Defaults to white.
 
-### textbackgroundcolor (Format 10+)
+### textbackgroundcolor
 Color of text on the UI element.  HTML color names and #RRGGBB format can be used.  Defaults to transparent.
 
 ### textaspect
@@ -138,17 +138,17 @@ See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the li
 ### \<sectionname\>.uitext
 Text to display on the UI element.  This is only used if an image is not provided.
 
-```{var:<Var>}``` can be used to fill in a Var value (Format 10+).
+```{var:<Var>}``` can be used to fill in a Var value.
 
-```{c:<QItemComponent>}``` can be used to fill in the selected item name (Format 10+).
+```{c:<QItemComponent>}``` can be used to fill in the selected item name.
 
-```{c:<SpawnComponent>}``` can be used to fill in the selected monster name (Format 10+).
+```{c:<SpawnComponent>}``` can be used to fill in the selected monster name.
 
-```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name (Format 10+).
+```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name.
 
-```{c:<TileComponent>}``` can be used to fill in the tile name (Format 10+).
+```{c:<TileComponent>}``` can be used to fill in the tile name.
 
-```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero (Format 10+).
+```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
