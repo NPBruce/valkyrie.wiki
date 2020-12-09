@@ -6,7 +6,7 @@ If set to true minions will always activate first.  If this and masterfirst are 
 ### masterfirst
 If set to true masters will always activate first.  If this and minionfirst are false order will be random.
 
-### vartests (Format 11+)
+### vartests
 
 An optional space separated list of condition data which must be met for this activation to be used. Note that at least one activation must be available when a monster is activated. Each entry begins with an entry classification, followed by ':', followed by the entry data.
 
