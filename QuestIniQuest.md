@@ -22,36 +22,36 @@ The default language file. Missing keys from non default language files will be 
 
 See also: [[QuestIniQuestText]], [[Translations]].
 
-### image (Format 5+)
+### image
 Optional relative path to a jpeg or PNG file to display on quest selection.  Will be displayed at 1:1 aspect.
 
-### difficulty (Format 5+)
+### difficulty
 Optional quest difficulty from 0 (easiest) to 1 (hardest).  If provided and not 0 will add a difficulty display to quest selection.
 
-### minhero (Format 5+)
+### minhero
 Optional minimum hero count for quest, defaults to 2.
 
-### maxhero (Format 5+)
+### maxhero
 Optional maximum hero count for quest.  Defaults to 4 for D2E and 5 for MoM.
 
-Maximum of 4 for D2E and 5/10 (format 7+) for MoM.
+Maximum of 4 for D2E and 10 for MoM.
 
-### lengthmin (Format 5+)
+### lengthmin
 Optional quest duration to show on quest selection.
 
-### lengthmax (Format 5+)
+### lengthmax
 Optional quest duration to show on quest selection.
 
-### version (Format 11+)
+### version
 Unique string identifier, if different to version on remote listing will prompt user for available update.
 
-### languages_name.<lang> (Format 11+)
+### languages_name.<lang>
 The name of the quest in the associated language.
 
-### languages_synopsys.<lang> (Format 11+)
+### languages_synopsys.<lang>
 The synopsys of the quest in the associated language.
 
-### languages_authors_short.<lang> (Format 11+)
+### languages_authors_short.<lang>
 The author(s) in short form of the quest in the associated language.
 
 ### languages_authors_short.<lang> (Format 11+)
