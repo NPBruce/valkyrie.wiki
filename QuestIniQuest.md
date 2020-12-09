@@ -54,13 +54,13 @@ The synopsys of the quest in the associated language.
 ### languages_authors_short.<lang>
 The author(s) in short form of the quest in the associated language.
 
-### languages_authors_short.<lang> (Format 11+)
+### languages_authors_short.<lang>
 The author(s) in short form of the quest in the associated language.
 
-### package_url (Format 11+)
+### package_url
 Location from which to download quest
 
-### latest_update (Format 11+)
+### latest_update
 A date string showing when quest was updated, uses [[this|https://docs.microsoft.com/en-us/dotnet/api/system.datetime.parse?view=netframework-4.8#StringToParse]] documentation for format.
 
 ## Text
@@ -70,7 +70,7 @@ Name of the quest.
 ### quest.description
 Optional description, [[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
 
-### quest.authors (Format 5+)
+### quest.authors
 Optional authors, [[this|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used.
 
 Back to [[QuestIniDetails]].
