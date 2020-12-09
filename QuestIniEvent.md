@@ -1,8 +1,6 @@
 # Event\<name\>
 Information on an event that will happen in a dialog box.  This can be triggered from other events or game states.
 
-Prior to Format 8, EventEnd is a special event name, any event starting with this text will cause the quest to end on completion.
-
 ## Functional
 ### xposition
 Optional, if provided will move the camera to the horizontal position in squares.
@@ -37,7 +35,7 @@ The color of the associated button number.  If not provided defaults to white.  
 ### quota
 An optional number that must be reached for event1 to trigger.  If this is not 0 only button1 will be displaced along with controls to enter a number.  If the number is greater than or equal to the quota event1 will trigger.  If the number is less than quota the input number will be saved and event2 will trigger.  If a saved number exists when this event is called the input number will be added to the number saved prevously.
 
-If quota is set to a var name that variable will be used for the initial number setting and will be written to on completion.  In this situation event1 will always trigger (Format 5+).
+If quota is set to a var name that variable will be used for the initial number setting and will be written to on completion.  In this situation event1 will always trigger.
 
 ### maxhero
 Maximum number of Heroes that can be selected during this event.  Set to 0 to disable selection (default).
@@ -57,7 +55,7 @@ An optional space separated list of names of tokens, tiles, UIs and doors.  Thes
 ### remove
 An optional space separated list of names of tokens, tiles, UIs and doors.  These will be removed from the map at the start of the event.  Items not added will not be affected.  If a Spawn component is removed then all monsters of that type which are present will be removed (even if they weren't from that spawn event) and the defeated trigger will not occur.
 
-If a QItem is removed and the associated item has been provided to the party it will be removed (Format 6+).
+If a QItem is removed and the associated item has been provided to the party it will be removed.
 
 If #boardcomponents is used all tokens doors, UIs and tiles will be removed.  If #monsters is used all monsters will be removed (without causing the defeated triggers).  If #shop is used the item shop will be removed.
 
@@ -72,7 +70,7 @@ Name of audio content to play when this event occurs, or relative path to an ogg
 ### music
 A space separated list of audio content or relative paths to ogg files.  If more than 1 is specified the existing music track will fade out and this will be the new music play list.  If one is specified the existing track will fade out, this track will play and then the previous play list will start again at the first track.  To loop a single track enter it twice.
 
-### vartests (Format 11+)
+### vartests
 
 An optional space separated list of condition data which must be met for this event to trigger.  Each entry begins with an entry classification, followed by ':', followed by the entry data.
 
@@ -114,7 +112,7 @@ Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|Val
 * "+" Add Value to Var
 * "*" Multiply Var by Value
 * "/" Divide Var by Value
-* "%" Modulus Var by Value (Format 7+)
+* "%" Modulus Var by Value
 
 #### Value
 Var to use.  To use a var must state with '#' (Valkyrie var) or an alpha character.  Alternatively static numbers can be used.  Vars do not need to be declared, all are initialised to 0.
@@ -151,14 +149,14 @@ The text to be displayed when this event is triggered.
 ### <sectionname\>.button\<num\>
 button text to display for the event.  button1 is the first button in the list.  If one or more buttons do not fit in the standard size button size is increased and buttons are moved to the centre.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.  ```{var:<Var>}``` can be used to fill in a Var value.
 
-```{c:<QItemComponent>}``` can be used to fill in the selected item name (Format 9+).
+```{c:<QItemComponent>}``` can be used to fill in the selected item name.
 
-```{c:<SpawnComponent>}``` can be used to fill in the selected monster name (Format 9+).
+```{c:<SpawnComponent>}``` can be used to fill in the selected monster name.
 
-```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name (Format 9+).
+```{c:<CustomMonsterComponent>}``` can be used to fill in the monster name.
 
-```{c:<TileComponent>}``` can be used to fill in the tile name (Format 9+).
+```{c:<TileComponent>}``` can be used to fill in the tile name.
 
-```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero (Format 9+).
+```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
 
 Back to [[QuestIniDetails]].
