@@ -3,12 +3,12 @@ A puzzle event displays a puzzle to be solved.  The puzzle can be closed and puz
 
 ## Functional
 ### class
-The type of puzzle.  Options are "slide", "image", "code" and "tower" (Format 7+).
+The type of puzzle.  Options are "slide", "image", "code" and "tower".
 
 ### image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
-For code class puzzles set to "symbol" to display symbols rather than numbers, or 'element' to display chemical symbols (Format 8+).
+For code class puzzles set to "symbol" to display symbols rather than numbers, or 'element' to display chemical symbols.
 
 ### skill
 The skill icon to display (see [[SpecialSymbols]]).
@@ -25,7 +25,7 @@ Secondary puzzle difficulty level (default 3):
 * image: Number of vertical puzzle pieces
 * code: Number of symbols
 
-### puzzlesolution (Format 11+)
+### puzzlesolution
 Pre-determined solution for a code puzzle (can only be used with code puzzles).
 The input is a set of space-separated integers that specify the solution. For example, the input "1 3 4 1" specifies the solution as [1,3,4,1] for a code puzzle of level 4 with puzzlealtlevel>=4
 
