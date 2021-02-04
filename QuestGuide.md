@@ -1,14 +1,6 @@
 This guide contains information on creating Quests and Scenarios for Valkyrie.
 
-You will find most of the required information in the excellent Mansions of Madness guide:
-
-https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8/edit#
-
-And video tutorials for D2E:
-
-https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos
-
-90% of both resources are relevant for MoM and D2E.
+You will find most of the required information in the excellent Mansions of Madness guide and video tutorials for D2E in the Tutorials section.
 
 [[Format Reference|QuestIniDetails]]
 
