@@ -11,7 +11,7 @@
 # Descent Journeys in the Dark
 [[Quest Creation|QuestCreationTutorial]]
 
-(_External_) [Quest Editor Guide](https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos) by [@Quantumrunner] (https://github.com/Quantumrunner)
+(_External_) [Quest Editor Guide](https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos) by [@Quantumrunner](https://github.com/Quantumrunner)
 
 # Common
 [[Image Usage|TutorialImages]]
