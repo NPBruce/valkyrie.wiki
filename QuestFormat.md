@@ -2,6 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 17     | 2.5.2           | -               |
 | 15     | 2.5.0           | -               |
 | 13     | 2.4.10          | -               |
 | 12     | 2.4.5           | -               |
@@ -17,6 +18,11 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 17
+* Added MoM1CK pack for conversion kit items and tokens
+* Added activated state for D2E Spawns
+* Advanced text
 
 # Format 15
 * Added event\<num\>Condition and event\<num\>Condition Action to events
