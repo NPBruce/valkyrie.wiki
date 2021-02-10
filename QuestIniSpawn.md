@@ -25,14 +25,17 @@ A space separated list of MPlace sections.  If this is provided and 4 heroes are
 Set to true to flag this monster as unique, which provides special info text and allows the 'defeat unique' option and event trigger.  If the monsters are grouped and this type is already in the list it will become unique.  For custom activations or other monster changes [[CustomMonster|QuestIniCustomMonster]] should be used instead.
 
 ### uniquehealth
+
 Apply this much bonus health.
 
-### activated
-Set to true to spawn the monster already activated.
 
 ### uniquehealthhero
 
 Multiply this by the number of heroes and add the health value as bonus health.  These values are floats and the final value is rounded to the nearest int.
+
+### activated
+
+Set to true to spawn the monster already activated.
 
 ### xposition
 Optional, if provided will highlight the horizontal position in squares.
