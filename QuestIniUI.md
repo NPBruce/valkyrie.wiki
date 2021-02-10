@@ -56,7 +56,10 @@ Color of text on the UI element.  HTML color names and #RRGGBB format can be use
 If using a text box this is the aspect ratio of the box (width/height).
 
 ### textAlignment
-Vertical text alignment (top, center or bottom), defaults to center.
+Vertical text alignment (TOP, CENTER or BOTTOM), defaults to center.
+
+### richText
+Set to true to use TextMesh Pro rich text.
 
 ### border
 If using a text box this will draw a border around it using textcolor.
