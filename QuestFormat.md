@@ -22,6 +22,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 # Format 17
 * Added MoM1CK pack for conversion kit items and tokens
 * Added activated state for D2E Spawns
+* Vertical text alignment on UI components
 * Advanced text
 
 # Format 15
