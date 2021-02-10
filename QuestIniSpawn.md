@@ -26,6 +26,9 @@ Set to true to flag this monster as unique, which provides special info text and
 
 ### uniquehealth
 
+### activated
+Set to true to spawn the monster already activated.
+
 Apply this much bonus health.
 
 ### uniquehealthhero
