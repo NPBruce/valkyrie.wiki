@@ -138,6 +138,9 @@ The text to be displayed when this UI is selected.
 
 [[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
 
+If richText option is used, [[this|http://digitalnativestudios.com/textmeshpro/docs/rich-text/]] markup can be used instead.
+
+
 ### \<sectionname\>.button\<num\>
 See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
 
