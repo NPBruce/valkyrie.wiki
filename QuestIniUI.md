@@ -55,6 +55,9 @@ Color of text on the UI element.  HTML color names and #RRGGBB format can be use
 ### textaspect
 If using a text box this is the aspect ratio of the box (width/height).
 
+### textAlignment
+Vertical text alignment ().
+
 ### border
 If using a text box this will draw a border around it using textcolor.
 
