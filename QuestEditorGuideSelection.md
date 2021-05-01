@@ -20,7 +20,7 @@ The following article describes how to create, edit and delete quests/scenarios 
 <!-- /code_chunk_output -->
 
 # Quest/Scenario Editor
-The quest/scenario editor overview screen shows a list of all available quest/scenarios on the current machine from  `C:\Users\%username%\AppData\Roaming\Valkyrie\D2E\Editor)`. For Descent and Mansions of Madness both screens have the same functionality.
+The quest/scenario editor overview screen shows a list of all available quest/scenarios on the current machine from  `C:\Users\%username%\AppData\Roaming\Valkyrie\D2E\Editor` (this is the path for a windows machine). For Descent and Mansions of Madness both screens have the same functionality.
 
 User can execute multiple actions
 1. Select a scenario (see images below number 1)
