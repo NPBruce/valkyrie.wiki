@@ -11,7 +11,7 @@ User can execute multiple actions
 5. Create a new scenario (see images below number 5)
 
 Descent Scenario Editor Overview:
-![QuestEditorGuideSelection1.png](../Images/QuestEditorGuideSelection1.png)
+![QuestEditorGuideSelection1.png](wiki/Images/QuestEditorGuideSelection1.png)
 
 Mansions of Madness Scenario Editor Overview
 ![QuestEditorGuideSelection1b.png](Images\QuestEditorGuideSelection1b.png)
