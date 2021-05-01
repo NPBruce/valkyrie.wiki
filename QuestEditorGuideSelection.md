@@ -14,7 +14,7 @@ Descent Scenario Editor Overview:
 ![QuestEditorGuideSelection1.png](./Images/QuestEditorGuideSelection1.png)
 
 Mansions of Madness Scenario Editor Overview
-![QuestEditorGuideSelection1b.png](Images\QuestEditorGuideSelection1b.png)
+![QuestEditorGuideSelection1b.png](./Images/QuestEditorGuideSelection1b.png)
 
 ## List
 
@@ -38,7 +38,7 @@ Create a new quest (adds to list)
 
 # Delete
 
-![QuestEditorGuideSelection2.png](Images\QuestEditorGuideSelection2.png)
+![QuestEditorGuideSelection2.png](./Images/QuestEditorGuideSelection2.png)
 
 ## List
 
@@ -49,7 +49,7 @@ A list of quests that are not in packages or included as standard, clicking will
 Return to quest selection.
 
 # Copy
-![QuestEditorGuideSelection3.png](Images\QuestEditorGuideSelection3.png)
+![QuestEditorGuideSelection3.png](./Images/QuestEditorGuideSelection3.png)
 
 ## List
 
