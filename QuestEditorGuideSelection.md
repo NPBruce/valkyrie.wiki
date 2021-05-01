@@ -1,8 +1,20 @@
 [[QuestEditorGuide]]
 
-# Quest Selection
+# Quest/Scenario Selection
+The quest/scenario editor overview screen shows a list of all available quest/scenarios on the current machine from  `C:\Users\%username%\AppData\Roaming\Valkyrie\D2E\Editor)`. For Descent and Mansions of Madness both screens have the same functionality.
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/CopyList.png)
+User can execute multiple actions
+1. Select a scenario (see images below number 1)
+2. Go back to main menu (see images below number 2)
+3. Delete a scenario (see images below number 3)
+4. Copy a scenario (see images below number 4)
+5. Create a new scenario (see images below number 5)
+
+Descent Scenario Editor Overview:
+![QuestEditorGuideSelection1.png](Images\QuestEditorGuideSelection1.png)
+
+Mansions of Madness Scenario Editor Overview
+![QuestEditorGuideSelection1b.png](Images\QuestEditorGuideSelection1b.png)
 
 ## List
 
@@ -10,7 +22,7 @@ Editable quests.  Note that this does not include quests that are in valkyrie pa
 
 ## Back
 
-Main menu.
+Go back to Main menu.
 
 ## Delete
 
@@ -26,7 +38,7 @@ Create a new quest (adds to list)
 
 # Delete
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/DeleteList.png)
+![QuestEditorGuideSelection2.png](Images\QuestEditorGuideSelection2.png)
 
 ## List
 
@@ -37,8 +49,7 @@ A list of quests that are not in packages or included as standard, clicking will
 Return to quest selection.
 
 # Copy
-
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/CopyList.png)
+![QuestEditorGuideSelection3.png](Images\QuestEditorGuideSelection3.png)
 
 ## List
 
