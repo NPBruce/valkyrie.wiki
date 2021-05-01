@@ -1,6 +1,26 @@
-[[QuestEditorGuide]]
 
-# Quest/Scenario Selection
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+- [Quest/Scenario Editor](#questscenario-editor)
+  - [List](#list)
+  - [Back](#back)
+  - [Delete](#delete)
+  - [Copy](#copy)
+  - [New](#new)
+- [Delete](#delete-1)
+  - [List](#list-1)
+  - [Back](#back-1)
+- [Copy](#copy-1)
+  - [List](#list-2)
+  - [Back](#back-2)
+
+<!-- /code_chunk_output -->
+
+The following article describes how to create, edit and delete quests/scenarios in Valkyrie. See the [[QuestEditorGuide]] for more details regarding quest creation.
+
+# Quest/Scenario Editor
 The quest/scenario editor overview screen shows a list of all available quest/scenarios on the current machine from  `C:\Users\%username%\AppData\Roaming\Valkyrie\D2E\Editor)`. For Descent and Mansions of Madness both screens have the same functionality.
 
 User can execute multiple actions
