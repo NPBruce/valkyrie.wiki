@@ -1,4 +1,4 @@
-This was the early concept, it hasn't changed much but at some point this needs to be updated with proper documentation.
+This was the early concept which showed how to define a schema for creating/importing content from the official Fantasy Flight Apps, it hasn't changed much but at some point this needs to be updated with proper documentation.
 
 	; content packs include a content header ini which has:
 	[ContentPack]
