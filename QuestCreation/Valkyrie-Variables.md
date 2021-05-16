@@ -21,7 +21,7 @@ These variables are read only and start with '#'
 * #\<content\>: Set for all content packs by id
     * 0: Content pack is not enabled
     * 1: Content pack is enabled
-* #Hero\<hero\>: Set if hero is present (Format 8+)
+* #Hero\<hero\>: Set to one if a specific hero/investigator has been selected for the quest (e.g. HeroWidowTarha). (Format 8+)
 * #Class\<class\>: Set if class is present (Format 8+)
 
 ## Used by Valkyrie
