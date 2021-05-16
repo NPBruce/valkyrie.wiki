@@ -1,10 +1,25 @@
-[[QuestEditorGuide]]
 
-# Door Selection
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+- [Doors](#doors)
+  - [Door Selection](#door-selection)
+  - [Name (Locked)](#name-locked)
+  - [Rename](#rename)
+  - [Position](#position)
+  - [Rotation](#rotation)
+  - [Color](#color)
+  - [Event](#event)
+
+<!-- /code_chunk_output -->
+
+
+# Doors
 
 ![](./Images/QuestEditorGuideDoor2.png)
 
-## Door
+## Door Selection
 
 ![](./Images/QuestEditorGuideDoor1.png)
 
