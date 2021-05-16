@@ -2,9 +2,11 @@
 
 # Door Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Door.png)
+![](./Images/QuestEditorGuideDoor2.png)
 
 ## Door
+
+![](./Images/QuestEditorGuideDoor1.png)
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniDoor]].
 
@@ -12,7 +14,7 @@ This is the component selector, pressing this will allow you to select, create a
 
 This is the component name, pressing this will allow you to select and create tiles.
 
-## E
+## Rename
 
 This button is for renaming the component.
 
@@ -31,7 +33,3 @@ Select this to select a door color.
 ## Event
 
 Select this edit the door's event properties.
-
-## Back
-
-Return to last selected component.
