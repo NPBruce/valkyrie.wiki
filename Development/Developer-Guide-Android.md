@@ -1,5 +1,3 @@
-See also: [[DeveloperGuide]]
-
 # Development Environment
 
 ## Android SDK
