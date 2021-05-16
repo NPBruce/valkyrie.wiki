@@ -4,6 +4,7 @@
 
 <!-- code_chunk_output -->
 
+- [What is a custom monster?](#what-is-a-custom-monster)
 - [Item Selection](#item-selection)
   - [CustomMonster](#custommonster)
   - [Name (Entry)](#name-entry)
@@ -20,6 +21,8 @@
 
 <!-- /code_chunk_output -->
 
+# What is a custom monster?
+
 Custom Monsters are monsters with custom activations and traits. They can be used in spawns.
 
 # Item Selection
@@ -27,7 +30,7 @@ Custom Monsters are monsters with custom activations and traits. They can be use
 ![](./Images/QuestEditorGuideCustomMonster1.png)
 
 ## CustomMonster
-This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniUniqueMonster]].
+This is the component selector, pressing this will allow you to select, create and delete components.
 
 ![](./Images/QuestEditorGuideCustomMonster2.png)
 
