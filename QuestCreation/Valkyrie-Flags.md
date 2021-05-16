@@ -1,3 +1,18 @@
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+- [What are flags?](#what-are-flags)
+- [Written by Valkyrie](#written-by-valkyrie)
+- [Used by Mythos events](#used-by-mythos-events)
+
+<!-- /code_chunk_output -->
+
+
+# What are flags?
+Flags are special build in variables that can not be updated be scenario owners.
+
 # Written by Valkyrie
 * #monsters: Monsters are present
 * #2hero: 2 Heros are selected
