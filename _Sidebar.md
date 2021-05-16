@@ -14,7 +14,7 @@
     * [Custom Monster](https://github.com/NPBruce/valkyrie/wiki/QuestIniCustomMonster)
     * [Doors](https://github.com/NPBruce/valkyrie/wiki/QuestIniDoor)
     * [Events](https://github.com/NPBruce/valkyrie/wiki/QuestIniEvent)
-      * [Event-Triggers](https://github.com/NPBruce/valkyrie/wiki/Event-Triggers.md)
+      * [Event-Triggers](https://github.com/NPBruce/valkyrie/wiki/Event-Triggers)
     * [MPlace](https://github.com/NPBruce/valkyrie/wiki/QuestIniMPlace)
     * [Puzzles](https://github.com/NPBruce/valkyrie/wiki/QuestIniPuzzle)
     * [QItem](https://github.com/NPBruce/valkyrie/wiki/QuestIniQItem)
