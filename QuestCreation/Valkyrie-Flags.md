@@ -14,12 +14,12 @@
 Flags are special build in variables that can not be updated be scenario owners. The can be used for variable tests.
 
 # Written by Valkyrie
-* #monsters: Monsters are present
-* #heroes: Number of Heros/Investigators selected for the quest
-* #Hero{HeroName}: Set to one if a specific hero/investigator has been selected for the quest (e.g. HeroWidowTarha)
-* #eliminated: An investigator has been marked as eliminated
-* #fire - Events that happen to investigators in a fire (controlled by Valkyrie). This is for **Mansion of Madness** only.
-* #<content>: Set for all content packs by id (e.g. #LoR for Descent expansion **Labyrinth of Ruin**)
+* `#monsters`: Monsters are present
+* `#heroes`: Number of Heros/Investigators selected for the quest
+* `#Hero{HeroName}`: Set to one if a specific hero/investigator has been selected for the quest (e.g. `HeroWidowTarha`)
+* `#eliminated`: An investigator has been marked as eliminated
+* `#fire` - Events that happen to investigators in a fire (controlled by Valkyrie). This is for **Mansion of Madness** only.
+* `#<content>`: Set for all content packs by id (e.g. `#LoR` for Descent expansion **Labyrinth of Ruin**)
 
 # Used by Mythos events
 Level (all have one of these):
