@@ -13,7 +13,7 @@ These variables are read only and start with '#'
 
 * #rand\<number\>: A random integer from 1 to \<number\> inclusive, which is calculated each time it is used
 * #round: The round number
-* #monsters: Number of Monsters present
+* #monsters: Number of Monsters (Spawns) present
 * #heroes: Number of  Heroes selected
 * #eliminated:
     * 0: No investigators have been marked as eliminated
