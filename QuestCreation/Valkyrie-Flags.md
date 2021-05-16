@@ -21,12 +21,6 @@ Flags are special build in variables that can not be updated be scenario owners.
 * #fire: Fire has been marked as set
 * #<content>: Set for all content packs by id (e.g. #LoR for Descent expansion **Labyrinth of Ruin**)
 
-Some have other specifics:
-* #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
-* mythosDarkness - Events that happen to investigators in darkness
-* mythosDiscardItem - Events that may cause investigators to discard an item
-* mythosKey - Events that affect investigators with a key
-
 # Used by Mythos events
 Level (all have one of these):
 * mythosHelp - Events that help investigators (may have side effects)
@@ -67,7 +61,7 @@ Some happen in locations:
 * mythosHallStairs
 * mythosAtticStorage
 
-Some have other specifics:
+## Some have other specifics
 * #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
 * mythosDarkness - Events that happen to investigators in darkness
 * mythosDiscardItem - Events that may cause investigators to discard an item
