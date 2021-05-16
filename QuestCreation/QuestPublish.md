@@ -4,7 +4,7 @@
 
 On Windows the user quest data is stored in `%AppData%/Valkyrie` (just copy this line and paste it into your Windows Explorer adress bar. It should lead you to `C:\Users\<user>\AppData\Roaming\Valkyrie`).  Linux and MacOS use `~/.config/Valyrie`.
 
-Quests can either be individual file(s) in their own directory or they can be included in a [[Valkyrie package file|ValkyriePackage]].
+Quests can either be individual file(s) in their own directory or they can be included in a [[Valkyrie package file|Valkyrie-Package]].
 
 # Create Package
 There is a create package option in the tools menu of the editor.  It will create a directory on the desktop which contains:
