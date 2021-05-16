@@ -14,7 +14,7 @@
 Flags are special build in variables that can not be updated be scenario owners. The can be used for variable tests.
 
 # Written by Valkyrie
-* `#monsters`: Monsters are present
+* `#monsters`: Monsters are present. Set to 0 when no monsters (= spawns) and to 1 when at least one monsters (= spawn) exists for the current quest.
 * `#heroes`: Number of Heros/Investigators selected for the quest
 * `#Hero{HeroName}`: Set to one if a specific hero/investigator has been selected for the quest (e.g. `HeroWidowTarha`)
 * `#eliminated`: An investigator has been marked as eliminated
