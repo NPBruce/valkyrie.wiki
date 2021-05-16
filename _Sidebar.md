@@ -26,7 +26,6 @@
   * [Package](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Package)
   * [Variables](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideEventVars)
     * [Build in variables](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Variables)
-    * [Flags](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Flags)
 * [Quest Editor](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuide)
     * [Quest Editor Selection](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSelection)
     * [Quest Editor Menu](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideMenu)
