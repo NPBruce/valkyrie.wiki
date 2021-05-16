@@ -1,5 +1,5 @@
 ## Blackscreen on startup (Android)
-Due to security restrictions Valkyrie is currently only supported for Android 10 or lower. For all later versions the app will only show a black screen on startup.
+Due to security restrictions Valkyrie is currently only supported for **Android 10** or lower. For all later versions (**Android 11** and above) the app will only show a black screen on startup.
 
 Due to restrictions for loading data from other apps it is not possible to load data from the official Fantasy Flight Apps for these versions and therefore the app can currently not be used.
 
