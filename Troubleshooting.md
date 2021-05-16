@@ -3,6 +3,8 @@ Due to security restrictions Valkyrie is currently only supported for **Android 
 
 Due to restrictions for loading data from other apps it is not possible to load data from the official Fantasy Flight Apps for these versions and therefore the app can currently not be used.
 
+For other android related problems please check the [Android](https://github.com/NPBruce/valkyrie/wiki#android) section of the wiki.
+
 ## Troubleshooting on Import
 
 ### Import does not complete
