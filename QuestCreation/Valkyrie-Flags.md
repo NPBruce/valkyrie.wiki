@@ -11,7 +11,7 @@
 
 
 # What are flags?
-Flags are special build in variables that can not be updated be scenario owners.
+Flags are special build in variables that can not be updated be scenario owners. The can be used for variable tests.
 
 # Written by Valkyrie
 * #monsters: Monsters are present
