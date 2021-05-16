@@ -4,7 +4,9 @@
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
   * [Quest Format](https://github.com/NPBruce/valkyrie/wiki/QuestFormat)
 * [External Sites](https://github.com/NPBruce/valkyrie/wiki/External-Sites)
-* [Quest Editor](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuide)
+* Quest Creation
+  * [Quest Creation Tutorial](https://github.com/NPBruce/valkyrie/wiki/QuestCreationTutorial)
+  * [Quest Editor](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuide)
   * [Quest Editor Selection](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSelection)
   * [Quest Editor Menu](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideMenu)
   * [Quest Ini](https://github.com/NPBruce/valkyrie/wiki/QuestIniDetails)
@@ -12,6 +14,7 @@
     * [Custom Monster](https://github.com/NPBruce/valkyrie/wiki/QuestIniCustomMonster)
     * [Doors](https://github.com/NPBruce/valkyrie/wiki/QuestIniDoor)
     * [Events](https://github.com/NPBruce/valkyrie/wiki/QuestIniEvent)
+      * [Event-Triggers](https://github.com/NPBruce/valkyrie/wiki/Event-Triggers.md)
     * [MPlace](https://github.com/NPBruce/valkyrie/wiki/QuestIniMPlace)
     * [Puzzles](https://github.com/NPBruce/valkyrie/wiki/QuestIniPuzzle)
     * [QItem](https://github.com/NPBruce/valkyrie/wiki/QuestIniQItem)
