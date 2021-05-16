@@ -18,7 +18,7 @@ Flags are special build in variables that can not be updated be scenario owners.
 * #heroes: Number of Heros/Investigators selected for the quest
 * #Hero{HeroName}: Set to one if a specific hero/investigator has been selected for the quest (e.g. HeroWidowTarha)
 * #eliminated: An investigator has been marked as eliminated
-* #fire: Fire has been marked as set
+* #fire - Events that happen to investigators in a fire (controlled by Valkyrie). This is for **Mansion of Madness** only.
 * #<content>: Set for all content packs by id (e.g. #LoR for Descent expansion **Labyrinth of Ruin**)
 
 # Used by Mythos events
@@ -32,6 +32,9 @@ Level (all have one of these):
 Some may also have:
 * mythosIndoors - Events that affect investigators indoors
 * mythosOutdoors - Events that affect investigators outdoors
+* mythosDarkness - Events that happen to investigators in darkness
+* mythosDiscardItem - Events that may cause investigators to discard an item
+* mythosKey - Events that affect investigators with a key
 
 Some happen in locations:
 * mythosStreetCorner
@@ -60,9 +63,3 @@ Some happen in locations:
 * mythosStorageRoom
 * mythosHallStairs
 * mythosAtticStorage
-
-## Some have other specifics
-* #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
-* mythosDarkness - Events that happen to investigators in darkness
-* mythosDiscardItem - Events that may cause investigators to discard an item
-* mythosKey - Events that affect investigators with a key
