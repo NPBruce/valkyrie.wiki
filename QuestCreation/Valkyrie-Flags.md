@@ -15,13 +15,17 @@ Flags are special build in variables that can not be updated be scenario owners.
 
 # Written by Valkyrie
 * #monsters: Monsters are present
-* #2hero: 2 Heros are selected
-* #3hero: 3 Heros are selected
-* #4hero: 4 Heros are selected
-* #5hero: 5 Heros are selected
+* #heroes: Number of Heros/Investigators selected for the quest
+* #Hero{HeroName}: Set to one if a specific hero/investigator has been selected for the quest (e.g. HeroWidowTarha)
 * #eliminated: An investigator has been marked as eliminated
 * #fire: Fire has been marked as set
-* #<content>: Set for all content packs by id
+* #<content>: Set for all content packs by id (e.g. #LoR for Descent expansion **Labyrinth of Ruin**)
+
+Some have other specifics:
+* #fire - Events that happen to investigators in a fire (controlled by Valkyrie)
+* mythosDarkness - Events that happen to investigators in darkness
+* mythosDiscardItem - Events that may cause investigators to discard an item
+* mythosKey - Events that affect investigators with a key
 
 # Used by Mythos events
 Level (all have one of these):
