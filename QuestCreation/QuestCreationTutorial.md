@@ -1,3 +1,5 @@
+This tutorial describes how to create a simple quest for Descent.
+
 # Quest Creation Tutorial
 Create Two Rooms, a Door and a Monster Group
 
