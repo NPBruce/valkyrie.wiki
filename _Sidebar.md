@@ -4,7 +4,7 @@
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
   * [Quest Format](https://github.com/NPBruce/valkyrie/wiki/QuestFormat)
 * [External Sites](https://github.com/NPBruce/valkyrie/wiki/External-Sites)
-* Quest Creation
+* [Quest Creation](https://github.com/NPBruce/valkyrie/wiki/QuestGuide)
   * [Quest Creation Tutorial](https://github.com/NPBruce/valkyrie/wiki/QuestCreationTutorial)
   * [Custom Monsters](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideCustomMonster)
   * [Doors](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideDoor)
