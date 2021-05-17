@@ -13,6 +13,7 @@ Section types:
 1. [[QuestData|QuestIniQuestData]]
 1. [[QuestText|QuestIniQuestText]]
 1. [[Spawn|QuestIniSpawn]]
+1. [[Starting Item|QuestIniStartingItem]]
 1. [[Tile|QuestIniTile]]
 1. [[Token|QuestIniToken]]
 1. [[UI|QuestIniUI]]
