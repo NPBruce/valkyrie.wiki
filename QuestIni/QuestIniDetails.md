@@ -6,8 +6,6 @@ Section types:
 1. [[CustomMonster|QuestIniCustomMonster]]
 1. [[Door|QuestIniDoor]]
 1. [[Event|QuestIniEvent]]
-1. [[UI|QuestIniUI]]
-1. [[Token|QuestIniToken]]
 1. [[MPlace|QuestIniMPlace]]
 1. [[Puzzle|QuestIniPuzzle]]
 1. [[QItem|QuestIniQItem]]
@@ -16,5 +14,7 @@ Section types:
 1. [[QuestText|QuestIniQuestText]]
 1. [[Spawn|QuestIniSpawn]]
 1. [[Tile|QuestIniTile]]
+1. [[Token|QuestIniToken]]
+1. [[UI|QuestIniUI]]
 
 Back to [[QuestGuide]]
