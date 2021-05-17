@@ -2,32 +2,19 @@ Quests can contain any number of ini files will all quest data.  One of these fi
 
 Section types:
 
-[[Quest|QuestIniQuest]]
-
-[[QuestData|QuestIniQuestData]]
-
-[[QuestText|QuestIniQuestText]]
-
-[[Tile|QuestIniTile]]
-
-[[Event|QuestIniEvent]]
-
-[[UI|QuestIniUI]]
-
-[[Token|QuestIniToken]]
-
-[[Spawn|QuestIniSpawn]]
-
-[[MPlace|QuestIniMPlace]]
-
-[[Door|QuestIniDoor]]
-
-[[CustomMonster|QuestIniCustomMonster]]
-
-[[Activation|QuestIniActivation]]
-
-[[Puzzle|QuestIniPuzzle]]
-
-[[QItem|QuestIniQItem]]
+1. [[Quest|QuestIniQuest]]
+1. [[QuestData|QuestIniQuestData]]
+1. [[QuestText|QuestIniQuestText]]
+1. [[Tile|QuestIniTile]]
+1. [[Event|QuestIniEvent]]
+1. [[UI|QuestIniUI]]
+1. [[Token|QuestIniToken]]
+1. [[Spawn|QuestIniSpawn]]
+1. [[MPlace|QuestIniMPlace]]
+1. [[Door|QuestIniDoor]]
+1. [[CustomMonster|QuestIniCustomMonster]]
+1. [[Activation|QuestIniActivation]]
+1. [[Puzzle|QuestIniPuzzle]]
+1. [[QItem|QuestIniQItem]]
 
 Back to [[QuestGuide]]
