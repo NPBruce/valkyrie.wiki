@@ -21,7 +21,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 0      | -               | 0.9             |
 
 # Format 18
-* No functional changes
+* MoM1CK pack no longer assumed to be required
 
 # Format 17
 * Added MoM1CK pack for conversion kit items and tokens
