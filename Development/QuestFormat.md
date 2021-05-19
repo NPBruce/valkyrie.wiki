@@ -20,10 +20,10 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
 
-# Format 17
+# Format 18
 * spawnEventName TBC
 
-# Format 18
+# Format 17
 * Added MoM1CK pack for conversion kit items and tokens
 * Added activated state for D2E Spawns
 * Vertical text alignment on UI components
