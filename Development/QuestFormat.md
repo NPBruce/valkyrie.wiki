@@ -2,6 +2,7 @@ As a general rule quests and scenarios can be openned and resaved to update form
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 18     | 2.5.4           | -               |
 | 17     | 2.5.2           | -               |
 | 15     | 2.5.0           | -               |
 | 13     | 2.4.10          | -               |
@@ -18,6 +19,9 @@ As a general rule quests and scenarios can be openned and resaved to update form
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 17
+* spawnEventName TBC
 
 # Format 17
 * Added MoM1CK pack for conversion kit items and tokens
