@@ -9,7 +9,6 @@
   * [Custom Monsters](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideCustomMonster)
   * [Doors](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideDoor)
   * [Events](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideEvent)
-    * [Next Events](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideEventNextEvents)
   * [Items](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideItem)
   * [Menu](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideMenu)
   * [MPlace](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideMPlace)
