@@ -2,8 +2,8 @@
 
 # Activation Selection
 
-![](./Images/QuestEditorGuideEvent1.png)
-![](./Images/QuestEditorGuideEvent3.png)
+![](./Images/QuestEditorGuideActivation1.png)
+![](./Images/QuestEditorGuideActivation3.png)
 
 
 
@@ -11,7 +11,7 @@
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniActivation]].
 
-![](./Images/QuestEditorGuideEvent2.png)
+![](./Images/QuestEditorGuideActivation2.png)
 
 ## Name (Entry)
 
