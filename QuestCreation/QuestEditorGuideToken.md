@@ -1,11 +1,13 @@
 [[QuestEditorGuide]]
 # Token Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Token.png)
+![](./Images/QuestEditorGuideToken1.png)
 
 ## Token
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniToken]].
+
+![](./Images/QuestEditorGuideToken2.png)
 
 ## Name (SearchPuddle)
 

@@ -2,17 +2,19 @@
 
 # Tile Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Tile.png)
+![](./Images/QuestEditorGuideTile1.png)
 
 ## Tile
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniTile]].
 
+![](./Images/QuestEditorGuideTile2.png)
+
 ## Name (Entry)
 
 This is the component name, pressing this will allow you to select and create tiles.
 
-## E
+## Rename
 
 This button is for renaming the component.
 

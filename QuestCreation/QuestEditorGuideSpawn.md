@@ -2,17 +2,19 @@
 
 # Spawn Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Monster.png)
+![](./Images/QuestEditorGuideSpawn1.png)
 
 ## Spawn
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniSpawn]].
 
+![](./Images/QuestEditorGuideSpawn2.png)
+
 ## Name (Intro)
 
 This is the component name, pressing this will allow you to select and create Monster groups.
 
-## E
+## Rename
 
 This button is for renaming the component.
 
