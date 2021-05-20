@@ -2,7 +2,7 @@
 
 # Quest Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/Quest.png)
+![](./Images/QuestEditorGuideQuest.png)
 
 ## Quest
 
@@ -14,7 +14,7 @@ This is the name of the quest, it can be edited, press enter to finish editing.
 
 ## Description
 
-This is the description of the quest, it can be edited, press enter to finish editing.  The following markup can be used: https://docs.unity3d.com/Manual/StyledText.html
+This is the description of the quest, it can be edited, press enter to finish editing. The following markup can be used: https://docs.unity3d.com/Manual/StyledText.html
 
 ## Peril Levels
 
