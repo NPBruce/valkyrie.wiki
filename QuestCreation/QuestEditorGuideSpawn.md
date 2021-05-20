@@ -61,7 +61,7 @@ Return to last selected component.
 
 # Monster Placement
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/MonsterPlacement.png)
+![](./Images/QuestEditorGuideSpawn3.png)
 
 This screen has lists of MPlaces which are used to individually place monsters.  If any MPlaces are present under the number of heroes that are in the game, then these will be used.  Otherwise a highlight will be provided at the Monster position.
 
