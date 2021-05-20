@@ -2,12 +2,16 @@
 
 # Activation Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ActivationD2E.png)
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/ActivationMoM.png)
+![](./Images/QuestEditorGuideEvent1.png)
+![](./Images/QuestEditorGuideEvent3.png)
+
+
 
 ## Activation
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniActivation]].
+
+![](./Images/QuestEditorGuideEvent2.png)
 
 ## Name (Entry)
 
