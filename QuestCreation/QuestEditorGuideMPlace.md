@@ -2,11 +2,13 @@
 
 # MPlace Selection
 
-![](https://raw.githubusercontent.com/NPBruce/valkyrie/master/wiki/MPlace.png)
+![](./Images/QuestEditorGuideMPlace1.png)
 
 ## MPlace
 
 This is the component selector, pressing this will allow you to select, create and delete components.  See also [[QuestIniMPlace]].
+
+![](./Images/QuestEditorGuideMPlace2.png)
 
 ## Name (FmMaster)
 
