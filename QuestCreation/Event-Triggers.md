@@ -1,4 +1,6 @@
-The following triggers can be used in an [[QuestEditorGuideEvent]] or [[QuestEditorGuideSpawn]]
+The following triggers can be used in an [[QuestEditorGuideEvent]] or [[QuestEditorGuideSpawn]].
+
+The event or spawn will be triggered when the condition for the event is reached.
 
 <dl>
   <dt>EventStart</dt>
