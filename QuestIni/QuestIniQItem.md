@@ -30,7 +30,7 @@ Data my be "OR" or "AND", will affect logical treatment of surrounding condition
 Each VarOperationis a comma separated list of:
 
 #### Var
-Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|Valkyrie-Variables]].  Vars do not need to be declared, all are initialised to 0.
 
 #### Operator
 * "==" Var and Value match
