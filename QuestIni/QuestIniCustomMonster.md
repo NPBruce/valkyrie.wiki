@@ -45,7 +45,7 @@ Display name for the monster.
 ### \<sectionname\>.info
 Text to display for monster info.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
