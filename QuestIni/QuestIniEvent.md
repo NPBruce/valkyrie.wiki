@@ -60,7 +60,7 @@ If a QItem is removed and the associated item has been provided to the party it 
 If #boardcomponents is used all tokens doors, UIs and tiles will be removed.  If #monsters is used all monsters will be removed (without causing the defeated triggers).  If #shop is used the item shop will be removed.
 
 ### trigger
-An optional trigger for this event.  See [[list of supported triggers|EventTriggers]].
+An optional trigger for this event.  See [[list of supported triggers|Event Triggers]].
 
 A trigger can also be "Var\<name\>" where name is the name of a var that starts with '@' (with the '@' removed).  In this case the event will trigger at the end of an event that sets the associated var to 1.  The var will be reset to 0 before this even occurs.  After this event and it's following events have been resolved any events following the calling event will be resolved.  Note that if vars have changed the possible outcomes from the calling event will NOT be redone, so this method of calling events is not recommended in most circumstances.
 
@@ -87,7 +87,7 @@ Data my be "OR" or "AND", will affect logical treatment of surrounding condition
 Each VarOperationis a comma separated list of:
 
 ##### Var
-Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+Var to check.  Vars stating with a '#' are internal vars set by Valkyrie.  See [[Valkyrie Vars|Valkyrie-Variables]].  Vars do not need to be declared, all are initialised to 0.
 
 ##### Operator
 * "==" Var and Value match
@@ -144,10 +144,10 @@ The text to be displayed when this event is triggered.
 
 ```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ### <sectionname\>.button\<num\>
-button text to display for the event.  button1 is the first button in the list.  If one or more buttons do not fit in the standard size button size is increased and buttons are moved to the centre.  Can use [[symbols|SpecialSymbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.  ```{var:<Var>}``` can be used to fill in a Var value.
+button text to display for the event.  button1 is the first button in the list.  If one or more buttons do not fit in the standard size button size is increased and buttons are moved to the centre.  Can use [[symbols|Special-Symbols]].  If there are 2 buttons and they are "Pass" and "Fail" they will be shown in green and red.  ```{var:<Var>}``` can be used to fill in a Var value.
 
 ```{c:<QItemComponent>}``` can be used to fill in the selected item name.
 
