@@ -11,7 +11,7 @@ Image to use for image class puzzles.  If image is not in a loaded content pack 
 For code class puzzles set to "symbol" to display symbols rather than numbers, or 'element' to display chemical symbols.
 
 ### skill
-The skill icon to display (see [[SpecialSymbols]]).
+The skill icon to display (see [[Special-Symbols]]).
 
 ### puzzlelevel
 Puzzle difficulty level (default 4):
