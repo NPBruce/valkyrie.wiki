@@ -1,5 +1,5 @@
 # MPlace\<name\>
-Information on an individual monster placement that can be used during a [[Monster|QuestIniMonster]] event.
+Information on an individual monster placement that can be used during a [[Monster|QuestIniSpawn]] event.
 
 ## xposition
 The horizontal position in squares of the left most square on the monster (before rotation).
