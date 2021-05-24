@@ -1,3 +1,5 @@
+The following triggers can be used in an [[QuestEditorGuideEvent]] or [[QuestEditorGuideSpawn]]
+
 <dl>
   <dt>EventStart</dt>
   <dd>Called at the start of the quest</dd>
