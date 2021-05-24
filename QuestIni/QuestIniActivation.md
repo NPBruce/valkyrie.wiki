@@ -40,33 +40,33 @@ Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alph
 ### \<sectionname\>.ability
 Ability text for this activation.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
 ### \<sectionname\>.minion
 Minion actions for this activation.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
 ### \<sectionname\>.master
 Master actions for this activation.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
 ### \<sectionname\>.movebutton
 Text to place on the button when unable to attack.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ### \<sectionname\>.move
 Move text (prior to attack for MoM) for this activation.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ```{var:<Var>}``` can be used to fill in a Var value.
 
