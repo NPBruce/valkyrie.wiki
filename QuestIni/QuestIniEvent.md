@@ -50,7 +50,7 @@ Optional event name in which Heroes were selected to highlight during this event
 
 ![](./Images/QuestIniEvent1.png)
 
-Now create another event called EventPrintSelectHeroName and add `{c:EventRandomHeroSelection}` to show the name of the hero that has been have selected in `EventRandomHeroSelection`.
+Now create another event called EventPrintSelectHeroName and add `{c:EventRandomHeroSelection}` to show the name of the hero that has been selected in `EventRandomHeroSelection`.
 
 ![](./Images/QuestIniEvent2.png)
 
