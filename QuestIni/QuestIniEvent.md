@@ -104,7 +104,7 @@ Var to use.  To check agains a var must state with '#' (Valkyrie var) or an alph
 An optional space separated list of operations that will occur when this event triggers.  Operations are performed in list order.  Each operation is a comma separated list of:
 
 #### Var
-Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|ValkyrieVars]].  Vars do not need to be declared, all are initialised to 0.
+Var to modify.  Vars stating with a '#' cannot be used.  See [[Valkyrie Vars|Valkyrie Vars]].  Vars do not need to be declared, all are initialised to 0.
 
 #### Operator
 * "=" Set var
