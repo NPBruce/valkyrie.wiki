@@ -46,6 +46,9 @@ The minimum number of Heroes required to be selected during this event.
 ### hero
 Optional event name in which Heroes were selected to highlight during this event.  If maxhero is also set this selection can be changed.  If the event has {rnd:hero} text this will highlight the randomly chosen hero.
 
+**Example:** Create an event with name `EventRandomHeroSelection`and add `{rnd:hero}` to the text of this event. Now create another event called EventPrintSelectHeroName and add `{c:EventRandomHeroSelection}` to show the name of the hero that has been have selected in `EventRandomHeroSelection`.
+
+
 ### highlight
 Can be set to true to trigger a highlight on the target location, defaults to false.
 
