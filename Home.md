@@ -81,7 +81,7 @@ Older iOS versions (< iOS 10) don't support KinoKonsole. You can try to use [Spl
 
 [[Roadmap|https://github.com/NPBruce/valkyrie/milestones]]
 
-[[Valkyrie Development|DeveloperGuide]]
+[[Valkyrie Development|Developer-Guide]]
 
 [[Discord|https://discord.gg/yrVeSVt]]
 
