@@ -115,7 +115,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 
 ## Android
 
-See: [[DeveloperGuideAndroid]]
+See: [[Developer-Guide-Android]]
 
 ## Repository Mirrors
 
