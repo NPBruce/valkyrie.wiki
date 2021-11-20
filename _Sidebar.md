@@ -1,7 +1,7 @@
 * [Home](https://github.com/NPBruce/valkyrie/wiki)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
   * [Developer Guide Android](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide-Android)
-  * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log---Variable-menu)
+  * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log-and-Variable-menu)
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
   * [Quest Format](https://github.com/NPBruce/valkyrie/wiki/QuestFormat)
 * [External Sites](https://github.com/NPBruce/valkyrie/wiki/External-Sites)
