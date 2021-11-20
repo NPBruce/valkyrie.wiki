@@ -19,7 +19,7 @@
   * [Spawns](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSpawn)
   * [Tile](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideTile)
   * [Tokens](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideToken)
-  * [Quest Guide](https://github.com/NPBruce/valkyrie/wiki/QuestGuide)
+  * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log---Variable-menu)
   * [Quest Guide Tutorials](https://github.com/NPBruce/valkyrie/wiki/QuestGuideTutorials)
   * [Publish a quest](https://github.com/NPBruce/valkyrie/wiki/QuestPublish)
   * [Special Symbols](https://github.com/NPBruce/valkyrie/wiki/Special-Symbols)
