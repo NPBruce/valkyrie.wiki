@@ -83,7 +83,7 @@ The text to be displayed when this token is selected.
 
 ```{c:<EventComponent>}``` can be used to the selected hero (through manual selection or rnd:hero), only shows first hero.
 
-[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|SpecialSymbols]].
+[[This|https://docs.unity3d.com/Manual/StyledText.html]] markup can be used as well as the symbols listed [[here|Special-Symbols]].
 
 ### \<sectionname\>.button\<num\>
 See [[Event|QuestIniEvent]].  A cancel button will be added to the end of the list.
