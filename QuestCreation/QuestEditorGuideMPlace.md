@@ -1,6 +1,10 @@
 [[QuestEditorGuide]]
 
 # MPlace Selection
+You can use the MPlace type to specify where monsters of a spawn should appear.
+
+This is useful when you exactly know which kind of monster a spawn is and therefore know the group size.
+
 
 ![](./Images/QuestEditorGuideMPlace1.png)
 
