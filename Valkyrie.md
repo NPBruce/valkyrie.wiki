@@ -15,7 +15,7 @@ FFG apps can be downloaded from steam:
 * __Mansions of Madness:__ http://store.steampowered.com/app/478980/
 
 # Quest Creation Guide
-[[QuestGuide]]
+[[QuestGuideTutorials]]
 
 # Roadmap
 https://github.com/NPBruce/valkyrie/milestones
