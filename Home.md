@@ -77,7 +77,7 @@ While we don't ship a client due to Apples forced App Store requirements, you ca
 Older iOS versions (< iOS 10) don't support KinoKonsole. You can try to use [Splashtop Personal](https://www.splashtop.com/personal) on those.
 
 # See Also
-[[Quest Creation Guide|QuestGuide]]
+[[Quest Creation Guide|QuestGuideTutorials]]
 
 [[Roadmap|https://github.com/NPBruce/valkyrie/milestones]]
 
