@@ -45,7 +45,7 @@ There are some things you can do without Unity, but most things will require you
 
 Don't use Unity Hub (or some paths to build won't work), use the default Unity installation. 
 
-:warning: If you still want to use Unity Hub make sure to copy or remap the Unity.dll file that gets installed by Unity Hub (e.g. from `C:\Program Files\Unity\Hub\Editor\2018.4.29f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll`). Otherwise the projects will not find the unity dll because the dll is currently has a fixed mapping (see [this file](https://github.com/NPBruce/valkyrie/blob/6583579c483389a35fdf6dfb2049d24c22e14258/libraries/ValkyrieTools/ValkyrieTools.csproj) for mapping) to the following folder: `C:\Program Files\Unity\Editor\Data\Managed\UnityEngine.dll`.
+:warning: If you still want to use Unity Hub make sure to copy or remap the `UnityEngine.dll` file that gets installed by Unity Hub (e.g. from `C:\Program Files\Unity\Hub\Editor\2018.4.29f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll`). Otherwise the projects will not find the unity dll because the dll is currently has a fixed mapping (see [this file](https://github.com/NPBruce/valkyrie/blob/6583579c483389a35fdf6dfb2049d24c22e14258/libraries/ValkyrieTools/ValkyrieTools.csproj) for mapping) to the following folder: `C:\Program Files\Unity\Editor\Data\Managed\UnityEngine.dll`.
 
 ### Visual Studio
 _Visual Studio_ (e.g. VS 2022) is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _[Visual Studio Community](https://visualstudio.microsoft.com/de/vs/community/)_ version is fine. 
