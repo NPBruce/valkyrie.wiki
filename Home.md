@@ -56,7 +56,7 @@ If you get a black screen, please go to app settings and check that storage perm
 
 If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
 
-### Support for Android 11 and later versions
+### Support Android 11 or higher-versions
 To use Android on an Android Device with `Android 11` (or later versions) the following additional steps are necessary:
 
 1. Go to your Android Settings > Apps & Notifications
