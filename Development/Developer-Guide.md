@@ -41,10 +41,17 @@ You will need Git to work on the project.  A GUI like Sourcetree may also be hel
 You will need one for various things, as a general rule all files are unicode, so any unicode editor will be fine.  Please do not use notepad, it is very good at breaking file formatting.
 
 ### Unity
-There are some things you can do without Unity, but most things will require you do build/run with Unity. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`. Don't use Unity Hub (or some paths to build won't work), use the default Unity installation.
+There are some things you can do without Unity, but most things will require you do build/run with Unity. The free version of Unity is required. It is recommended to install it to the default dir `%ProgramFiles%\Unity`. Don't use Unity Hub (or some paths to build won't work), use the default Unity installation. 
+
+Warning: If you still want to use Unity Hub make sure to copy or remap the Unity.dll file that gets installed by Unity Hub (e.g. from `C:\Program Files\Unity\Hub\Editor\2018.4.29f1\Editor\Data\Managed\UnityEngine\UnityEngine.dll`). Otherwise the projects will not find the unity dll because the dll is currently has a fixed mapping (see [this file](https://github.com/NPBruce/valkyrie/blob/6583579c483389a35fdf6dfb2049d24c22e14258/libraries/ValkyrieTools/ValkyrieTools.csproj) for mapping) to the following folder: `C:\Program Files\Unity\Editor\Data\Managed\UnityEngine.dll`.
 
 ### Visual Studio
-_Visual Studio 2017_ is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _Visual Studio 2017 Community_ version is fine. There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required.
+_Visual Studio_ (e.g. VS 2022) is used to edit code within Unity, however there are other options here if you want to set something else up, or just use a text editor. The free _[Visual Studio Community](https://visualstudio.microsoft.com/de/vs/community/)_ version is fine. 
+
+Please be sure to follow [this](https://learn.microsoft.com/en-us/visualstudio/gamedev/unity/get-started/getting-started-with-visual-studio-tools-for-unity?pivots=windows#add-a-version-of-visual-studio-that-isnt-listed) manual to set up Visual Studio correctly and to enable debugging.
+
+
+There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required. If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.
 
 ### Open JDK
 `java-1.8.0-openjdk-1.8.0.212-3` is used to sign the Android release. By default, it points to `%ProgramFiles%\RedHat\java-1.8.0-openjdk-1.8.0.212-3\bin`. You can change it by adding a %JDK_HOME% environment variable. You can get it from [RedHat](https://developers.redhat.com/products/openjdk/download/).
