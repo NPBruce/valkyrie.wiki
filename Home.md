@@ -59,7 +59,7 @@ If the import fails, make sure you have enough internal storage space available.
 ### Support for Android 11 and later-versions
 To use Android on an Android Device with `Android 11` (or later versions) the following additional steps are necessary:
 
-:warning: **These steps may very depending on your device manufacturer.**
+:warning: **These steps may vary depending on your device manufacturer.**
 
 1. Go to your Android Settings > Apps & Notifications
 2. Select Advanced or the three dots at the top-right corner – users might see either option depending on their device
