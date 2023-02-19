@@ -1,7 +1,7 @@
 ## Blackscreen on startup (Android)
-Due to security restrictions Valkyrie is currently only supported for **Android 10** or lower. For all later versions (**Android 11** and above) the app will only show a black screen on startup.
+Due to security restrictions Valkyrie is currently only supported for **Android 12** or lower. For all later versions (**Android 13** and above) the app will only show a black screen on startup.
 
-This can be fixed be giving the app permission `Install unkown apps` in Android settings. See [this](https://github.com/NPBruce/valkyrie/wiki#support-for-android-11-and-later-versions) manual for details.
+For **Android 11** and higher you need to give the app permission `Install unkown apps` in Android settings. See [this](https://github.com/NPBruce/valkyrie/wiki#support-for-android-11-and-later-versions) manual for details.
 
 ## Troubleshooting on Import
 
