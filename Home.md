@@ -46,18 +46,16 @@ For Linux there is no automatic import either:
 
 If you already have a version of Valkyrie installed, please uninstall it first.
 
-Install the official app using the Google Play Store:
-* [Mansions Of Madness](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
-* [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
+1. Install the official app using the Google Play Store:
+   * [Mansions Of Madness](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
+   * [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
 
-Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
+1. Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named 1. "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
+1. If you get a black screen, please go to app settings and check that storage permissions are on.
+1. If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
 
-If you get a black screen, please go to app settings and check that storage permissions are on.
-
-If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
-
-### Support for Android 11 and later-versions
-To use Android on an Android Device with `Android 11` (or later versions) the following additional steps are necessary:
+### Support for Android 11 and 12
+To use Android on an Android Device with `Android 11` (or 12, **Android 13 and later is currently not supported**) the following additional steps are necessary:
 
 :warning: **These steps may vary depending on your device manufacturer.**
 
