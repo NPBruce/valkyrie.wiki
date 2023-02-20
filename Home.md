@@ -55,7 +55,7 @@ If you already have a version of Valkyrie installed, please uninstall it first.
 1. If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
 
 ### Support for Android 11 and 12
-To use Android on an Android Device with `Android 11` (or 12, **Android 13 and later is currently not supported**) the following additional steps are necessary:
+To use Android on an Android Device with `Android 11 or Android 12` (**Android 13 and later is currently not supported**) the following additional steps are necessary:
 
 :warning: **These steps may vary depending on your device manufacturer.**
 
