@@ -51,7 +51,7 @@ If you already have a version of Valkyrie installed, please uninstall it first.
    * [Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
 
 1. Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone). Enable "Unknown Sources" under Settings → Security → Unknown Sources. Copy the valkyrie APK file to your device. Run the valkyrie APK to install. After the install, you will find an app named 1. "Valkyrie" in your list of apps. Run it. Allow all permissions the app requests. Press the "Import" button inside the Valkyrie app. The import might take a while. After the import you are able to run the desired game type.
-1. If you get a black screen, please go to app settings and check that `Storage` permissions are on (or check issue with Android 11 and higher below).
+1. If you get a black screen (could also be caused issues by Android 11 or later mentioned below), please go to app settings and check that `Storage` permissions are on (image below may differ depending on your Android device).
 ![grafik](https://user-images.githubusercontent.com/58113888/220174914-f63b83bb-c83f-40db-90a4-f923932eeb1c.png)
 1. If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
 
