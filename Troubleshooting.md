@@ -5,7 +5,7 @@ Due to security restrictions Valkyrie is currently only supported for **Android 
 
 For all later versions (**Android 13** and above) the app will be stuck with one of the following issues (**there is currently no workaround for this.**):
 - only show a black screen on startup.
-- The app loads fine and reaches main menu fine but it is unable locate the Descent/MoM app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. 
+- The app loads fine and reaches main menu fine but it is unable locate the Descent/MoM app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. This happens because the Valkyrie app is not allowed to access the folder for the Descent / MoM app anymore. The issue is described more in detail in [this](https://blog.esper.io/android-dessert-bites-28-file-manager-loophole-closed-73891524/) article.
 
 ## Troubleshooting on Import
 
