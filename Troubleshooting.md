@@ -1,11 +1,30 @@
-## Blackscreen on startup (Android)
-Due to security restrictions Valkyrie is currently only supported for **Android 12** or lower. For **Android 11 and 12** you need to give the app permission `Install unkown apps` in Android settings. See [this](https://github.com/NPBruce/valkyrie/wiki#support-for-android-11-and-later-versions) manual for details.
+## Black screen on startup
+To work correctly Valkyrie needs to import data from the official Mansions and Madness/Descent Road to Legend app. This data is copied from the app data folders of those apps. Due to security restrictions in Android 11 or higher Valkyrie might not be able to execute this import.
 
+Multiple workarounds have been added to prevent that Valkyrie can still access the app folders.
 
+### What happens when the import fails?
+The app loads fine and reaches main menu fine but it is unable locate the Descent/MoM app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. This happens because the Valkyrie app is not allowed to access the folder for the Descent / MoM app anymore.
 
-For all later versions (**Android 13** and above) the app will be stuck with one of the following issues (**there is currently no workaround for this.**):
-- only show a black screen on startup.
-- The app loads fine and reaches main menu fine but it is unable locate the Descent/MoM app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. This happens because the Valkyrie app is not allowed to access the folder for the Descent / MoM app anymore. The issue is described more in detail in [this](https://blog.esper.io/android-dessert-bites-28-file-manager-loophole-closed-73891524/) article.
+### Android 11 and 12
+For **Android 11 and 12** you need to give the app permission `Install unkown apps` in Android settings. See [this](https://github.com/NPBruce/valkyrie/wiki#support-for-android-11-and-later-versions) manual for details.
+
+### Android 13
+On Android 13 the folder selection for the Mansions of Madness/Descent Road to Legend App does not automatically select the correct folder but instead goes to the Root folder of the device:
+![grafik](https://github.com/NPBruce/valkyrie/assets/58113888/26d6ba97-bcda-4805-99ee-ed03f2a352af)
+
+In this case the only workaround is too reset the official Files App for Android to its default state:
+1. Install [Total commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander).
+1. In Total Commander, go to the home folder and from there to "Installed Apps".
+1. Search for the app "Files" and click on it.
+1. In the properties of the app, click on the 3 dots in the upper right corner and select "Uninstall updates".
+1. Repeat the two previous steps if you also have an app called _Files by Google_.
+1. Afterwards try import in Valkyrie again.
+1. The import should now automatically select the correct folder:
+<img src="https://github.com/NPBruce/valkyrie/assets/5221068/fe5f3714-18e9-47c2-a30a-953a1dfad7b0" width="250" />
+
+### Android 14
+It currently seems to be impossible to select the correct folders for import on Android 14 even when resetting the files app. There are currently no known workarounds.
 
 ## Troubleshooting on Import
 
