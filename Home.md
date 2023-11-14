@@ -68,7 +68,7 @@ To use Android on an Android Device with `Android 11 or Android 12` the followin
 ![grafik](https://user-images.githubusercontent.com/58113888/208243791-9528c17e-5047-4ba5-bb76-aa316f866977.png)
 
 ### Android 13 and later
-For Android 13 and later please check [this article](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#android-13).
+For Android 13 and later versions please check [this article](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#android-13).
 
 ## Fire OS
 
