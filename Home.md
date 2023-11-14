@@ -56,7 +56,7 @@ If you already have a version of Valkyrie installed, please uninstall it first.
 1. If the import fails, make sure you have enough internal storage space available. Each game type requires up to 300 MB. To be extra sure, have 1 GB of free space available.
 
 ### Support for Android 11 and later versions
-To use Android on an Android Device with `Android 11 or Android 12` (**Android 13 and later is currently not supported**) the following additional steps are necessary:
+To use Android on an Android Device with `Android 11 or Android 12` the following additional steps are necessary:
 
 :warning: **These steps may vary depending on your device manufacturer.**
 
@@ -67,7 +67,7 @@ To use Android on an Android Device with `Android 11 or Android 12` (**Android 1
 5. Select the switch for the Valkyrie entry to be selected.
 ![grafik](https://user-images.githubusercontent.com/58113888/208243791-9528c17e-5047-4ba5-bb76-aa316f866977.png)
 
-#### Android 13 and later
+### Android 13 and later
 For Android 13 and later please check [this article](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#android-13).
 
 ## Fire OS
