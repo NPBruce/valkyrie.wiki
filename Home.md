@@ -67,6 +67,9 @@ To use Android on an Android Device with `Android 11 or Android 12` (**Android 1
 5. Select the switch for the Valkyrie entry to be selected.
 ![grafik](https://user-images.githubusercontent.com/58113888/208243791-9528c17e-5047-4ba5-bb76-aa316f866977.png)
 
+#### Android 13 and later
+For Android 13 and later please check [this article](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#android-13).
+
 ## Fire OS
 
 Use the Android version of Valkyrie, it will also work on Fire OS.
