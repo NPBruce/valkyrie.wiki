@@ -4,7 +4,7 @@ To work correctly Valkyrie needs to import data from the official Mansions and M
 Multiple workarounds have been added to prevent that Valkyrie can still access the app folders.
 
 ### What happens when the import fails?
-The app loads fine and reaches main menu fine but it is unable locate the Descent/MoM app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. This happens because the Valkyrie app is not allowed to access the folder for the Descent / MoM app anymore.
+The app loads fine and reaches main menu fine but it is unable locate the Descent/Mansions of Madness app content, displaying `Unable to locate Road to Legend`/`Unable to locate Mansions of Madness`. This happens because the Valkyrie app is not allowed to access the folder for the Descent /Mansions of Madness app anymore.
 
 ### Android 11 and 12
 For **Android 11 and 12** you need to give the app permission `Install unkown apps` in Android settings. See [this](https://github.com/NPBruce/valkyrie/wiki#support-for-android-11-and-later-versions) manual for details.
