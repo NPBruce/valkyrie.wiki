@@ -1,6 +1,7 @@
 * [Home](https://github.com/NPBruce/valkyrie/wiki)
   * [Troubleshooting](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
+  * [Build Pipeline GitHub Action](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline)
   * [Developer Guide Android](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide-Android)
   * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log-and-Variable-menu)
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
