@@ -1,4 +1,4 @@
-There are multiple guides available which show how to create your own scenarios for the board games `Descent 2nd Edition` and `Mansions of Madness`
+There are multiple guides available which show how to create your own scenarios for the board games [Descent 2nd Edition](https://boardgamegeek.com/boardgame/104162/descent-journeys-dark-second-edition) and Mansions of [Madness 2nd Edition](https://boardgamegeek.com/boardgame/205059/mansions-madness-second-edition)
 
 # Mansions of Madness
 [[Scenario Creation|TutorialScenarioCreation]]
