@@ -1,3 +1,10 @@
+## Find log files
+Log files can be found at the following locations:
+
+|Operating system|Location
+|--|--|
+|Windows|%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt
+
 ## Black screen on startup
 To work correctly Valkyrie needs to import data from the official Mansions and Madness/Descent Road to Legend app. This data is copied from the app data folders of those apps. Due to security restrictions in Android 11 or higher Valkyrie might not be able to execute this import.
 
