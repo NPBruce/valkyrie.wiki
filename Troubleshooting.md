@@ -4,7 +4,7 @@ Log files can be found at the following locations:
 |Operating system|Location
 |--|--|
 |Android| On Android all logging just goes into the general log stream. There is currently no additional logging file location available.
-|Linux| `~/.config/unity3d/CompanyName/Valkyrie/Player.log`
+|Linux| `/home/username/.config/unity3d/NA/Valkyrie/Player.log`
 |Mac| `~/Library/Logs/Unity/Player.log`
 |Windows| ``%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt``
 
