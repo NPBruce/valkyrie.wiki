@@ -49,3 +49,8 @@ buttons=1
 event1=YourNextEvent
 trigger=EventStart
 ```
+
+## Open the shop
+
+
+## Close the shop
