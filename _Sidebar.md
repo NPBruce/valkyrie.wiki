@@ -19,6 +19,7 @@
   * [Puzzle](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuidePuzzle)
   * [Quest](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideQuest)
   * [Selection](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSelection)
+  * [Shop](https://github.com/NPBruce/valkyrie/wiki/ShopEvent)
   * [Spawns](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSpawn)
   * [Tile](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideTile)
   * [Tokens](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideToken)
