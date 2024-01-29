@@ -1,4 +1,9 @@
 # What is the shop?
+The shop is a build-in component of Valkyrie which allows scenario creators to open a menu where players can decide to buy items.
+
+![grafik](https://github.com/NPBruce/valkyrie/assets/58113888/edcf0a87-abca-411c-8156-8bd32dd420f8)
+
+It can show random items (e.g. items of a specific trait like helms), items of  a specific act (Act 1 and 2) or specific ones (e.g. a crossbow).
 
 # Where to use the shop?
 The shop is currently only support in `Descent` Mode of Valkyrie and not for `Mansions of Madness`.
@@ -51,6 +56,35 @@ trigger=EventStart
 ```
 
 ## Open the shop
+To open the shop you need to `add` the items (specific ones or random ones defined by trait) you would like to see in shop and then the shop once `remove=#shop`.
 
+In the same event you should also define a button to close the shop the shop ui (see [close the shop](#close-the-shop) below).
+
+```
+[EventOpenShop]
+buttons=1
+event1=EventCloseShop
+add=QItem0 QItem1 QItem2 QItem3
+remove=#shop
+```
 
 ## Close the shop
+To close the shop just set `remove=#shop`.
+
+```
+[EventCloseShop]
+display=false
+buttons=1
+remove=#shop
+```
+
+## Restock
+To restock the items in the shop you need to set variable `$restock` to value `1` and then call the event to [open the shop](#open-the-shop) again.
+
+```
+[EventRestock]
+operations=$restock,=,1
+buttons=1
+event1=EventOpenShop
+remove=#shop
+```
