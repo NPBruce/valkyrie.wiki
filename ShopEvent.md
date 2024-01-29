@@ -1,7 +1,7 @@
 # What is the shop?
 
 # Where to use the shop?
-The shop is currently only support in Descent Mode of Valkyrie.
+The shop is currently only support in `Descent` Mode of Valkyrie and not for `Mansions of Madness`.
 
 # How to use the shop?
 Valkyrie uses a system called <i>fame</i> to determine which items appear in the shop menus. There are different fame levels.
