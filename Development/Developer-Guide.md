@@ -85,7 +85,7 @@ For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSI
 ### Libraries
 The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
-ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.** Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)**
+ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.** Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)
 
 
 
