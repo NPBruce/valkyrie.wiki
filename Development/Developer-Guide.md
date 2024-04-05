@@ -53,7 +53,9 @@ _Visual Studio_ (e.g. VS 2022) is used to edit code within Unity, however there 
 Please be sure to follow [this](https://learn.microsoft.com/en-us/visualstudio/gamedev/unity/get-started/getting-started-with-visual-studio-tools-for-unity?pivots=windows#add-a-version-of-visual-studio-that-isnt-listed) manual to set up Visual Studio correctly and to enable debugging.
 
 
-There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required. If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.
+There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required. 
+
+ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.**
 
 ### Open JDK
 `java-1.8.0-openjdk-1.8.0.212-3` is used to sign the Android release. By default, it points to `%ProgramFiles%\RedHat\java-1.8.0-openjdk-1.8.0.212-3\bin`. You can change it by adding a %JDK_HOME% environment variable. You can get it from [RedHat](https://developers.redhat.com/products/openjdk/download/).
@@ -83,7 +85,9 @@ For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSI
 ### Libraries
 The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
-**If you are not using the build.bat file it is better to build the library projects first before opening the unity main project. Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)**
+ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.** Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)**
+
+
 
 ### Unity
 The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
