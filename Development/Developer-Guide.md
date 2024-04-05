@@ -83,6 +83,8 @@ For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSI
 ### Libraries
 The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
+**If you are not using the build.bat file it is better to build the library projects first before opening the unity main project. Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)**
+
 ### Unity
 The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
 
