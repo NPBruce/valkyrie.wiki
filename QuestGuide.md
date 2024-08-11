@@ -13,7 +13,7 @@ There are multiple guides available which show how to create your own scenarios 
 # Descent Journeys in the Dark
 [[Quest Creation|QuestCreationTutorial]]
 
-(_External_) [Quest Editor Guide Video](https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos) by [@Quantumrunner](https://github.com/Quantumrunner)
+(_External_) [Quest Editor Guide Video Series](https://www.youtube.com/watch?v=9X4OnSGBMlU&list=PLgmcMsrBEt8lA67zaVoUvi4wym-7vZYH_&pp=iAQB) by [@Quantumrunner](https://github.com/Quantumrunner)
 
 # Common
 [[Image Usage|TutorialImages]]
