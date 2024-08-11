@@ -90,7 +90,7 @@ While we don't ship a client due to Apples forced App Store requirements, you ca
 
 # See Also
 
-[[Quest Creation Guide|QuestGuideTutorials]]
+[[Quest Creation Guides|https://github.com/NPBruce/valkyrie/wiki/QuestGuide]]
 
 [[Roadmap|https://github.com/NPBruce/valkyrie/milestones]]
 
