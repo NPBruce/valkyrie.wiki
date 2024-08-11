@@ -5,7 +5,7 @@ There are multiple guides available which show how to create your own scenarios 
 
 [[Mythos Events|TutorialMythosEvents]]
 
-[MoM Wiki Guide](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8/edit)
+(_External_) [MoM Wiki Guide](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8/edit)
 
 (_External_) [Scenario Creation Tutorial](https://docs.google.com/document/d/1Gi5gTwKkw84Px0Lvk-bJ3Aml_vF3ZoljjB6a8FjWGt8) by [@scrubbless](https://github.com/scrubbless)  (Probably the most complete and updated doc)
 
@@ -13,7 +13,7 @@ There are multiple guides available which show how to create your own scenarios 
 # Descent Journeys in the Dark
 [[Quest Creation|QuestCreationTutorial]]
 
-(_External_) [Quest Editor Guide](https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos) by [@Quantumrunner](https://github.com/Quantumrunner)
+(_External_) [Quest Editor Guide Video](https://www.youtube.com/channel/UCowCrbd5jAAKk_OYt50-23A/videos) by [@Quantumrunner](https://github.com/Quantumrunner)
 
 # Common
 [[Image Usage|TutorialImages]]
