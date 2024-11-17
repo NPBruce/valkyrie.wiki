@@ -1,4 +1,6 @@
 # Variables
+Valkyrie editor allows to set variables. Furthermore there is a set of built-in variables that you can use.
+
 ## Quest Variables
 Quest variables start with a roman letter and are used within a quest only.
 
@@ -9,9 +11,11 @@ Campaign Variables start with a '%'.  They work just like quest variables, excep
 Trigger vars start with a '@'.  They can be used to trigger an event by setting to 1 and are then set to 0 automatically.
 
 ## Written by Valkyrie
+In order to use these built-in variables in a text you need to assign them to another variable first and then link this variable in your text (e.g. `{var:%MyVariableName}`.
+
 These variables are read only and start with '#'
 
-* #rand\<number\>: A random integer from 1 to \<number\> inclusive, which is calculated each time it is used
+* #rand\<number\>: A random integer from 1 to \<number\> inclusive, which is calculated each time it is used (e.g. `#rand8`)
 * #round: The round number
 * #monsters: Number of Monsters (Spawns) present
 * #heroes: Number of  Heroes selected
@@ -25,7 +29,7 @@ These variables are read only and start with '#'
 * #Class\<class\>: Set if class is present (Format 8+)
 
 ## Used by Valkyrie
-These variables can be written to by quests and start with '$'.
+These variables can be written too by quests and start with '$'.
 * $end - After the current event end the quest (Format 9+)
 * $restock - If set to 1 will cause all items to reroll a new random item, will then reset to 0 any open stores must be closed
 
