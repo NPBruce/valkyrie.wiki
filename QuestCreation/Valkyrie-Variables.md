@@ -5,15 +5,15 @@ Valkyrie editor allows to set variables. Furthermore there is a set of built-in 
 Quest variables start with a roman letter and are used within a quest only.
 
 ## Campaign Variables
-Campaign Variables start with a '%'.  They work just like quest variables, except that they are not cleared when changing to a new quest.
+Campaign Variables start with a `%`.  They work just like quest variables, except that they are not cleared when changing to a new quest.
 
 ## Trigger Vars
-Trigger vars start with a '@'.  They can be used to trigger an event by setting to 1 and are then set to 0 automatically.
+Trigger vars start with a `@`.  They can be used to trigger an event by setting to 1 and are then set to 0 automatically.
 
 ## Written by Valkyrie
 In order to use these built-in variables in a text you need to assign them to another variable first and then link this variable in your text (e.g. `{var:%MyVariableName}`.
 
-These variables are read only and start with '#'
+These variables are read only and start with `#`
 
 * #rand\<number\>: A random integer from 1 to \<number\> inclusive, which is calculated each time it is used (e.g. `#rand8`)
 * #round: The round number
