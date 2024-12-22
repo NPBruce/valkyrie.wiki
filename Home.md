@@ -12,6 +12,11 @@ Requires the install of the FGG app related to the boardgame you want to play:
 * **Descent: Journeys in the Dark (Second Edition)** requires the [Descent: Road to Legend app](http://store.steampowered.com/app/477200/).
 * **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
 
+# Looking for help
+The project is currently looking for a developer to help implement key changes and enhancements to keep the app up to date; please reach out in Valkyrie [Discord server](https://discord.gg/yrVeSVt) if you are interested in help!
+
+The project is based on Unity but is mainly written in C#.
+
 ## Windows
 
 [Demonstration Video](https://www.youtube.com/watch?v=NGMZqCx6YoA)
