@@ -6,7 +6,7 @@ As a project contributor go to [this page](https://github.com/NPBruce/valkyrie/a
 
 ![Run workflow button](https://github.com/NPBruce/valkyrie/assets/58113888/7a91cc4f-7720-49ca-a525-4d94a767dbdb)
 
-The pipeline usually needs about **30 minutes to finish**.
+The pipeline usually needs about **30 minutes to finish**. Main reason why it is so slow is that one action is necessary to cleanup old android versions using PowerShell by using [Get-ChildItem](https://stackoverflow.com/questions/72193074/powershell-slowness-in-get-childitem-directory-recurse-when-there-are-lots) command.
 
 Once the pipeline has finished you can find the installation files in the artifact section of your run:
 
