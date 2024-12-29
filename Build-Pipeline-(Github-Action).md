@@ -27,7 +27,8 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
 1. **Install Unity and Modules**: Installs Unity version 2018.4.20f1 along with modules required for building applications on Linux, macOS, Android, and iOS using the kuler90/setup-unity action. Unity is later renamed to a location expected by the build script.
 1. **Unity Activation**: Activates Unity using credentials stored in GitHub Secrets (e.g., username, password, and an authenticator key).
 1. **Clean Android SDK**: Removes unnecessary Android SDK build tools and platform versions, retaining only specific versions required for the build.
-1. **Run Build Script**: Executes a batch script (build.bat) to compile the project. This is the most complex and important step in the pipeline. If something goes wrong have a look at the [build.bat](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/build.bat) file and try to understand in which step it fails.
+1. **Run Build Script**: Executes a batch script (build.bat) to compile the project. 
+    - :warning: This is the most complex and important step in the pipeline. If something goes wrong have a look at the [build.bat](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/build.bat) file and try to understand in which step it fails.
 1. **Log Archiving**: Archives build logs for different platforms (Windows, macOS, Linux, Android) as artifacts for debugging and reference.
 1. **Build Output Archiving**: Archives build outputs (e.g., executables, compressed archives, and installation files) for various platforms, naming them appropriately based on the Build_Version.
 
