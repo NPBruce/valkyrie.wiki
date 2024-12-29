@@ -109,6 +109,9 @@ This step uses repository secrets to hand over the credential data. If there is 
   ```
 - **Purpose**: Executes the custom batch script to compile the Unity project for all configured platforms.
 
+#### Step details
+This step runs the [build.bat](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/build.bat) file. If anything went wrong in the previous steps (e.g. a system variable has not been set successfully) the script will fail.
+
 ### 10. **Archive Build Logs**
 - **Action**: `actions/upload-artifact@v3`
 - **Configuration**:
