@@ -16,118 +16,111 @@ Once the pipeline has finished you can find the installation files in the artifa
 # Build pipeline yml file
 The `.yml` file that defines the build process can be found [here](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/.github/workflows/build.yml).
 
-# Action description
+# Action step description
 
 This build.yml file is a GitHub Actions workflow configuration for building "Valkyrie". Here's a detailed breakdown of what each part of the file does:
 
-### Workflow Metadata
-```github-actions-workflow
-name: Build
-run-name: Valkyrie build triggered by ${{ github.actor }}
-```
-- **name**: The name of the workflow is "Build".
-- **run-name**: The name of the workflow run, which includes the GitHub username of the actor who triggered the workflow.
+1. **Checkout Repository**: Uses the actions/checkout action to pull the repository's source code.
+1. **Extract Build Version**: Reads the version of the build from a file located in unity/Assets/Resources/version.txt and stores it in the Build_Version environment variable for later use.
+1. **Set Up Java Development Kit (JDK)**: Installs JDK 8 using the actions/setup-java action with the Corretto distribution.
+1. **Add MSBuild**: Adds MSBuild to the system PATH using the microsoft/setup-msbuild action, which is essential for building Windows projects.
+1. **Install Unity and Modules**: Installs Unity version 2018.4.20f1 along with modules required for building applications on Linux, macOS, Android, and iOS using the kuler90/setup-unity action. Unity is later renamed to a location expected by the build script.
+1. **Unity Activation**: Activates Unity using credentials stored in GitHub Secrets (e.g., username, password, and an authenticator key).
+1. **Clean Android SDK**: Removes unnecessary Android SDK build tools and platform versions, retaining only specific versions required for the build.
+1. **Run Build Script**: Executes a batch script (build.bat) to compile the project.
+1. **Log Archiving**: Archives build logs for different platforms (Windows, macOS, Linux, Android) as artifacts for debugging and reference.
+1. **Build Output Archiving**: Archives build outputs (e.g., executables, compressed archives, and installation files) for various platforms, naming them appropriately based on the Build_Version.
 
-### Trigger
-```github-actions-workflow
-on: [workflow_dispatch]
-```
-- **on**: Specifies that the workflow can be manually triggered using the "workflow_dispatch" event.
+## Detailed step description
+#### 1. **Check Out Repository**
+- **Action**: `actions/checkout@v4`
+- **Purpose**: Retrieves the source code from the repository to the workflow environment.
 
-### Jobs
-```github-actions-workflow
-jobs:
-  Build:
-    runs-on: windows-latest
-    steps:
-```
-- **jobs**: Defines the jobs that will run as part of this workflow.
-- **Build**: The name of the job.
-- **runs-on**: Specifies that the job will run on a Windows environment (`windows-latest`).
+#### 2. **Get Build Version**
+- **Command**:
+  ```bash
+  echo "Build_Version=${${{ github.workspace }}/unity/Assets/Resources/version.txt}" | Out-File -FilePath $env:GITHUB_ENV -Append
+  ```
+- **Purpose**:
+  - Reads the `version.txt` file from `unity/Assets/Resources/`.
+  - Stores the build version in the `Build_Version` environment variable for consistent artifact naming.
+- **Output**: Adds `Build_Version` to the GitHub environment variables.
 
-### Steps
-The `steps` section defines a series of actions that will be executed sequentially as part of the "Build" job.
+#### 3. **Set Up JDK 8**
+- **Action**: `actions/setup-java@v3`
+- **Configuration**:
+  - `java-version: '8'`
+  - `distribution: 'corretto'`
+- **Purpose**: Installs JDK 8, required for Unity's Android build pipeline.
 
-#### Checkout Repository
-```github-actions-workflow
-- uses: actions/checkout@v4
-```
-- **uses**: This step uses the `actions/checkout` action to check out the repository's code.
+#### 4. **Add MSBuild to PATH**
+- **Action**: `microsoft/setup-msbuild@v1.1`
+- **Purpose**: Adds MSBuild to the system PATH, ensuring it is available for building Windows projects.
 
-#### Get Version
-```github-actions-workflow
-- name: Get version
-  run: echo "Build_Version=${${{ github.workspace }}/unity/Assets/Resources/version.txt}" | Out-File -FilePath $env:GITHUB_ENV -Append
-```
-- **name**: The name of the step is "Get version".
-- **run**: This command reads the version from a file located at `${{ github.workspace }}/unity/Assets/Resources/version.txt` and stores it in an environment variable `Build_Version` for later use.
+#### 5. **Install Unity and Modules**
+- **Action**: `kuler90/setup-unity@v1.1.0`
+- **Configurations**:
+  - Installs Unity version `2018.4.20f1`.
+  - Modules:
+    - **Linux Module**: `linux`
+    - **Mac Module**: `mac-mono`
+    - **Android Module**: `android`
+    - **iOS Module**: `ios`
+  - Installation Path: `C:/Program Files`
+- **Purpose**: Sets up Unity for building applications on all supported platforms.
 
-#### Set up JDK 8
-```github-actions-workflow
-- name: Set up JDK 8
-  uses: actions/setup-java@v3
-  with:
-    java-version: '8'
-    distribution: 'corretto'
-```
-- **name**: The name of the step is "Set up JDK 8".
-- **uses**: This step uses the `actions/setup-java` action to set up Java Development Kit (JDK) version 8 with the Corretto distribution.
+#### 6. **Activate Unity**
+- **Action**: `kuler90/activate-unity@v1`
+- **Configurations**:
+  - `unity-username`: (from GitHub Secrets)
+  - `unity-password`: (from GitHub Secrets)
+  - `unity-authenticator-key`: (from GitHub Secrets)
+- **Purpose**: Activates Unity using credentials stored in GitHub Secrets, enabling a valid license checkout.
 
-#### Add msbuild to PATH
-```github-actions-workflow
-- name: Add msbuild to PATH
-  uses: microsoft/setup-msbuild@v1.1
-```
-- **name**: The name of the step is "Add msbuild to PATH".
-- **uses**: This step uses the `microsoft/setup-msbuild` action to add MSBuild to the system PATH.
+#### 7. **Adjust Unity Installation Path**
+- **Command**:
+  ```bash
+  Rename-Item "C:/Program Files/2018.4.20f1" Unity
+  ```
+- **Purpose**: Renames Unity's installation directory to match the expected path for the custom build script.
 
-#### Setup Unity and Modules
-These steps set up Unity and install various modules required for the build.
+#### 8. **Clean Android SDK**
+- **Commands**:
+  - Remove unused Android SDK build tools:
+    ```bash
+    Get-ChildItem -Path "C:/Android/android-sdk/build-tools" -Exclude 28.0.3,29.0.2 | Remove-Item -Recurse -Force
+    ```
+  - Remove unused Android SDK platforms:
+    ```bash
+    Get-ChildItem -Path "C:/Android/android-sdk/platforms" -Exclude android-29 | Remove-Item -Recurse -Force
+    ```
+- **Purpose**: Cleans up pre-installed Android SDK components to retain only necessary versions.
 
-##### Setup Unity and Linux Module
-```github-actions-workflow
-- name: Setup Unity and Linux Module
-  uses: kuler90/setup-unity@v1.1.0
-  with:
-    unity-version: 2018.4.20f1
-    unity-modules: "linux"
-    install-path: "C:/Program Files"
-```
-- **name**: The name of the step is "Setup Unity and Linux Module".
-- **uses**: This step uses the `kuler90/setup-unity` action to set up Unity version 2018.4.20f1 and install the Linux module.
+#### 9. **Run Build Script**
+- **Command**:
+  ```bash
+  ${{ github.workspace }}/build.bat
+  ```
+- **Purpose**: Executes the custom batch script to compile the Unity project for all configured platforms.
 
-##### Setup Unity Mac Module
-```github-actions-workflow
-- name: Setup Unity Mac Module
-  uses: kuler90/setup-unity@v1.1.0
-  with:
-    unity-version: 2018.4.20f1
-    unity-modules: "mac-mono"
-    install-path: "C:/Program Files"
-```
-- **name**: The name of the step is "Setup Unity Mac Module".
-- **uses**: This step uses the `kuler90/setup-unity` action to set up Unity version 2018.4.20f1 and install the Mac module.
+#### 10. **Archive Build Logs**
+- **Action**: `actions/upload-artifact@v3`
+- **Configuration**:
+  - Uploads logs for each platform:
+    - Windows: `Editor_valkyrie-windows.log`
+    - macOS: `Editor_valkyrie-macos.log`
+    - Linux: `Editor_valkyrie-linux.log`
+    - Android: `Editor_valkyrie-android.log`
+  - **Purpose**: Stores build logs as artifacts for later debugging and review.
 
-##### Setup Unity Android Module
-```github-actions-workflow
-- name: Setup Unity Android Module
-  uses: kuler90/setup-unity@v1.1.0
-  with:
-    unity-version: 2018.4.20f1
-    unity-modules: "android"
-    install-path: "C:/Program Files"
-```
-- **name**: The name of the step is "Setup Unity Android Module".
-- **uses**: This step uses the `kuler90/setup-unity` action to set up Unity version 2018.4.20f1 and install the Android module.
-
-##### Setup Unity IOS Module
-```github-actions-workflow
-- name: Setup Unity IOS Module
-  uses: kuler90/setup-unity@v1.1.0
-  with:
-    unity-version: 2018.4.20f1
-    unity-modules: "ios"
-    install-path: "C:/Program Files"
-```
-- **name**: The name of the step is "Setup Unity IOS Module".
-- **uses**: This step uses the `kuler90/setup-unity` action to set up Unity version 2018.4.20f1 and install the iOS module.
+#### 11. **Archive Build Outputs**
+- **Action**: `actions/upload-artifact@v3`
+- **Configurations**:
+  - Windows:
+    - `.zip`: `valkyrie-windows-${{ env.Build_Version }}.zip`
+    - `.7z`: `valkyrie-windows-${{ env.Build_Version }}.7z`
+    - `.exe`: `valkyrie-windows-${{ env.Build_Version }}.exe`
+  - macOS: `valkyrie-macos-${{ env.Build_Version }}.tar.gz`
+  - Linux: `valkyrie-linux-${{ env.Build_Version }}.tar.gz`
+  - Android: `Valkyrie-android-${{ env.Build_Version }}.apk`
+- **Purpose**: Archives build outputs for all platforms and uploads them as artifacts.
