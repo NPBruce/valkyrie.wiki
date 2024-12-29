@@ -78,7 +78,7 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
 - **Purpose**: Activates Unity using credentials stored in GitHub Secrets, enabling a valid license checkout.
 
 #### Repository secrets
-This step uses repository secrets to hand over the credential data. If there is problems with this step please contact the repostory owner Bruce in the Valkyrie Discord.
+This step uses repository secrets to hand over the credential data. If there is problems with this step (e.g. HTTP 403) please contact the repostory owner Bruce in the Valkyrie Discord (channel `#app-development`).
 
 ![grafik](https://github.com/user-attachments/assets/9cef11a5-65b8-46de-a553-f93fa21ca084)
 
