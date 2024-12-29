@@ -32,11 +32,11 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
 1. **Build Output Archiving**: Archives build outputs (e.g., executables, compressed archives, and installation files) for various platforms, naming them appropriately based on the Build_Version.
 
 ## Detailed step description
-#### 1. **Check Out Repository**
+### 1. **Check Out Repository**
 - **Action**: `actions/checkout@v4`
 - **Purpose**: Retrieves the source code from the repository to the workflow environment.
 
-#### 2. **Get Build Version**
+### 2. **Get Build Version**
 - **Command**:
   ```bash
   echo "Build_Version=${${{ github.workspace }}/unity/Assets/Resources/version.txt}" | Out-File -FilePath $env:GITHUB_ENV -Append
@@ -46,18 +46,18 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
   - Stores the build version in the `Build_Version` environment variable for consistent artifact naming.
 - **Output**: Adds `Build_Version` to the GitHub environment variables.
 
-#### 3. **Set Up JDK 8**
+### 3. **Set Up JDK 8**
 - **Action**: `actions/setup-java@v3`
 - **Configuration**:
   - `java-version: '8'`
   - `distribution: 'corretto'`
 - **Purpose**: Installs JDK 8, required for Unity's Android build pipeline.
 
-#### 4. **Add MSBuild to PATH**
+### 4. **Add MSBuild to PATH**
 - **Action**: `microsoft/setup-msbuild@v1.1`
 - **Purpose**: Adds MSBuild to the system PATH, ensuring it is available for building Windows projects.
 
-#### 5. **Install Unity and Modules**
+### 5. **Install Unity and Modules**
 - **Action**: `kuler90/setup-unity@v1.1.0`
 - **Configurations**:
   - Installs Unity version `2018.4.20f1`.
@@ -69,7 +69,7 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
   - Installation Path: `C:/Program Files`
 - **Purpose**: Sets up Unity for building applications on all supported platforms.
 
-#### 6. **Activate Unity**
+### 6. **Activate Unity**
 - **Action**: `kuler90/activate-unity@v1`
 - **Configurations**:
   - `unity-username`: (from GitHub Secrets)
@@ -77,14 +77,19 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
   - `unity-authenticator-key`: (from GitHub Secrets)
 - **Purpose**: Activates Unity using credentials stored in GitHub Secrets, enabling a valid license checkout.
 
-#### 7. **Adjust Unity Installation Path**
+#### Repository secrets
+This step uses repository secrets to hand over the credential data. If there is problems with this step please contact the repostory owner Bruce in the Valkyrie Discord.
+
+![grafik](https://github.com/user-attachments/assets/9cef11a5-65b8-46de-a553-f93fa21ca084)
+
+### 7. **Adjust Unity Installation Path**
 - **Command**:
   ```bash
   Rename-Item "C:/Program Files/2018.4.20f1" Unity
   ```
 - **Purpose**: Renames Unity's installation directory to match the expected path for the custom build script.
 
-#### 8. **Clean Android SDK**
+### 8. **Clean Android SDK**
 - **Commands**:
   - Remove unused Android SDK build tools:
     ```bash
@@ -96,14 +101,14 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
     ```
 - **Purpose**: Cleans up pre-installed Android SDK components to retain only necessary versions.
 
-#### 9. **Run Build Script**
+### 9. **Run Build Script**
 - **Command**:
   ```bash
   ${{ github.workspace }}/build.bat
   ```
 - **Purpose**: Executes the custom batch script to compile the Unity project for all configured platforms.
 
-#### 10. **Archive Build Logs**
+### 10. **Archive Build Logs**
 - **Action**: `actions/upload-artifact@v3`
 - **Configuration**:
   - Uploads logs for each platform:
@@ -113,7 +118,7 @@ This build.yml file is a GitHub Actions workflow configuration for building "Val
     - Android: `Editor_valkyrie-android.log`
   - **Purpose**: Stores build logs as artifacts for later debugging and review.
 
-#### 11. **Archive Build Outputs**
+### 11. **Archive Build Outputs**
 - **Action**: `actions/upload-artifact@v3`
 - **Configurations**:
   - Windows:
