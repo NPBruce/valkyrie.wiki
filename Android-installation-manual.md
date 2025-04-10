@@ -1,4 +1,4 @@
-To run correctly Valkyrie needs to import data from the official apps from Descent 2nd Edition and/or Mansions of Madness 2n Edition.
+Valkyrie needs to import data from the official apps from Descent 2nd Edition and/or Mansions of Madness 2n Edition in order to run.
 
 # Official app file data import
 ## Android 11 and higher
@@ -6,7 +6,7 @@ To run correctly Valkyrie needs to import data from the official apps from Desce
 2. ...
 
 ## Android 10 or lower
-1. On Android 10 or lower you can import the data from the official apps.
+1. On Android 10 or lower you can import data from the official apps.
 1. Install the official app using the Google Play Store:
     - [Mansions Of Madness Second Edition](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
     - [Descent: Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
@@ -14,4 +14,5 @@ To run correctly Valkyrie needs to import data from the official apps from Desce
 1. Go to `Downloads` folder of your device to find the and select the folder with app data you have copied in step 1.
 1. Select the file in file picker screen. The import might take multiple minutes. After the import you are able to run the desired game type. If the import fails, make sure you have enough internal storage space available. Each game type  requires up to 500 MB. To be extra sure, have 1 GB of free space available.
 
+# Troubleshooting
 In case of any problems (e.g. black screen on startup) please check <a href="https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#blackscreen-on-startup-android">troubleshooting</a>
