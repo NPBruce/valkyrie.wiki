@@ -1,1 +1,1 @@
-TBD
+1. Start the official app and wait until the loading is complete (the wait cursor inside the main menu is gone).
