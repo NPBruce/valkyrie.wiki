@@ -1,4 +1,5 @@
 * [Home](https://github.com/NPBruce/valkyrie/wiki)
+  * [Android installation manual](https://github.com/NPBruce/valkyrie/wiki/Android-installation-manual)
   * [Troubleshooting](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
   * [Build Pipeline GitHub Action](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action))
