@@ -3,7 +3,7 @@ Valkyrie needs to import data from the official apps from Descent 2nd Edition an
 # Official app file data import
 ## Android 11 and higher
 1. On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
-2. ...
+1. 
 
 ## Android 10 or lower
 1. On Android 10 or lower you can import data from the official apps.
