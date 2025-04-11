@@ -2,7 +2,8 @@ Valkyrie needs to import data from the official apps from Descent 2nd Edition an
 
 # Official app file data import
 ## Android 11 and higher
-1. On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
+On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
+
 1. Create a folder called `Valkyrie` on your Android device using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)). 
 1. In the `Valkyrie` folder create another folder depending on the mode you want to play:
     - For Descent 2nd Edition create a folder called `D2E`.
@@ -14,7 +15,8 @@ Valkyrie needs to import data from the official apps from Descent 2nd Edition an
 1. Start Valkyrie. You should be able to select a game mode (Descent 2nd Edition and/or Mansions of Madness 2nd Edition).
 
 ## Android 10 or lower
-1. On Android 10 or lower you can import data from the official apps.
+On Android 10 or lower you can import data from the official apps:
+
 1. Install the official app using the Google Play Store:
     - [Mansions Of Madness Second Edition](https://play.google.com/store/apps/details?id=com.fantasyflightgames.mom)
     - [Descent: Road to Legend](https://play.google.com/store/apps/details?id=com.fantasyflightgames.rtl)
