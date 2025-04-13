@@ -1,6 +1,8 @@
 Valkyrie needs to import data from the official apps from Descent 2nd Edition and/or Mansions of Madness 2n Edition in order to run.
 
 # Official app file data import
+The import of files differs depending on the Android version you have on your device.
+
 ## Android 11 and higher
 On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
 
