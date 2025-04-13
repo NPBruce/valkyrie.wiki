@@ -4,7 +4,8 @@ Valkyrie needs to import data from the official apps from Descent 2nd Edition an
 ## Android 11 and higher
 On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
 
-1. Create a folder called `Valkyrie` on your Android device using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)). 
+1. Create a folder called `Valkyrie` on your Android device using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)).
+![grafik](https://github.com/user-attachments/assets/a225fdaf-b542-47f0-8bfc-004d9a35035b) 
 1. In the `Valkyrie` folder create another folder depending on the mode you want to play:
     - For Descent 2nd Edition create a folder called `D2E`.
     - For Mansions of Madness 2nd Edition create a folder called `MoM`.
@@ -12,6 +13,8 @@ On Android 11 and higher you can not import data from the official apps. Instead
      - [Descent Import Files](https://drive.google.com/file/d/1HhGDV_X1FDf8zgaiL0gAQz9Yr48cHdOJ/view?usp=sharing)
      - [Mansions of Madness Import Files](https://drive.google.com/file/d/1Hd2V6JhsaDu8x-H8zWuJdob2LG9MCmM3/view?usp=sharing)
 1. Use a File Explorer App on your Android device (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)) and  to unpack the files and copy/move the unpacked folder `import` into the folder from step 2 above (`Valkyrie\D2E\import` or `Valkyrie\MoM\import`).
+![grafik](https://github.com/user-attachments/assets/1f7e838e-415c-4017-8ea7-c738225f1519)
+
 1. Start Valkyrie. You should be able to select a game mode (Descent 2nd Edition and/or Mansions of Madness 2nd Edition) and the button below the game mode name should show `Reimport content`. This indicates that the import was successful.
 
 ![grafik](https://github.com/user-attachments/assets/d3498534-d51a-4f50-af6b-25dbefe5f458) ![grafik](https://github.com/user-attachments/assets/b8b74b15-770d-44db-9bf4-a1cef1d9d427)
