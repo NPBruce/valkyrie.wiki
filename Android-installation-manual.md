@@ -11,8 +11,13 @@ On Android 11 and higher you can not import data from the official apps. Instead
 1. Download the following files depending on the mode you want to use (Descent 2nd Edition and/or Mansions of Madness 2n Edition).
      - [Descent Import Files](https://drive.google.com/file/d/1HhGDV_X1FDf8zgaiL0gAQz9Yr48cHdOJ/view?usp=sharing)
      - [Mansions of Madness Import Files](https://drive.google.com/file/d/1Hd2V6JhsaDu8x-H8zWuJdob2LG9MCmM3/view?usp=sharing)
-1. Unpack the files using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)) and copy/move the unzipped folder into folder from step 3  above (`D2E` or `MoM`). After unpacking there should be a new folder added called `import` (`Valkyrie\D2E\import` or `Valkyrie\MoM\import`.
-1. Start Valkyrie. You should be able to select a game mode (Descent 2nd Edition and/or Mansions of Madness 2nd Edition).
+1. Unpack the files using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)) and copy/move the unzipped folder `import` into folder from step 3 above (`Valkyrie\D2E\import` or `Valkyrie\MoM\import`).
+1. Start Valkyrie. You should be able to select a game mode (Descent 2nd Edition and/or Mansions of Madness 2nd Edition) and the button below the game mode name should show `Reimport content`.
+
+![grafik](https://github.com/user-attachments/assets/d3498534-d51a-4f50-af6b-25dbefe5f458) ![grafik](https://github.com/user-attachments/assets/b8b74b15-770d-44db-9bf4-a1cef1d9d427)
+
+
+
 
 ## Android 10 or lower
 On Android 10 or lower you can import data from the official apps:
