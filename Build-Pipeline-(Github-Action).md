@@ -15,11 +15,7 @@ Once the pipeline has finished you can find the installation files in the artifa
 ![Artifcats](https://github.com/NPBruce/valkyrie/assets/58113888/15d04499-ebdf-42b5-8d9b-611d0a2704dd)
 
 ## Create new release
-After the pipeline ran successfully you can use the created artifacts for a GitHub Release.
-
-Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
-
-Since the build pipeline currently does not create a release automatically you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
+To create a release after a successful build you can check [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
 
 # Build pipeline yml file
 The `.yml` file that defines the build process can be found [here](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/.github/workflows/build.yml).
