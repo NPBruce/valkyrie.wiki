@@ -8,6 +8,8 @@ As a project contributor go to [this page](https://github.com/NPBruce/valkyrie/a
 
 The pipeline usually needs about **30 minutes to finish**. Main reason why it is so slow is that one action is necessary to cleanup old android versions using PowerShell by using [Get-ChildItem](https://stackoverflow.com/questions/72193074/powershell-slowness-in-get-childitem-directory-recurse-when-there-are-lots) command.
 
+## Artifacts
+
 Once the pipeline has finished you can find the installation files in the artifact section of your run:
 
 ![Artifcats](https://github.com/NPBruce/valkyrie/assets/58113888/15d04499-ebdf-42b5-8d9b-611d0a2704dd)
@@ -16,6 +18,8 @@ Once the pipeline has finished you can find the installation files in the artifa
 After the pipeline ran successfully you can use the created artifacts for a GitHub Release.
 
 Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
+
+Since the build pipeline currently does not create a release automatically you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
 # Build pipeline yml file
 The `.yml` file that defines the build process can be found [here](https://github.com/NPBruce/valkyrie/blob/23ece396d31f074be9923a2be92b58f4f4354117/.github/workflows/build.yml).
