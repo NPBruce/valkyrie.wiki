@@ -100,36 +100,18 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 * Release build: `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 ## Release
+After the pipeline ran successfully you can use the created artifacts for a GitHub Release.
 
-### PreRelease
-1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
-1. Update questdata version (if required)
-1. build.bat
-1. Test
-1. Tag
-1. Write changelog against tag
-1. Upload build against tag
-1. Release
+Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
 
-### Minor Release
-1. Merge to master from development
-1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
-1. build.bat
-1. Test
-1. Tag
-1. Write changelog against tag
-1. Upload build against tag
-1. Release
+Since the build pipeline currently does not create a release automatically you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
-### Patch Release
-1. Merge to master from fix branch
-1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
-1. build.bat
-1. Test
-1. Tag
-1. Write changelog against tag
-1. Upload build against tag
-1. Release
+### PreRelease, Minor Release, Major Release and Patch Release
+1. Update version number (update number in file `\unity\Assets\Resources\version.txt` **in the branch where the changes have been made**)
+1. Update [questdata version](https://github.com/NPBruce/valkyrie/wiki/QuestFormat) (if required)
+1. Run build pipeline.
+1. Download artifacts and test changes.
+1. [Manually create a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release)
 
 ## Android
 
