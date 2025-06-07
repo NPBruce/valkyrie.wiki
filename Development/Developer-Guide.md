@@ -18,6 +18,9 @@ This branch is where all non critical bugs and features are done.  As a general 
 All releases are tagged when built and uploaded.  Once an upload is made the version must be changed and a new tag created if any changes are required.
 
 ## Versions
+To update the Valkyrie version you need to update the number in file `\unity\Assets\Resources\version.txt` to a version number format (e.g. 2.6.4 or 2.6.4a).
+
+
 ### Major Versions
 Tthis will update on significant milestones worthy of external note, such as Android support.
 
@@ -99,7 +102,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 ## Release
 
 ### PreRelease
-1. Update version number
+1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
 1. Update questdata version (if required)
 1. build.bat
 1. Test
@@ -110,7 +113,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 
 ### Minor Release
 1. Merge to master from development
-1. Update version number
+1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
 1. build.bat
 1. Test
 1. Tag
@@ -120,7 +123,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 
 ### Patch Release
 1. Merge to master from fix branch
-1. Update version number
+1. Update version number (update number in file `\unity\Assets\Resources\version.txt`)
 1. build.bat
 1. Test
 1. Tag
