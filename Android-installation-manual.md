@@ -35,4 +35,4 @@ On Android 10 or lower you can import data from the official apps:
 1. Select the game mode you did the import for (Descent 2nd Edition and/or Mansions of Madness 2n Edition) which will then redirect you to the main menu.
 
 # Troubleshooting
-In case of any problems (e.g. black screen on startup) please check <a href="https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#blackscreen-on-startup-android">troubleshooting</a>
+In case of any problems (e.g. black screen on startup) please check <a href="https://github.com/NPBruce/valkyrie/wiki/Troubleshooting#blackscreen-on-startup-android">troubleshooting</a>.
