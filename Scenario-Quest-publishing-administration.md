@@ -47,9 +47,8 @@ After the manifest file has been updated a google script job will run on hourly 
 
 The google script file is as follows (information taken from [this commit](https://github.com/NPBruce/valkyrie/commit/6154c04ea8c2da447cd3802685d030d28b50a7d0)):
 - The Google script job will run every **60 minutes**
-- It manage download timeout with 3 retries
-- Also manages download timeout with 3 retries for main manifest
-- Ignores comments while parsing ini, and improving logs
+- Retry logic has been added (3 retries)
+- Ignores comments while parsing ini
 - Uses an OAUTH token to allow more requests on Github every hour (currently get 403 error - API rate limit exceeded). 
 
 The google docs file that will then contain the imported data is as follows:
