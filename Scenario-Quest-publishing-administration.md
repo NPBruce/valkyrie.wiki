@@ -21,10 +21,12 @@ Once a new scenario has been requested as GitHub issue a project member with `co
 
 Examples: 
 Direct scenario path without subfolders:
+
 `[DisturbanceAtTheDocks]`
 `external=https://raw.githubusercontent.com/antontimmermans/MOMDATD/master/`
 
 Scenario path with subfolders:
+
 `[ExoticMaterial]`
 `external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/ExoticMaterial/`
 
