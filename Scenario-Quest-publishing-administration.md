@@ -32,8 +32,8 @@ external=https://raw.githubusercontent.com/antontimmermans/MOMDATD/master/
 Scenario path with subfolders:
 
 ```
-[ExoticMaterial]
-external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/ExoticMaterial/
+[Demo]
+external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/Demo/
 ```
 
 ## Google docs file generation
