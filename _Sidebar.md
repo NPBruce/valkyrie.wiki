@@ -7,6 +7,7 @@
   * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log-and-Variable-menu)
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
   * [Quest Format](https://github.com/NPBruce/valkyrie/wiki/QuestFormat)
+  * [Quest Publishing Administration](https://github.com/NPBruce/valkyrie/wiki/Scenario-Quest-publishing-administration)
 * [External Sites](https://github.com/NPBruce/valkyrie/wiki/External-Sites)
 * [Quest Creation](https://github.com/NPBruce/valkyrie/wiki/QuestCreationTutorial)
   * [Activation](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideActivation)
