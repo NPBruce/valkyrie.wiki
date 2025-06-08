@@ -46,19 +46,11 @@ After the manifest file has been updated a google script job will run on hourly 
 - The google script is executed and the files are hosted by the following Google account: `valkyrieboardgameapp@gmail.com`
 
 The google script file is as follows (information taken from [this commit](https://github.com/NPBruce/valkyrie/commit/6154c04ea8c2da447cd3802685d030d28b50a7d0)):
-- Google script will run every **60 minutes**
-- manage download timeout with 3 retries
-- removing ".valkyrie" from the ini section
-- also manage download timeout with 3 retries for main manifest
-- ignore comments while parsing ini, and improving logs
-- Add an OAUTH token to allow more requests on Github every hour (currently get 403 error - API rate limit exceeded)
-Token is not saved here for obvious security reason
-- Add a small timer, to be nicer with Github server
-- Improve error management
-- support scenario saved in branch and not master (update regex)
--fix regression : make sure to update the quest description in
- local manifest.ini
-- get latest commit date in google script
+- The Google script job will run every **60 minutes**
+    - manage download timeout with 3 retries
+    - also manage download timeout with 3 retries for main manifest
+    - ignore comments while parsing ini, and improving logs
+    - Uses an OAUTH token to allow more requests on Github every hour (currently get 403 error - API rate limit exceeded). 
 
 The google docs file that will then contain the imported data is as follows:
 
