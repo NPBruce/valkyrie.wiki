@@ -50,3 +50,5 @@ The google docs file that will then contain the imported data is as follows:
 
 - For Descent 2nd edition update this manifest file: https://drive.google.com/open?id=13JEtzRQ1LcCAAhKluxii0tgKDW71XODV
 - For Mansions of Madness 2nd edition update this manifest file: https://drive.google.com/open?id=1oa6NhKLUFn61RH1niPJzpFT4fG9iQFas
+
+The data from those files will be inside the Valkyrie application every time it is started.
