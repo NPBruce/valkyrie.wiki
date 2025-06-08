@@ -27,6 +27,8 @@ Submit an issue here:
 https://github.com/NPBruce/valkyrie/issues/new
 To request the quest be added to the Valkyrie download listing. You must provide the address at which the files are available.
 
+Afterwards the Valkyrie repository owners will publish your scenario using [this process](https://github.com/NPBruce/valkyrie/wiki/Scenario-Quest-publishing-administration).
+
 # Update
 The package can be updated at any time by the author. If manually updating files it is recommended to change the 'version' inside the ini file to let Valkyrie know that an update is available (the create package tool will do this automatically).
 
