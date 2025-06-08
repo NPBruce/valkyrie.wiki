@@ -7,8 +7,10 @@ The following steps need to be executed by Valkyrie administrators in order to a
 ## Manifest file update
 Once a new scenario has been requested as GitHub issue a project member with `contributor` role needs to add the information in the following repository:
 
-- For Descent 2nd edition update this manifest file: https://github.com/NPBruce/valkyrie-store/blob/master/D2E/manifest.ini
-- For Mansions of Madness 2nd edition update this manifest file: https://github.com/NPBruce/valkyrie-store/blob/master/MoM/manifest.ini
+- For Descent 2nd edition update this manifest file: 
+    - https://github.com/NPBruce/valkyrie-store/blob/master/D2E/manifest.ini
+- For Mansions of Madness 2nd edition update this manifest file: 
+    - https://github.com/NPBruce/valkyrie-store/blob/master/MoM/manifest.ini
 
 ```
 [{UniqueIdentifierForTheScenario}]
@@ -39,7 +41,8 @@ external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/Dem
 ## Google docs file generation
 After the manifest file has been updated a google script job will run on hourly basis to pick up the scenario data and import it into a google docs file. Google docs has been choosen as data storage because of GitHub limitations [regarding data uploads and downloads](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#repository-size-limits) per month.
 
-- The google script source code can be found here (main logic is in `GoogleScenariosGrabber.gs`): https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/Resources/ExternalScripts
+- The google script source code can be found here (main logic is in `GoogleScenariosGrabber.gs`): 
+    - https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/Resources/ExternalScripts
 - The google script is executed in the following Google account: Unclear?
 
 The google script file is as follows (information taken from [this commit](https://github.com/NPBruce/valkyrie/commit/6154c04ea8c2da447cd3802685d030d28b50a7d0)):
@@ -59,8 +62,10 @@ Token is not saved here for obvious security reason
 
 The google docs file that will then contain the imported data is as follows:
 
-- For Descent 2nd edition update this manifest file: https://drive.google.com/open?id=13JEtzRQ1LcCAAhKluxii0tgKDW71XODV
-- For Mansions of Madness 2nd edition update this manifest file: https://drive.google.com/open?id=1oa6NhKLUFn61RH1niPJzpFT4fG9iQFas
+- For Descent 2nd edition update this manifest file: 
+    - https://drive.google.com/open?id=13JEtzRQ1LcCAAhKluxii0tgKDW71XODV
+- For Mansions of Madness 2nd edition update this manifest file: 
+    - https://drive.google.com/open?id=1oa6NhKLUFn61RH1niPJzpFT4fG9iQFas
 
 The script will load manifest file data for each scenario. Afterwards the scenario data for one scenario data will look like this:
 
