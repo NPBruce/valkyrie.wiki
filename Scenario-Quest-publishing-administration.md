@@ -43,7 +43,7 @@ After the manifest file has been updated a google script job will run on hourly 
 
 - The google script source code can be found here (main logic is in `GoogleScenariosGrabber.gs`): 
     - https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/Resources/ExternalScripts
-- The google script is executed in the following Google account: Unclear?
+- The google script is executed and the files are hosted by the following Google account: `valkyrieboardgameapp@gmail.com`
 
 The google script file is as follows (information taken from [this commit](https://github.com/NPBruce/valkyrie/commit/6154c04ea8c2da447cd3802685d030d28b50a7d0)):
 - Google script will run every hour
