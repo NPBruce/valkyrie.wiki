@@ -10,25 +10,31 @@ Once a new scenario has been requested as GitHub issue a project member with `co
 - For Descent 2nd edition update this manifest file: https://github.com/NPBruce/valkyrie-store/blob/master/D2E/manifest.ini
 - For Mansions of Madness 2nd edition update this manifest file: https://github.com/NPBruce/valkyrie-store/blob/master/MoM/manifest.ini
 
-`[{UniqueIdentifierForTheScenario}]`
-`external=https://raw.githubusercontent.com/{UserOrOrganizationName}/{RepositoryName}/{BranchName}/{OptionalFolderPath}`
+```
+[{UniqueIdentifierForTheScenario}]
+external=https://raw.githubusercontent.com/{UserOrOrganizationName}/{RepositoryName}/{BranchName}/{OptionalFolderPath}
+```
 
-- {UniqueIdentifierForTheScenario} =>
-- {UserOrOrganizationName} => Enter the name of the User or Organization the GitHub repository is located in.
-- {RepositoryName} => Enter the name of the repository the scenario is located in.
-- {BranchName} => Enter the name of the branch the scenario data should be loaded from (in most cases this will be `master` or `main`).
-- {OptionalFolderPath} => In some cases the scenario data might be located in some subfolders in the repository. In this case you need to add this path as well.
+- `{UniqueIdentifierForTheScenario}` =>
+- `{UserOrOrganizationName}` => Enter the name of the User or Organization the GitHub repository is located in.
+- `{RepositoryName}` => Enter the name of the repository the scenario is located in.
+- `{BranchName}` => Enter the name of the branch the scenario data should be loaded from (in most cases this will be `master` or `main`).
+- `{OptionalFolderPath}` => In some cases the scenario data might be located in some subfolders in the repository. In this case you need to add this path as well.
 
 Examples: 
 Direct scenario path without subfolders:
 
-`[DisturbanceAtTheDocks]`
-`external=https://raw.githubusercontent.com/antontimmermans/MOMDATD/master/`
+```
+[DisturbanceAtTheDocks]
+external=https://raw.githubusercontent.com/antontimmermans/MOMDATD/master/
+```
 
 Scenario path with subfolders:
 
-`[ExoticMaterial]`
-`external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/ExoticMaterial/`
+```
+[ExoticMaterial]
+external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/ExoticMaterial/
+```
 
 ## Google docs file generation
 After the manifest file has been updated a google script job will run on hourly basis to pick up the scenario data and import it into a google docs file. Google docs has been choosen as data storage because of GitHub limitations [regarding data uploads and downloads](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#repository-size-limits) per month.
