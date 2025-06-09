@@ -54,9 +54,9 @@ The google script file is as follows (information taken from [this commit](https
 The google docs file that will then contain the imported data is as follows:
 
 - For Descent 2nd edition update this manifest file: 
-    - https://drive.google.com/open?id=13JEtzRQ1LcCAAhKluxii0tgKDW71XODV
-- For Mansions of Madness 2nd edition update this manifest file: 
     - https://drive.google.com/open?id=1oa6NhKLUFn61RH1niPJzpFT4fG9iQFas
+- For Mansions of Madness 2nd edition update this manifest file: 
+    - https://drive.google.com/open?id=13JEtzRQ1LcCAAhKluxii0tgKDW71XODV
 
 ### Scenario format
 
