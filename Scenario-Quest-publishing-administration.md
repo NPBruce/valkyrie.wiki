@@ -1,5 +1,5 @@
 # Scenario publishing
-Regarding information how to publish a new scenario as a creator please see [Quest Publishing](https://github.com/NPBruce/valkyrie/wiki/QuestPublish)
+Regarding information how to publish a new scenario as a creator please see [Quest Publishing](https://github.com/NPBruce/valkyrie/wiki/QuestPublish).
 
 # Scenario publishing administration
 The following steps need to be executed by Valkyrie administrators in order to add a new scenario to the scenario list in Valkyrie.
