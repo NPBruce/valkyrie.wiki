@@ -19,7 +19,7 @@ New scenario data needs to be added in the following format:
 external=https://raw.githubusercontent.com/{UserOrOrganizationName}/{RepositoryName}/{BranchName}/{OptionalFolderPath}
 ```
 
-- `{UniqueIdentifierForTheScenario}` =>
+- `{UniqueIdentifierForTheScenario}` => Ensure that the name set here is the name of the .valkyrie file from the scenario you want to add to (without .valkyrie file extension).
 - `{UserOrOrganizationName}` => Enter the name of the User or Organization the GitHub repository is located in.
 - `{RepositoryName}` => Enter the name of the repository the scenario is located in.
 - `{BranchName}` => Enter the name of the branch the scenario data should be loaded from (in most cases this will be `master` or `main`).
