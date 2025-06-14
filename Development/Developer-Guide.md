@@ -106,6 +106,8 @@ Keep in mind that for a new Release also the release number needs to be increase
 
 When running the build pipeline you can decide to create a release automatically by checking checkbox `Create release`. By checking checkbox `Draft release` the release will be marked as draft and checkbox `Pre release` to decide if the release is a pre-release (see more information on those two states [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)).
 
+![grafik](https://github.com/user-attachments/assets/e110921b-0a08-4145-961a-8e2547d15f3a)
+
 If you want to create a new release manually you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
 ### PreRelease, Minor Release, Major Release and Patch Release
