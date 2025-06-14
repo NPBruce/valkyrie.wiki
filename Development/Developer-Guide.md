@@ -100,7 +100,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 * Release build: `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 ## Release
-After the pipeline ran successfully you can use the created artifacts for a GitHub Release.
+After the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)) ran successfully you can use the created artifacts for a GitHub Release.
 
 Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
 
