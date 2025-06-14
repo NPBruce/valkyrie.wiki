@@ -41,7 +41,7 @@ external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/Dem
 ## Automatic manifest creation for Valkyrie application
 After the manifest file has been updated a [GitHub action job](https://github.com/NPBruce/valkyrie-store/blob/master/.github/workflows/ManifestSync.yaml) will run on hourly basis to pick up the scenario data and import it into a manifest file that contains all necessary manifest data for each scenario. 
 
-Instead of waiting for the next scheduled run you can also start the job manually by going to [Actions > Manifest Sync](https://github.com/NPBruce/valkyrie-store/actions/workflows/ManifestSync.yaml)) and clicking `Run workflow`. Afterwards choose the branch you want to update the data for (normally this should always be `master`) and then select the GameMode (`D2E` for Descent or `MoM` for Mansions of Madness) you updated the manifest file for. The click `Run Workflow`.
+Instead of waiting for the next scheduled run you can also start the job manually by going to [Actions > Manifest Sync](https://github.com/NPBruce/valkyrie-store/actions/workflows/ManifestSync.yaml) and clicking `Run workflow`. Afterwards choose the branch you want to update the data for (normally this should always be `master`) and then select the GameMode (`D2E` for Descent or `MoM` for Mansions of Madness) you updated the manifest file for. The click `Run Workflow`.
 
 ![grafik](https://github.com/user-attachments/assets/c9e9367c-4ed0-42b0-b990-af717fe249ed)
 
