@@ -12,6 +12,8 @@ Once a new scenario has been requested as GitHub issue a project member with `co
 - For Mansions of Madness 2nd edition update this manifest file: 
     - https://github.com/NPBruce/valkyrie-store/blob/master/MoM/manifest.ini
 
+New scenario data needs to be added in the following format:
+
 ```
 [{UniqueIdentifierForTheScenario}]
 external=https://raw.githubusercontent.com/{UserOrOrganizationName}/{RepositoryName}/{BranchName}/{OptionalFolderPath}
