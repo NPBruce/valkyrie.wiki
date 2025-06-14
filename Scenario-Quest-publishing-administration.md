@@ -5,7 +5,7 @@ Regarding information how to publish a new scenario as a creator please see [Que
 The following steps need to be executed by Valkyrie administrators in order to add a new scenario to the scenario list in Valkyrie.
 
 ## Manifest file update
-Once a new scenario has been requested as GitHub issue a project member with `contributor` role needs to add the information in the following repository:
+Once a new scenario has been requested as GitHub issue a project member with `contributor` role needs to add the information in the repository [valkyrie-store](https://github.com/NPBruce/valkyrie-store):
 
 - For Descent 2nd edition update this manifest file: 
     - https://github.com/NPBruce/valkyrie-store/blob/master/D2E/manifest.ini
