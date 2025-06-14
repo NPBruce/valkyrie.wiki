@@ -38,12 +38,14 @@ Scenario path with subfolders:
 external=https://raw.githubusercontent.com/NPBruce/valkyrie-store/master/MoM/Demo/
 ```
 
-## Google docs file generation
-After the manifest file has been updated a google script job will run on hourly basis to pick up the scenario data and import it into a google docs file. Google docs has been choosen as data storage because of GitHub limitations [regarding data uploads and downloads](https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github#repository-size-limits) per month.
+## Automatic manifest creation for Valkyrie application
+After the manifest file has been updated a [GitHub action job](https://github.com/NPBruce/valkyrie-store/blob/master/.github/workflows/ManifestSync.yaml) will run on hourly basis to pick up the scenario data and import it into a manifest file that contains all necessary manifest data for each scenario. 
 
-- The google script source code can be found here (main logic is in `GoogleScenariosGrabber.gs`): 
-    - https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/Resources/ExternalScripts
-- The google script is executed and the files are hosted by the following Google account: `valkyrieboardgameapp@gmail.com`
+Instead of waiting for the next scheduled run you can also start the job manually by going [here](https://github.com/NPBruce/valkyrie-store/actions/workflows/ManifestSync.yaml)) and clicking `Run workflow`. Afterwards choose the branch you want to update the data for (normally this should always be `master`) and then select the GameMode (`D2E` for Descent or `MoM` for Mansions of Madness) you updated the manifest file for.
+
+![grafik](https://github.com/user-attachments/assets/e181d3e0-7a6d-40a1-ac48-26773244861e)
+
+
 
 The google script file is as follows (information taken from [this commit](https://github.com/NPBruce/valkyrie/commit/6154c04ea8c2da447cd3802685d030d28b50a7d0)):
 - The Google script job will run every **60 minutes**
