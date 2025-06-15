@@ -1,5 +1,5 @@
 # What are custom content packs?
-Content creators can create scenarios that contain custom content such as new tiles and characters that are not included as normal content in Valkyrie.
+Content creators can create scenarios that contain custom content such as new tiles and characters that are not included as default content in Valkyrie.
 
 Valkyrie allows to [create custom content packs](https://github.com/NPBruce/valkyrie/wiki/Content-Example). Those content packs can later be published on GitHub to be available in Valkyrie automatically.
 
