@@ -48,7 +48,7 @@
     * [Tile](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile)
     * [Token](https://github.com/NPBruce/valkyrie/wiki/QuestIniToken)
     * [UI](https://github.com/NPBruce/valkyrie/wiki/QuestIniUI)
-* [Create Custom Content Pack](https://github.com/NPBruce/valkyrie/wiki/Create-Custom-Content-Packs)
+* [Custom Content Pack Creation](https://github.com/NPBruce/valkyrie/wiki/Create-Custom-Content-Packs)
 * [Translations](https://github.com/NPBruce/valkyrie/wiki/Translations)
 * [Troubleshooting](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
 * Tutorials
