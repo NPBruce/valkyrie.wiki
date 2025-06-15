@@ -86,17 +86,17 @@ This section contains metadata about the content pack:
   `description=Descent: Journeys in the Dark 1st Edition Tiles`
 
 - **image**:  
-  Path to an image representing the content pack.  
+  Path to an image representing the content pack.
   Example:  
   `image="img/D1E"`
 
 - **id**:  
-  A unique identifier for the content pack.  
+  A unique identifier for the content pack. **Important:** This needs to be the **same identifier** you defined in manifest file above.
   Example:  
   `id=D1ED`
 
 - **type**:  
-  The type or category of the content pack.  
+  The type or category of the content pack. Possible values are `D2ECustom` and `MoMCustom`.
   Example:  
   `type=D2ECustom`
 
