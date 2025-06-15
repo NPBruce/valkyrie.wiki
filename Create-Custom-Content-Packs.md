@@ -9,8 +9,15 @@ Using this method Valkyrie can be expanded with other games as well (e.g. a [Doo
 To create a custom content you need to create some basic files and afterwards put them to a container file:
 
 ## manifest .ini file
-First you need to define you content pack basic data in a file with format `.ini`.
+First you need to define you content pack basic data in a file with format `.ini`. This file is structured as a standard INI configuration file, using sections and key-value pairs to define metadata for a content pack.
 
+Define an ID for your content pack that is not yet used by any other content packs. See list of available content packs here. Check the names in brackets (e.g. `[Name]`):
+- For Descent 2nd Edition: https://github.com/NPBruce/valkyrie-store/blob/master/D2E/contentPacksManifest.ini
+- For Mansions of Madness: https://github.com/NPBruce/valkyrie-store/blob/master/MoM/contentPacksManifest.ini
+
+This Id is then used in your manifest file later.
+
+### Example
 ```
 [D1ED]
 type=D2ECustom
@@ -21,7 +28,25 @@ name.English=D1ED
 description.English=Descent 1st Edition tile pack. Right now this pack only contains a few tiles from 1st edition. My main goal will be to have all tiles from core game and expansions along with all tokens. This should allow for Descent 1st Edition maps to be recreated for 2nd edition.
 ```
 
+### Structure Breakdown
+
+- **Section Header**  
+  `[ContentPackId]`  
+  The section name (inside square brackets) represents the unique identifier for the content pack. Replace `ContentPackId` with your actual content pack ID.
+
+- **Key-Value Pairs**  
+Each line under the section header defines a property of the content pack:
+  - `type`: Specifies the type of content pack. Possible values are `D2ECustom` or `MoMCustom`.
+  - `defaultlanguage`: Sets the default language for the content pack (e.g., `English`).
+  - `image`: Path to the icon image representing the content pack (e.g., `contentpackicon.png`).
+  - `version`: The version number of the content pack.
+  - `name.English`: The name of the content pack in English.
+  - `description.English`: The description of the content pack in English.
+
 ## content pack icon
+Create an image that will be used as icon for your Content Pack in Valkyrie (`Select content` > `Community Content Packs` and `Select content` > `DOWNLOAD CONTENT`). Ensure the image file is not to big to prevent rendering issues in Valkyrie.
+
+![grafik](https://github.com/user-attachments/assets/ebe2f991-09bd-4d8a-b379-97a493890e1d)
 
 ## content_pack.ini
 The `content_pack.ini` file is organized using standard INI file conventions, with sections and key-value pairs. Here’s a breakdown of its structure:
@@ -69,19 +94,74 @@ This section contains metadata about the content pack:
   Example:  
   `type=D2ECustom`
 
----
-
 ### `[ContentPackData]` Section
 
 This section lists additional data files associated with the content pack.  
-In this example, it references a single file:
+In this example, it references a single file. See section .ini files below for more information.
 
 - `tiles.ini`
 
+## .ini files
+Next you need to create some .ini files that contain the main content of your content pack. These define the main structure of your content including links to images to render the content.
 
-## tiles.ini
+Each .ini file contains a definition of content. E.g. the content of a `tiles.ini` file could look like this:
+```
+[TileSideD1CRN]
+name="D1CRN"
+top=40
+left=46
+pps=104
+image="img/Crn"
+
+[TileSideD1X]
+name="X"
+top=300
+left=300
+pps=104
+image="img/X"
+```
+
+The .ini files have to be structured the same as the default content packs. You can find example of the default content packs here:
+- For Descent 2nd Edition: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/D2E
+- For Mansions of Madness: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/MoM
+
+File examples for content could be:
+- For Descent 2nd Edition:
+   - activations.ini
+   - heroes.ini
+   - tokens.ini
+   - monsters.ini
+
+- For Mansions of Madness:
+   - investigators.ini
+   - items.ini
+   - monsters.ini
+   - tiles.ini
+   - tokens.ini
+   - tokens_items.ini
+   - tokens_monsters.ini
 
 ## Images
+If you linked any images (only `.png` is allowed as file format) in your .ini files you need to put them a the same folder (or better in a subfolder called `img`) with correct path.
+
+E.g. in a `tiles.ini` file we have created a tile that links to an image `Crn.png` the image needs to be located in subfolder `img` that is located in the same folder as the `tiles.ini` file.
+
+```
+[TileSideD1CRN]
+name="D1CRN"
+top=40
+left=46
+pps=104
+image="img/Crn"
+```
+
+![grafik](https://github.com/user-attachments/assets/5ace46d2-06aa-4b17-9891-61e2b689a05a)
+
+![grafik](https://github.com/user-attachments/assets/a1d5e100-7d27-4420-9b91-aab7567e8648)
+
+
+
+## Containerize all your files as .valkyrieContentPack
 
 ## Final file structure for GitHub
 The final file structure in GitHub needs to contain:
