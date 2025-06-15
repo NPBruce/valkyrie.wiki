@@ -5,6 +5,12 @@ Valkyrie allows to [create custom content packs](https://github.com/NPBruce/valk
 
 Using this method Valkyrie can be expanded with other games as well as long as they are based on similar systems as Descent 2nd Edition and Mansions of Madness. E.g. A [DooM 2016](https://github.com/Neuntoter82/Doom_2016_Mod/tree/main) custom content pack is already available.
 
+## How to enable custom content
+To enable custom content packs you need to download them (`Select content` > `DOWNLOAD CONTENT`) and then enable them in `Select content` section of Valkyrie (`Select content` > `Community Content Packs`).
+
+![CustomContentPacks](https://github.com/user-attachments/assets/75595a89-55d3-4315-a35e-65432fe09b12)
+
+
 # Custom content pack creation
 To create a custom content you need to create some basic files and afterwards put them to a container file:
 
