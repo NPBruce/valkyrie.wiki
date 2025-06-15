@@ -155,13 +155,14 @@ pps=104
 image="img/Crn"
 ```
 
-![grafik](https://github.com/user-attachments/assets/5ace46d2-06aa-4b17-9891-61e2b689a05a)
+![grafik](https://github.com/user-attachments/assets/18fd3059-887b-4774-ad65-2d038d89441f)
 
 ![grafik](https://github.com/user-attachments/assets/a1d5e100-7d27-4420-9b91-aab7567e8648)
 
 
 
 ## Containerize all your files as .valkyrieContentPack
+After all your .ini files and images are ready you need to pack them as a `.zip` using a packing tool (e.g. https://www.7-zip.org/). After the file has been packed rename the `.zip` file extension to `.valkyrieContentPack`.
 
 ## Final file structure for GitHub
 The final file structure in GitHub needs to contain:
