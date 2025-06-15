@@ -45,8 +45,8 @@ Each line under the section header defines a property of the content pack:
   - `type`: Specifies the type of content pack. Possible values are `D2ECustom` or `MoMCustom`.
   - `defaultlanguage`: Sets the default language for the content pack (e.g., `English`).
   - `image`: Path to the icon image representing the content pack (e.g., `contentpackicon.png`).
-  - `version`: The version number of the content pack.
-  - `name.English`: The name of the content pack in English.
+  - `version`: The version number of the content pack. If it gets updated a the "new version"-icon will be shown in `Select content` > `DOWNLOAD CONTENT`. Since custom content packs can not be published from within Valkyrie you will need to manually update this version number if your content pack has been updated and you want user to see that the new version is available.
+  - `name.English`: The name of the content pack in English. You can add other language names with similar formatting e.g. `name.Spanish`. Available languages of Valkyrie can be found [here](https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/text) (language names before `.txt` file endings).
   - `description.English`: The description of the content pack in English.
 
 ## content pack icon
