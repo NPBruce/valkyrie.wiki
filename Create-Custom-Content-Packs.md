@@ -164,8 +164,8 @@ image="img/Crn"
 ## Containerize all your files as .valkyrieContentPack
 After all your .ini files and images are ready you need to pack them as a `.zip` using a packing tool (e.g. https://www.7-zip.org/). After the file has been packed rename the `.zip` file extension to `.valkyrieContentPack`.
 
-## Final file structure for GitHub
-The final file structure in GitHub needs to contain:
+## Upload content pack data to GitHub
+The final file structure that you need to upload to a new GitHub repository will look like this:
 1. A `.ini` file with a unique name that is the same as the repositories name.
 1. A `.valkyrieContentPack` file that contains all the content pack data.
 1. A content pack image that is linked in `.ini` file from step 1.
