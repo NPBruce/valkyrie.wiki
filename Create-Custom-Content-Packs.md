@@ -3,7 +3,7 @@ Content creators can create scenarios that contain custom content such as new ti
 
 Valkyrie allows to [create custom content packs](https://github.com/NPBruce/valkyrie/wiki/Content-Example). Those content packs can later be published on GitHub to be available in Valkyrie automatically.
 
-Using this method Valkyrie can be expanded with other games as well (e.g. a [DooM 2016](https://github.com/Neuntoter82/Doom_2016_Mod/tree/main) custom content pack is already available).
+Using this method Valkyrie can be expanded with other games as well as long as they are based on similar systems as Descent 2nd Edition and Mansions of Madness. E.g. A [DooM 2016](https://github.com/Neuntoter82/Doom_2016_Mod/tree/main) custom content pack is already available.
 
 # Custom content pack creation
 To create a custom content you need to create some basic files and afterwards put them to a container file:
