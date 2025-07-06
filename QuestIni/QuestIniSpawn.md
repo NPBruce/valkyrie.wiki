@@ -8,6 +8,9 @@ The monster type or another Spawn component.  This can be a space separated list
 ### traits
 A space separated list of traits to fetch a random monster by.  A monster type will be chosen randomly that matches all of the provided traits (not required if list is empty).  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
 
+### Prevent that random monsters appear again
+See [this](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideSpawn#prevent-random-monsters-appear-again-as-duplicate)
+
 ### traitpool
 A space separated list of traits to fetch a random monster by.  A monster type will be chosen randomly that matches one of the provided traits (not required if list is empty).  If this is used in combination with specific placement it is recommended to use a size trait (small, medium, huge, massive).
 
