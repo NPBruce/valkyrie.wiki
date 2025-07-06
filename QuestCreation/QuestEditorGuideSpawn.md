@@ -50,6 +50,14 @@ A list of monster types to use.  The game will match the first in the list that 
 
 A list of traits that the randomly selected monster type must match.  This is only used if no specified types are available.  It is recommended to use a size trait if you are using MPlaces.
 
+### Prevent random monsters appear again as duplicate
+To prevent that a monster group appears again when it is set as random monster group using traits you need to add the group types you would like to exclude using the **Types** definition.
+
+See this example below from the Lair of the Wyrm campaign:
+
+<img width="815" height="935" alt="Image" src="https://github.com/user-attachments/assets/c19210fa-3fe8-4d2b-8279-62393e2627d4" />
+
+In this example the random monster will be off type `Hot` or `Cave` but it will not spawn any monster of the types above (including random types of other open groups that have spawned before.
 
 ## Trait pool
 
