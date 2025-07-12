@@ -1,12 +1,12 @@
 ## Find log files
 Log files can be found at the following locations:
 
-|Operating system|Location
+|Operating system|Log file folder|Log file path
 |--|--|
 |Android| On Android all logging just goes into the general log stream. There is currently no additional logging file location available.
-|Linux| `/home/username/.config/unity3d/NA/Valkyrie/Player.log`
-|Mac| `~/Library/Logs/Unity/Player.log`
-|Windows| ``%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt``
+|Linux|| `/home/username/.config/unity3d/NA/Valkyrie/Player.log`
+|Mac|`/home/username/.config/unity3d/NA/Valkyrie`| `~/Library/Logs/Unity/Player.log`
+|Windows|`%LOCALAPPDATA%Low\NA\Valkyrie`| `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
 
 
 ## Black screen on startup
