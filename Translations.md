@@ -85,6 +85,7 @@ next you want add translate
 A scenario example is available here : https://drive.google.com/open?id=1C2x_lnVFHzRpt9JmsKC6c1B8XNCIcT3l
 
 # Translation best practices
+The following rules help scenario translators to translate your scenarios more easily.
 
 ## Prevent repeated texts using qst variable
 If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot.
