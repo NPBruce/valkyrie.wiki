@@ -50,9 +50,45 @@ Localization.French.txt
 ...
 ```
 
-If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all double values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like "Continue".
+## Prevent repeated texts using qst variable
+If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like `Continue` for the event continue button or even longer texts that are repeated in events.
 
-**To replace Pictures and audio content** (supported in V2.2)
+Instead of this
+```
+.,English
+ContinueButton,Continue
+EventStartRound.button1,Continue
+EventEndRound.button1,Continue
+TokenSearch2Players1.button1,Continue
+TokenSearch2Players2.button1,Continue
+TokenSearch3Players.button1,Continue
+TokenSearch4Players.button1,Continue
+```
+Use this: 
+```
+.,English
+ContinueButton,Continue
+EventStartRound.button1,{qst:ContinueButton}
+EventEndRound.button1,{qst:ContinueButton}
+TokenSearch2Players1.button1,{qst:SearchButton}
+TokenSearch2Players2.button1,{qst:SearchButton}
+TokenSearch3Players.button1,{qst:SearchButton}
+TokenSearch4Players.button1,{qst:SearchButton}
+```
+
+## Use variables for numbers
+For any balancing related numbers in a text ensure to use variables in texts to prevent that you need to change a number in multiple files.
+
+Instead of this
+```
+GoldFound.text,You gained 25 Gold.
+```
+Use this: 
+```
+GoldFound.text,You gained {var:GoldFoundAmount} Gold.
+```
+
+## To replace Pictures and audio content** (supported in V2.2)
 
 You can add translation for your audio and pictures by adding a new directory per languages in your scenario directory.
 Files should have the exact same name as the file they should replace.
