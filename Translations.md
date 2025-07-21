@@ -51,7 +51,7 @@ Localization.French.txt
 ```
 
 ## Prevent repeated texts using qst variable
-If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like `Continue` for the event continue button or even longer texts that are repeated in events.
+If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like `Continue` for the event continue button.
 
 Instead of this
 ```
@@ -75,6 +75,47 @@ TokenSearch2Players2.button1,{qst:SearchButton}
 TokenSearch3Players.button1,{qst:SearchButton}
 TokenSearch4Players.button1,{qst:SearchButton}
 ```
+
+You can also use this for longer texts.
+
+Before:
+```
+TokenPedestalRedSet1.text,"<i>This plain stone pedestal stands approximately four feet in height.  The flat surface at the top of the pedestal looks like it was designed to support a heavy object.</i>\n\nAs an action, an adjacent hero carrying a bust may place that bust on the pedestal."
+TokenPedestalWhiteSet1.text,"<i>This plain stone pedestal stands approximately four feet in height.  The flat surface at the top of the pedestal looks like it was designed to support a heavy object.</i>\n\nAs an action, an adjacent hero carrying a bust may place that bust on the pedestal."
+TokenPedestalBlueSet1.text,"<i>This plain stone pedestal stands approximately four feet in height.  The flat surface at the top of the pedestal looks like it was designed to support a heavy object.</i>\n\nAs an action, an adjacent hero carrying a bust may place that bust on the pedestal."
+```
+
+After
+
+```
+TokenPedestal,"<i>This plain stone pedestal stands approximately four feet in height.  The flat surface at the top of the pedestal looks like it was designed to support a heavy object.</i>\n\nAs an action, an adjacent hero carrying a bust may place that bust on the pedestal."
+TokenPedestalRedSet1.text,{qst:TokenPedestal}
+TokenPedestalWhiteSet1.text,{qst:TokenPedestal}
+TokenPedestalBlueSet1.text,{qst:TokenPedestal}
+```
+
+You can also use this to only replace parts of the text:
+
+Before:
+```
+Spawn9BReinforceNaga.text,"<i>Something large and menacing approaches from one of the nearby chambers!</i>\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceNaga.button1,Continue
+Spawn9BReinforceWendigo.text,"<i>Something large and menacing approaches from one of the nearby chambers!</i>\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceWendigo.button1,Continue
+Spawn9BReinforceArachyura.text,"<i>Something large and menacing approaches from one of the nearby chambers!</i>\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceArachyura.button1,Continue
+Spawn9BReinforceMerriod.text,"<i>Something large and menacing approaches from one of the nearby chambers!</i>\n\nPlace a {type} on 9B as shown, respecting group limits."
+```
+
+After:
+```
+SomethingApproach,<i>Something large and menacing approaches from one of the nearby chambers!</i>
+Spawn9BReinforceNaga.text,"{qst:SomethingApproach}\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceWendigo.text,"{qst:SomethingApproach}\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceArachyura.text,"{qst:SomethingApproach}\n\nPlace a {type} on 9B as shown, respecting group limits."
+Spawn9BReinforceMerriod.text,"{qst:SomethingApproach}\n\nPlace a {type} on 9B as shown, respecting group limits."
+```
+
 
 ## Use variables for numbers
 For any balancing related numbers in a text ensure to use variables in texts to prevent that you need to change a number in multiple files.
