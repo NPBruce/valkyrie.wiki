@@ -50,6 +50,40 @@ Localization.French.txt
 ...
 ```
 
+## To replace Pictures and audio content
+
+You can add translation for your audio and pictures by adding a new directory per languages in your scenario directory.
+Files should have the exact same name as the file they should replace.
+
+Example:
+You create scenario in your native language (this would be the default language for your scenario)
+
+```
+-- [Scenario1]
+----- quest.ini (default language - your native language)`
+----- events.ini (path to file)`
+----- UI.ini (path to file)`
+----- sound1.ogg (your native language)`
+----- image1.jpg (your native language)`
+```
+
+next you want add translate
+
+```
+-- [Scenario1]
+----- quest.ini (default language - your native language, add new language)
+----- events.ini (path to file)
+----- UI.ini (path to file)
+----- sound1.ogg (your native language)
+----- image1.jpg (your native language)
+----- [New language] (example Spanish, create new folder "Spanish")
+--------- sound1.ogg (add file)
+--------- image1.jpg (add file)
+```
+
+A scenario example is available here : https://drive.google.com/open?id=1C2x_lnVFHzRpt9JmsKC6c1B8XNCIcT3l
+
+Translation best practices:
 ## Prevent repeated texts using qst variable
 If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like `Continue` for the event continue button.
 
@@ -128,36 +162,3 @@ Use this:
 ```
 GoldFound.text,You gained {var:GoldFoundAmount} Gold.
 ```
-
-## To replace Pictures and audio content** (supported in V2.2)
-
-You can add translation for your audio and pictures by adding a new directory per languages in your scenario directory.
-Files should have the exact same name as the file they should replace.
-
-Example:
-You create scenario in your native language (this would be the default language for your scenario)
-
-```
--- [Scenario1]
------ quest.ini (default language - your native language)`
------ events.ini (path to file)`
------ UI.ini (path to file)`
------ sound1.ogg (your native language)`
------ image1.jpg (your native language)`
-```
-
-next you want add translate
-
-```
--- [Scenario1]
------ quest.ini (default language - your native language, add new language)
------ events.ini (path to file)
------ UI.ini (path to file)
------ sound1.ogg (your native language)
------ image1.jpg (your native language)
------ [New language] (example Spanish, create new folder "Spanish")
---------- sound1.ogg (add file)
---------- image1.jpg (add file)
-```
-
-A scenario example is available here : https://drive.google.com/open?id=1C2x_lnVFHzRpt9JmsKC6c1B8XNCIcT3l
