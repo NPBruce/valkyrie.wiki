@@ -86,7 +86,10 @@ A scenario example is available here : https://drive.google.com/open?id=1C2x_lnV
 # Translation best practices
 
 ## Prevent repeated texts using qst variable
-If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot like `Continue` for the event continue button.
+If a scenario has only the master file and no child files, it is a good idea to rework the master file and replace all duplicate values with `{qst:<key>}` references and add new lines with unique keys for values that appear a lot.
+
+### Replace single duplicate words
+One example could be replacing the `Continue` for the event continue button.
 
 Instead of this
 ```
@@ -111,6 +114,7 @@ TokenSearch3Players.button1,{qst:SearchButton}
 TokenSearch4Players.button1,{qst:SearchButton}
 ```
 
+### Replace duplicate text passages
 You can also use this for longer texts.
 
 Before:
@@ -129,6 +133,7 @@ TokenPedestalWhiteSet1.text,{qst:TokenPedestal}
 TokenPedestalBlueSet1.text,{qst:TokenPedestal}
 ```
 
+### Replace partially duplicate text passages
 You can also use this to only replace parts of the text:
 
 Before:
