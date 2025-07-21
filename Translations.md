@@ -7,7 +7,7 @@
   - [Valkyrie](#valkyrie)
   - [MoM Packs](#mom-packs)
   - [Scenarios/Quests](#scenariosquests)
-  - [Scenarios/Quests](#Translation-best-practices)
+  - [Translation best practices](#Translation-best-practices)
 
 <!-- /code_chunk_output -->
 
