@@ -11,6 +11,7 @@ To update quest format number you need to change variable `public const int CURR
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
+| 19     | 3.0.0           | -               |
 | 18     | 2.5.4           | -               |
 | 17     | 2.5.2           | -               |
 | 15     | 2.5.0           | -               |
@@ -28,6 +29,9 @@ To update quest format number you need to change variable `public const int CURR
 | 2      | 0.8.2           | 1.1             |
 | 1      | 0.7             | 1.1             |
 | 0      | -               | 0.9             |
+
+# Format 19
+* Added support of [remote custom content packs](https://github.com/NPBruce/valkyrie/wiki/Create-Custom-Content-Packs).
 
 # Format 18
 * MoM1CK pack no longer assumed to be required
