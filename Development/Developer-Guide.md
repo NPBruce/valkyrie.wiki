@@ -18,7 +18,7 @@ This branch is where all non critical bugs and features are done.  As a general 
 All releases are tagged when built and uploaded.  Once an upload is made the version must be changed and a new tag created if any changes are required.
 
 ## Versions
-To update the Valkyrie version you need to update the number in file `\unity\Assets\Resources\version.txt` to a version number format (e.g. 2.6.4 or 2.6.4a).
+To update the Valkyrie version you need to update the number in file `\unity\Assets\Resources\version.txt` to a version number format (e.g. 2.6.4 or 2.6.4a) and the same for `\unity\Assets\Resources\prod_version.txt`.
 
 
 ### Major Versions
