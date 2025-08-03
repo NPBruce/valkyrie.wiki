@@ -102,7 +102,7 @@ The unity project can be built in unity manually. To debug click on `Project/Ass
 ## Release
 After the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)) ran successfully you can use the created artifacts for a GitHub Release.
 
-Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this article](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).
+**Keep in mind that for a new Release also the release number needs to be increased in Vakyrie code files. For more details see [this details below](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#release).**
 
 When running the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)) you can decide to create a release automatically by checking checkbox `Create release`. By checking checkbox `Draft release` the release will be marked as draft and checkbox `Pre release` to decide if the release is a pre-release (see more information on those two states [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)).
 
