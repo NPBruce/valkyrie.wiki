@@ -106,7 +106,7 @@ After the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeli
 
 When running the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)) you can decide to create a release automatically by checking checkbox `Create release`. By checking checkbox `Draft release` the release will be marked as draft and checkbox `Pre release` to decide if the release is a pre-release (see more information on those two states [here](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)).
 
-![grafik](https://github.com/user-attachments/assets/e110921b-0a08-4145-961a-8e2547d15f3a)
+<img width="412" height="283" alt="grafik" src="https://github.com/user-attachments/assets/de8d8737-8ad0-4ddf-89a2-c5e6eba26bb4" />
 
 If you want to create a new release manually you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
