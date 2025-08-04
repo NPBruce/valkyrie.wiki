@@ -1,6 +1,8 @@
 # What are custom content packs / community content packs?
 Content creators can create scenarios that contain custom content such as new tiles and characters that are not included as default content in Valkyrie.
 
+These content packs can be created for Descent 2nd Edition and Mansions of Madness 2nd Edition.
+
 Valkyrie allows to [create custom content packs](https://github.com/NPBruce/valkyrie/wiki/Content-Example). Those content packs can later be published on GitHub to be available in Valkyrie automatically.
 
 Using this method Valkyrie can be expanded with other games as well as long as they are based on similar systems as Descent 2nd Edition and Mansions of Madness. E.g. A [DooM 2016](https://github.com/Neuntoter82/Doom_2016_Mod/tree/main) custom content pack is already available.
