@@ -129,7 +129,7 @@ pps=104
 image="img/X"
 ```
 
-## Specify the correct tile size
+### Specify the correct tile size
 Regarding tile sizing please check the information in the [tiles manual](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile).
 
 The .ini files have to be structured the same as the default content packs. You can find example of the default content packs here:
