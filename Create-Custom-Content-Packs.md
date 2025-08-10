@@ -129,6 +129,8 @@ pps=104
 image="img/X"
 ```
 
+Regarding tile sizing please check the information in the [tiles manual](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile).
+
 The .ini files have to be structured the same as the default content packs. You can find example of the default content packs here:
 - For Descent 2nd Edition: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/D2E
 - For Mansions of Madness: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/MoM
