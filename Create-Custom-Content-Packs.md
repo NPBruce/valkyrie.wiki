@@ -205,7 +205,7 @@ id=D1ED
 type=D2ECustom
 ```
 
-<img width="1322" height="529" alt="grafik" src="https://github.com/user-attachments/assets/d75ed4a4-d78e-4736-a717-e7c759538de7" />
+<img alt="customContentPackLocalExample" src="https://github.com/user-attachments/assets/d75ed4a4-d78e-4736-a717-e7c759538de7" />
 
 ## Upload content pack data to GitHub
 The final file structure that you need to upload to a new GitHub repository will look like this:
