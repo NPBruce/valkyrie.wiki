@@ -150,7 +150,16 @@ File examples for content could be:
    - tokens_monsters.ini
 
 ### Tiles and tile size
-Regarding definition of the correct size of a tile please check the information in the [tiles manual](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile).
+Regarding definition of the correct size of a tile you need to ensure the attribute `pps` is set correctly. This attribute is pixels per square. Squares are D2E squares, there are 3.5 squares in a short MoM tile side. In short, set the `pps` number to the number of pixels on the short side /3.5
+
+```
+[TileSideD1X]
+name="X"
+top=300
+left=300
+pps=104
+image="img/X"
+```
 
 ## Images
 If you linked any images (only `.png` is allowed as file format) in your .ini files you need to put them a the same folder (or better in a subfolder called `img`) with correct path.
