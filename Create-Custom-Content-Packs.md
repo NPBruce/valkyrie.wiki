@@ -129,9 +129,6 @@ pps=104
 image="img/X"
 ```
 
-### Specify the correct tile size
-Regarding tile sizing please check the information in the [tiles manual](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile).
-
 The .ini files have to be structured the same as the default content packs. You can find example of the default content packs here:
 - For Descent 2nd Edition: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/D2E
 - For Mansions of Madness: https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/content/MoM
@@ -151,6 +148,9 @@ File examples for content could be:
    - tokens.ini
    - tokens_items.ini
    - tokens_monsters.ini
+
+### Tiles and tile size
+Regarding definition of the correct size of a tile please check the information in the [tiles manual](https://github.com/NPBruce/valkyrie/wiki/QuestIniTile).
 
 ## Images
 If you linked any images (only `.png` is allowed as file format) in your .ini files you need to put them a the same folder (or better in a subfolder called `img`) with correct path.
