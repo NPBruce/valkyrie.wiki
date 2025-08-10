@@ -172,6 +172,29 @@ After all your "manifest .ini"-file, other `.ini`-files and images are ready you
 
 ![grafik](https://github.com/user-attachments/assets/3c12f3e7-762b-4bf7-9a00-6050853f5afc)
 
+## Test the content pack locally
+When content pack is packed and ready you can test by placing it in the following folder depending on your operating system:
+
+| Platform  | Example Path |
+|--|--|
+| Windows | `%USERPROFILE%\AppData\Roaming\Valkyrie\Download\ContentPacks`<br>*(e.g., `C:\Users\John\AppData\Roaming\Valkyrie\Download\ContentPacks`)* 
+| Linux   | `~/.config/Valkyrie/Download/ContentPacks` 
+| macOS   | `~/Library/Application Support/Valkyrie/Download/ContentPacks` 
+| Android | `/storage/emulated/0/Android/data/com.valkyrie/files/Download/ContentPacks` *(may vary depending on app storage location)* 
+
+Create a file called `manifest.ini` in the same folder (if it does not exist yet) and add the content of your content pack definition data to the file. Ensure to replace [ContentPack] with a unique name (e.g. `DescentFirstEditionTiles`)  E.g. it could look like this afterwards:
+
+```
+[DescentFirstEditionTiles]
+name=Descent: Journeys in the Dark 1st Edition- Tile Pack
+description=Descent: Journeys in the Dark 1st Edition Tiles
+image="img/D1E"
+id=D1ED
+type=D2ECustom
+```
+
+<img width="1322" height="529" alt="grafik" src="https://github.com/user-attachments/assets/d75ed4a4-d78e-4736-a717-e7c759538de7" />
+
 ## Upload content pack data to GitHub
 The final file structure that you need to upload to a new GitHub repository will look like this:
 1. A `.ini` file with a unique name that is the same as the repositories name.
