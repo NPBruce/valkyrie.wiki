@@ -161,6 +161,8 @@ pps=104
 image="img/X"
 ```
 
+Also keep in mind that if the tiles are print on demand you need to provide the users a way to print those (e.g. a PDF file that you link somewhere on GitHub).
+
 ## Images
 If you linked any images (only `.png` is allowed as file format) in your .ini files you need to put them a the same folder (or better in a subfolder called `img`) with correct path.
 
