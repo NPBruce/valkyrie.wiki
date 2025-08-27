@@ -15,6 +15,7 @@ Translate the following text  from translate.txt from english to german.
    - Proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
 
 - Do not add any line breaks.
+- Do not add any trailing or leading spaces
 
 2. Skip transformations if the text is:
    - Empty
