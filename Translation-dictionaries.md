@@ -33,8 +33,13 @@ If possible use a dictionary from the dictionary.csv file attached.
 
 # Descent Translation dictionary
 
-|on 1A                                                                            |auf 1A                                                                                                                           
+<details>
+
+<summary>Click here to expand the table</summary>
+
+|English|German|
 |-|-|
+|on 1A                                                                            |auf 1A                                                                                                                           
 |on 1B                                                                            |auf 1B                                                                                                                            |
 |on 2A                                                                            |auf 2A                                                                                                                            |
 |on 2B                                                                            |auf 2B                                                                                                                            |
@@ -1099,4 +1104,16 @@ If possible use a dictionary from the dictionary.csv file attached.
 
 
 
+
+</details>
+
 # Mansions of Madness Translation dictionary
+
+<details>
+
+<summary>Click here to expand the table</summary>
+
+|English|German|
+|-|-|
+
+</details>
