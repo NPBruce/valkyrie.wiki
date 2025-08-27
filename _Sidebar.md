@@ -50,7 +50,7 @@
     * [UI](https://github.com/NPBruce/valkyrie/wiki/QuestIniUI)
 * [Custom Content Pack Creation](https://github.com/NPBruce/valkyrie/wiki/Create-Custom-Content-Packs)
 * [Translations](https://github.com/NPBruce/valkyrie/wiki/Translations)
-  * [Translation dictionaries](https://github.com/NPBruce/valkyrie/wiki/Translation-dictionaries)
+  * [Translation dictionaries](https://github.com/NPBruce/valkyrie/wiki/Translation-dictionaries-and-AI-translation)
 * [Troubleshooting](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
 * Tutorials
   * [Images](https://github.com/NPBruce/valkyrie/wiki/TutorialImages)
