@@ -33,8 +33,8 @@ If possible use a dictionary from the dictionary.csv file attached.
 
 # Descent Translation dictionary
 
-|on 1A                                                                            |auf 1A                                                                                                                            |
-|---------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
+|on 1A                                                                            |auf 1A                                                                                                                           
+|-|-|
 |on 1B                                                                            |auf 1B                                                                                                                            |
 |on 2A                                                                            |auf 2A                                                                                                                            |
 |on 2B                                                                            |auf 2B                                                                                                                            |
