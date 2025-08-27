@@ -3,29 +3,32 @@ When translating content you can use the dictionaries on the bottom of this page
 
 This can also be helpful when using AI tools for translation:
 1. Copy the dictionary content and add save it as CSV file.
-2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `dictionary.csv`) and a .txt that contains your text to translate (e.g. `translate.txt`) and use a prompt like this for translation:
+2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `dictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
+
+## AI translation prompt
 ```
 You are a translation expert.
 
-Translate the following text  from translate.txt from english to german.
+Translate the following text  from localization.english.txt from English to German.
 
-1. Preserve:
-   - Placeholders (e.g., `{type}`, `{heart}`, `{var:StartXpNormal}`).
-   - HTML or formatting tags (e.g., `<i>`, `<b>`, `\n`).
-   - Proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
-
+1. General translation rules
+- Preserve placeholders (e.g., `{type}`, `{heart}`, `{var:StartXpNormal}`).
+- Preserve HTML or formatting tags (e.g., `<i>`, `<b>`, `\n`).
+- Preserve proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
 - Do not add any line breaks.
 - Do not add any trailing or leading spaces
 
-2. Skip transformations if the text is:
-   - Empty
-   - Contains only symbols (e.g., `|||`)   
+2. Skip rules
+- Skip changes if the text is empty or contains only symbols (e.g., `|||`)   
+- Preserve all original line breaks, order, and structure.
+- Preserve quotation marks (e.g. ")
+
+3. Language specific translation rules for German language
 - Adjust pronouns:  
   - `You` → `Ihr` (subject)
 - Maintain imperative mood for instructions:  
   - `Place` → `Platziert`
   - `Enter` → `Betretet`
-- Preserve all original line breaks, order, and structure.
 
 As an answer only return the translated text.
 
