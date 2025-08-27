@@ -2,8 +2,8 @@
 When translating content you can use the dictionaries on the bottom of this page for translations of common wording.
 
 This can also be helpful when using AI tools for translation:
-1. Copy the dictionary content below and add save it as CSV file (e.g. use an [online converter](https://www.convertcsv.com/html-table-to-csv.htm)).
-2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `dictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
+1. Download dictionary .csv file below for Descent or Mansions of Madness.
+2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `MansionsOfMadness_LocalizationDictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
 
 ## AI translation prompt
 ```
