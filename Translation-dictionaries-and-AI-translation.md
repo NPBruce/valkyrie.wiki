@@ -30,9 +30,11 @@ Translate the following text  from localization.english.txt from English to Germ
   - `Place` → `Platziert`
   - `Enter` → `Betretet`
 
-As an answer only return the translated text.
-
+4. Translation dictionary
 If possible use a dictionary from the dictionary.csv file attached.
+
+5. Return format
+As an answer only return the translated text.
 ```
 
 # Descent Translation dictionary
