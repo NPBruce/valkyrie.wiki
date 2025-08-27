@@ -2,7 +2,7 @@
 When translating content you can use the dictionaries on the bottom of this page for translations of common wording.
 
 This can also be helpful when using AI tools for translation:
-1. Download dictionary .csv file below for Descent or Mansions of Madness.
+1. Open the download dictionary .csv file below for Descent or Mansions of Madness and download it (see image below).
 <img width="825" height="282" alt="downloadFileFromGitHubImage" src="https://github.com/user-attachments/assets/50d34fb0-1406-413f-bd44-c399d0f9ca34" />
 
 2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `MansionsOfMadness_LocalizationDictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
