@@ -2,7 +2,7 @@
 When translating content you can use the dictionaries on the bottom of this page for translations of common wording.
 
 This can also be helpful when using AI tools for translation:
-1. Copy the dictionary content and add save it as CSV file.
+1. Copy the dictionary content below and add save it as CSV file (e.g. use an [online converter](https://www.convertcsv.com/html-table-to-csv.htm)).
 2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `dictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
 
 ## AI translation prompt
@@ -43,8 +43,8 @@ As an answer only return the translated text.
 
 <summary>Click here to expand the table</summary>
 
-|English|German|
-|-|-|
+|English|German|Spanish|Italian|Portugese|French|Chinese|Czech|Japanse|Korean|Polish|Russian
+|-|-|-|-|-|-|-|-|-|-|-|-|
 |on 1A                                                                            |auf 1A                                                                                                                           
 |on 1B                                                                            |auf 1B                                                                                                                            |
 |on 2A                                                                            |auf 2A                                                                                                                            |
@@ -1119,7 +1119,8 @@ As an answer only return the translated text.
 
 <summary>Click here to expand the table</summary>
 
-|English|German|
-|-|-|
+
+|English|German|Spanish|Italian|Portugese|French|Chinese|Czech|Japanse|Korean|Polish|Russian
+|-|-|-|-|-|-|-|-|-|-|-|-|
 
 </details>
