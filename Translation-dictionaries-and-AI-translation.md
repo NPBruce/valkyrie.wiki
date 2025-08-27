@@ -6,7 +6,7 @@ This can also be helpful when using AI tools for translation:
 <img width="825" height="282" alt="downloadFileFromGitHubImage" src="https://github.com/user-attachments/assets/50d34fb0-1406-413f-bd44-c399d0f9ca34" />
 
 2. Then in your AI tool (e.g. ChatGPT) attach the CSV file (e.g. `MansionsOfMadness_LocalizationDictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`).
-3. Then use a prompt like the following for translation. Ensure to update translation language information (`from English to German`) and game information regarding Descent or Mansions of Madness in the prompt (`from the "MansionsOfMadness_LocalizationDictionary.csv"`):
+3. Then use a prompt like the following for translation. Ensure to update translation language information (`from English to German`) and csv file name (`from the "MansionsOfMadness_LocalizationDictionary.csv"`):
 
 ## AI translation prompt
 ```
