@@ -39,9 +39,11 @@ As an answer only return the translated text.
 
 # Descent Translation dictionary
 You can find the dictionary for Descent translation here:
+
 https://github.com/NPBruce/valkyrie/blob/master/docs/translation/Descent_LocalizationDictionary.csv
 
 
 # Mansions of Madness Translation dictionary
 You can find the dictionary for Descent translation here:
+
 https://github.com/NPBruce/valkyrie/blob/master/docs/translation/MansionsOfMadness_LocalizationDictionary.csv
