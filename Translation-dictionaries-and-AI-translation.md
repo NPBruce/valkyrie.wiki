@@ -57,9 +57,11 @@ Updates or adding new content to the dictionary files is always welcome. You can
 Please ensure that the values in the csv file are always encapsulated in quotes:
 
 **Do**
+
 ﻿"English","German","Spanish","Italian","Portuguese","French","Chinese","Czech","Japanese","Korean","Polish","Russian"
 "on 1A","auf 1A",,,,,,,,,,
 
 **Don't do**
+
 English,German,Spanish,Italian,Portuguese,French,Chinese,Czech,Japanese,Korean,Polish,Russian
 on 1A,auf 1A,,,,,,,,,,
