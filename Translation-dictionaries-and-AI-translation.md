@@ -1122,5 +1122,6 @@ As an answer only return the translated text.
 
 |English|German|Spanish|Italian|Portugese|French|Chinese|Czech|Japanse|Korean|Polish|Russian
 |-|-|-|-|-|-|-|-|-|-|-|-|
+|No data here yet|
 
 </details>
