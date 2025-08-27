@@ -50,3 +50,16 @@ https://github.com/NPBruce/valkyrie/blob/master/docs/translation/Descent_Localiz
 You can find the dictionary for Descent translation here:
 
 https://github.com/NPBruce/valkyrie/blob/master/docs/translation/MansionsOfMadness_LocalizationDictionary.csv
+
+# Dictionary updates
+Updates or adding new content to the dictionary files is always welcome. You can open a Pull requests or GitHub issue to post the updates and a project administrator will validate them afterwards.
+
+Please ensure that the values in the csv file are always encapsulated in quotes:
+
+**Do**
+﻿"English","German","Spanish","Italian","Portuguese","French","Chinese","Czech","Japanese","Korean","Polish","Russian"
+"on 1A","auf 1A",,,,,,,,,,
+
+**Don't do**
+English,German,Spanish,Italian,Portuguese,French,Chinese,Czech,Japanese,Korean,Polish,Russian
+on 1A,auf 1A,,,,,,,,,,
