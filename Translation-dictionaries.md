@@ -2,7 +2,7 @@
 When translating content you can use the dictionaries on the bottom of this page for translations of common wording.
 
 This can also be helpful when using AI tools for translation:
-1. Can also copy this content and add save it as CSV file.
+1. Copy the dictionary content and add save it as CSV file.
 2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `dictionary.csv`) and a .txt that contains your text to translate (e.g. `translate.txt`) and use a prompt like this for translation:
 ```
 You are a translation expert.
