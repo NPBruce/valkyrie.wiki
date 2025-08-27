@@ -84,6 +84,9 @@ next you want add translate
 
 A scenario example is available here : https://drive.google.com/open?id=1C2x_lnVFHzRpt9JmsKC6c1B8XNCIcT3l
 
+# AI translation
+See [this article](https://github.com/NPBruce/valkyrie/wiki/Translation-dictionaries-and-AI-translation) for more information how to use AI for translation.
+
 # Translation best practices
 The following rules help scenario translators to translate your scenarios more easily.
 
