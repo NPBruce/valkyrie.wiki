@@ -1,16 +1,3 @@
-
-<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
-
-<!-- code_chunk_output -->
-
-- [Translations](#translations)
-  - [Valkyrie](#valkyrie)
-  - [MoM Packs](#mom-packs)
-  - [Scenarios/Quests](#scenariosquests)
-  - [Translation best practices](#Translation-best-practices)
-
-<!-- /code_chunk_output -->
-
 # Translations
 This article explains how to create translations for the Valkyrie app itself and for scenarios/quests.
 
