@@ -41,7 +41,7 @@ As an answer only return the translated text.
 ```
 
 ## AI translation tricks
-Sometimes the translation files are very big which causes many AI engines to fail or start hallucinating. In this case try to split the translation file into multiple smaller ones (e.g. take line 1-200,201-400...) and then try with those files instead. 
+Sometimes the translation files are very big which causes many AI engines to fail or start hallucinating. In this case try to split the translation file into multiple smaller ones (e.g. take line `1-200`, `201-400`...) and then try with those files instead. 
 
 # Descent Translation dictionary
 You can find the dictionary for Descent translation here:
