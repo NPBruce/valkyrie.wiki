@@ -5,25 +5,26 @@ This can also be helpful when using AI tools for translation:
 1. Open the download dictionary .csv file below for Descent or Mansions of Madness and download it (see image below).
 <img width="825" height="282" alt="downloadFileFromGitHubImage" src="https://github.com/user-attachments/assets/50d34fb0-1406-413f-bd44-c399d0f9ca34" />
 
-2. Then in your AI tool (e.g. ChatGPT) upload the CSV file (e.g. `MansionsOfMadness_LocalizationDictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`) and use a prompt like this for translation:
+2. Then in your AI tool (e.g. ChatGPT) attach the CSV file (e.g. `MansionsOfMadness_LocalizationDictionary.csv`) and a .txt that contains your text to translate (e.g. `localization.english.txt`).
+3. Then use a prompt like the following for translation (ensure to update language information and game information regarding Descent or Mansions of Madness in the prompt):
 
 ## AI translation prompt
 ```
 You are a translation expert.
 
-Translate the following text  from localization.english.txt from English to German.
+Translate the following text from the attached file "localization.english.txt" from English to German.
 
 1. General translation rules
 - Preserve placeholders (e.g., `{type}`, `{heart}`, `{var:StartXpNormal}`).
 - Preserve HTML or formatting tags (e.g., `<i>`, `<b>`, `\n`).
 - Preserve proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
 - Do not add any line breaks.
-- Do not add any trailing or leading spaces
+- Do not add any trailing or leading spaces.
 
 2. Skip rules
-- Skip changes if the text is empty or contains only symbols (e.g., `|||`)
+- Skip changes if the text is empty or contains only symbols (e.g., `|||`).
 - Preserve all original line breaks, order, and structure.
-- Preserve quotation marks (e.g. ")
+- Preserve quotation marks (e.g. ").
 
 3. Language specific translation rules for German language
 - Adjust pronouns:
@@ -33,7 +34,7 @@ Translate the following text  from localization.english.txt from English to Germ
   - `Enter` → `Betretet`
 
 4. Translation dictionary
-If possible use a dictionary from the dictionary.csv file attached.
+If possible use a dictionary from the "MansionsOfMadness_LocalizationDictionary.csv" file attached.
 
 5. Return format
 As an answer only return the translated text.
