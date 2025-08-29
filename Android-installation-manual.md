@@ -4,6 +4,9 @@ Valkyrie needs to import data from the official apps from Descent 2nd Edition an
 The import of files differs depending on the Android version you have on your device.
 
 ## Android 11 and higher
+> If your Android tablet does only support 64-Bit apps Valkyrie is **currently not compatible**. In this case the following error message will appear:
+`The application was not installed because it is incompatible with your tablet.`
+
 On Android 11 and higher you can not import data from the official apps. Instead you need to copy the import data to Valkyrie manually.
 
 1. Create a folder called `Valkyrie` in your Android device main folder using a File Explorer App (e.g. [Total Commander](https://play.google.com/store/apps/details?id=com.ghisler.android.TotalCommander&hl=de)).
