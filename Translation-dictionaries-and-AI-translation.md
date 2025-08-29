@@ -18,7 +18,7 @@ Translate the following text from the attached file "localization.english.txt" f
 - Preserve placeholders (e.g., `{type}`, `{heart}`, `{var:StartXpNormal}`).
 - Preserve HTML or formatting tags (e.g., `<i>`, `<b>`, `\n`).
 - Preserve proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
-- Preserve programming references (e.g., 'EventName.buttonX,…', 'EventName.text,…', 'quest.description,', 'UIIntroductionText.uitext,')
+- Preserve programming references (e.g., 'EventName.buttonX,', 'EventName.text,', 'quest.description,', 'UIIntroductionText.uitext,')
 - Do not add any line breaks.
 - Do not add any trailing or leading spaces.
 
