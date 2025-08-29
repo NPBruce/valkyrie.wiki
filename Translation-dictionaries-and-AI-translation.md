@@ -18,6 +18,7 @@ Translate the following text from the attached file "localization.english.txt" f
 - Preserve placeholders (e.g., `{type}`, `{heart}`, `{var:StartXpNormal}`).
 - Preserve HTML or formatting tags (e.g., `<i>`, `<b>`, `\n`).
 - Preserve proper nouns (e.g., `"Ettin"`, `"Chaos-Pool"`).
+- Preserve programming references (e.g., 'EventName.buttonX,…', 'EventName.text,…', 'quest.description,', 'UIIntroductionText.uitext,')
 - Do not add any line breaks.
 - Do not add any trailing or leading spaces.
 
@@ -34,14 +35,14 @@ Translate the following text from the attached file "localization.english.txt" f
   - `Enter` → `Betretet`
 
 4. Translation dictionary
-If possible use a dictionary from the "MansionsOfMadness_LocalizationDictionary.csv" file attached.
+If possible, use a dictionary from the "MansionsOfMadness_LocalizationDictionary.csv" file attached.
 
 5. Return format
-As an answer only return the translated text.
+As an answer, only return the translated text.
 ```
 
 ## AI translation tricks
-Sometimes the translation files are very big which causes many AI engines to fail or start hallucinating. In this case try to split the translation file into multiple smaller ones (e.g. take line `1-200`, `201-400`...) and then try with those files instead. 
+Sometimes the translation files are very big, which causes many AI engines to fail or start hallucinating. In this case, try splitting the translation file into multiple smaller ones (e.g., take lines `1-200`, `201-400`, etc.) and then try using those files instead. 
 
 # Descent Translation dictionary
 You can find the dictionary for Descent translation here:
@@ -50,12 +51,12 @@ https://github.com/NPBruce/valkyrie/blob/master/docs/translation/Descent_Localiz
 
 
 # Mansions of Madness Translation dictionary
-You can find the dictionary for Descent translation here:
+You can find the dictionary for Mansions of Madness translation here:
 
 https://github.com/NPBruce/valkyrie/blob/master/docs/translation/MansionsOfMadness_LocalizationDictionary.csv
 
 # Dictionary updates
-Updates or adding new content to the dictionary files is always welcome. You can open a Pull requests or GitHub issue to post the updates and a project administrator will validate them afterwards.
+Updates or adding new content to the dictionary files are always welcome. You can open a Pull request or GitHub issue to post the updates, and a project administrator will validate them afterwards.
 
 Please ensure that the values in the csv file are always encapsulated in quotes:
 
