@@ -160,3 +160,10 @@ Use this:
 ```
 GoldFound.text,You gained {var:GoldFoundAmount} Gold.
 ```
+
+## Watch out for {type} placeholder and plural
+In english language you can often just add a the character s to a word to make it. You could also use this for placeholders like the spawn monster name placeholder {type} (which will be replaced by the spawn name e.g. `zombie` to make it plural (`zombies`).
+
+Better don't do this because in other languages this construct does not work.
+
+Instead better write something like `monster of the {type} group`.
