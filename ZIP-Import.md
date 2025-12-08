@@ -1,4 +1,5 @@
 # Zip import Links
+Use the following links to download the import data for ZIP import:
 
 ## Windows, Mac, Linux
 - [Desktop Descent Import Files](https://drive.google.com/file/d/15fz0C4PP10gJowgBBNN-vTcYxmzML7wh/view?usp=sharing)
