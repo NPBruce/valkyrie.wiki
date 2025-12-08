@@ -1,5 +1,5 @@
 * [Home](https://github.com/NPBruce/valkyrie/wiki)
-  * [ZIP Import manual](https://github.com/NPBruce/valkyrie/wiki/ZIP-Import)
+  * [ZIP Import](https://github.com/NPBruce/valkyrie/wiki/ZIP-Import)
   * [Android installation manual](https://github.com/NPBruce/valkyrie/wiki/Android-installation-manual)
   * [Troubleshooting and log files](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
