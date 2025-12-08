@@ -1,5 +1,6 @@
-# Zip import Links
-Use the following links to download the import data for ZIP import:
+Use the following links to download the import data when you prefer to use the ZIP import feature instead of import from official apps.
+
+**For Android only ZIP import is available.**
 
 ## Windows, Mac, Linux
 For Windows, Mac or Linux please use the following files:
