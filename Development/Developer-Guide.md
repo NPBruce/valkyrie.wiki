@@ -100,7 +100,8 @@ To build just for windows you can directly build from within Unity Editor:
 or
 - File > Build & Run
 
-<img width="298" height="371" alt="grafik" src="https://github.com/user-attachments/assets/386da4d9-19a8-4bc9-8f82-76cd0e96e2b4" />
+<img width="298" height="371" alt="grafik" src="https://github.com/user-attachments/assets/b363c81d-f7d3-43f5-a07a-b243d8d5e392" />
+
 
 
 ### Debugging
