@@ -56,7 +56,7 @@ _Visual Studio_ (e.g. VS 2022) is used to edit code within Unity, however there 
 Please be sure to follow [this](https://learn.microsoft.com/en-us/visualstudio/gamedev/unity/get-started/getting-started-with-visual-studio-tools-for-unity?pivots=windows#add-a-version-of-visual-studio-that-isnt-listed) manual to set up Visual Studio correctly and to enable debugging.
 
 
-There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.bat`, if required. 
+There are two solution files. The primary is `unity\unity.sln` and additionally there is a solution `libraries\libraries.sln`, which is a Visual Studio product, but this can be edited without VS or build using the `build.ps1`, if required. 
 
 ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.**
 
@@ -74,7 +74,7 @@ Is used to build the Windows installer
 
 ## Building
 ### All
-On windows the entire project can be built for all supported platforms using the provided build.bat provided:
+On windows the entire project can be built for all supported platforms using the provided build.ps1 (there is also obsolete build.bat available as alternative) provided:
 
 1. .NET framework 4.0.30319 is installed
 1. [Unity 2018.4.29f1](https://unity3d.com/es/unity/whats-new/2018.4.29) is installed
@@ -85,8 +85,16 @@ On windows the entire project can be built for all supported platforms using the
 
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
+To build just for windows you can directly build from within Unity Editor: 
+- File > Build settings > Build
+or
+- File > Build & Run
+
+<img width="298" height="371" alt="grafik" src="https://github.com/user-attachments/assets/386da4d9-19a8-4bc9-8f82-76cd0e96e2b4" />
+
+
 ### Libraries
-The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.bat` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
+The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.ps1` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
 ℹ️  **If you want to build the main solution (`unity.sln`) manually from within Visual Studio you will first need to build the library project (`libraries\libraries.sln`) in `Release` mode.** Otherwise the Unity project might have problems locating dlls [FFGAppImport](https://github.com/NPBruce/valkyrie/tree/master/libraries/FFGAppImport) and [ValkyrieTools](https://github.com/NPBruce/valkyrie/tree/master/libraries/ValkyrieTools)
 
