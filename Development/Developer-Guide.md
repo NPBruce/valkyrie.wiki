@@ -85,14 +85,6 @@ On windows the entire project can be built for all supported platforms using the
 
 For packaging 7-zip (64 bit) must be installed in `%ProgramFiles%\7-Zip` and NSIS must be installed in `%ProgramFiles(x86)%\NSIS`.
 
-To build just for windows you can directly build from within Unity Editor: 
-- File > Build settings > Build
-or
-- File > Build & Run
-
-<img width="298" height="371" alt="grafik" src="https://github.com/user-attachments/assets/386da4d9-19a8-4bc9-8f82-76cd0e96e2b4" />
-
-
 ### Libraries
 The libraries solution can be built in Visual Studio, or using msbuild. Note that the output of this build is no longer under version control, so you have to use the `build.ps1` or the `libraries.sln` (build the whole solution as a Release) once, in order to create the assemblies.
 
@@ -101,7 +93,18 @@ The libraries solution can be built in Visual Studio, or using msbuild. Note tha
 
 
 ### Unity
-The unity project can be built in unity manually. To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
+The unity project can be built in unity manually. 
+
+To build just for windows you can directly build from within Unity Editor: 
+- File > Build settings > Build
+or
+- File > Build & Run
+
+<img width="298" height="371" alt="grafik" src="https://github.com/user-attachments/assets/386da4d9-19a8-4bc9-8f82-76cd0e96e2b4" />
+
+
+### Debugging
+To debug click on `Project/Assets/Scenes/Game`. Press the "Open" button in the "Inspector". You can then open up any source file (for example `Project/Assets/Scripts/Game`). Visual Studio will start. Set a beakpoint anywhere and press the play button in Unity.
 
 ## Logs
 * Debug build: `%LOCALAPPDATA%\Unity\Editor\Editor.log`
