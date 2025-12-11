@@ -1,3 +1,5 @@
+Import from ZIP feature allows to import from a downloaded zip file instead of importing data from official apps.
+
 Use the following links to download the import data when you prefer to use the ZIP import feature instead of import from official apps.
 
 **For Android only ZIP import is available.**
