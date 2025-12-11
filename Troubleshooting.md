@@ -1,12 +1,33 @@
-## Find log files
+# How to Provide Logs for Bug Reports
+When reporting a bug in Valkyrie, providing a **log file** is often critical for developers to understand what went wrong.
+Starting with the latest version, you can easily export your logs directly from the game.
+## Android Users
+On Android, log files are retrieved via the "Share" feature.
+1.  Open Valkyrie and recreate the bug if possible.
+2.  Go to the **Options** menu.
+3.  Tap the **Export Log** button (top-right corner).
+4.  Your phone's sharing menu will open. Select **Gmail** (to email yourself), **Google Drive**, or any file manager app to save the file.
+5.  Attach the saved `session.log` file to your GitHub issue or bug report.
+> **Note:** The log file is reset every time you restart the app. Please export the log **immediately** after the issue occurs, before closing the app fully.
+## Desktop Users (Windows / macOS / Linux)
+On PC/Mac, the logs are stored in a file on your computer.
+1.  Open Valkyrie.
+2.  Go to the **Options** menu.
+3.  Click the **Export Log** button (top-right corner).
+4.  A file explorer window will open showing the folder containing your log file.
+    *   **Windows**: Look for `Player.log`.
+    *   **macOS/Linux**: Look for `Player.log`.
+5.  Drag and drop the `Player.log` file into your GitHub issue description to attach it.
+---
+*If you are unable to access the Options menu (e.g., the game crashes on startup), please check you can find log files here:
 Log files can be found at the following locations:
 
-|Operating system|Log file folder|Log file path
+|Operating system|Log file folder|Log file path|
 |--|--|--|
-|Android| On Android all logging just goes into the general log stream. There is currently no additional logging file location available.
-|Linux|`/home/username/.config/unity3d/NA/Valkyrie`| `/home/username/.config/unity3d/NA/Valkyrie/Player.log`
-|Mac|`/home/username/.config/unity3d/NA/Valkyrie`| `~/Library/Logs/Unity/Player.log`
-|Windows|`%LOCALAPPDATA%Low\NA\Valkyrie`| `%LOCALAPPDATA%Low\NA\Valkyrie\output_log.txt`
+|Android|`/storage/emulated/0/Android/data/com.bruce.valkyrie/files`|`/storage/emulated/0/Android/data/com.bruce.valkyrie/files/session.log`|
+|Linux|`~/.config/unity3d/NA/Valkyrie`|`~/.config/unity3d/NA/Valkyrie/Player.log`|
+|Mac|`~/Library/Logs/NA/Valkyrie`|`~/Library/Logs/NA/Valkyrie/Player.log`|
+|Windows|`%LOCALAPPDATA%Low\NA\Valkyrie`|`%LOCALAPPDATA%Low\NA\Valkyrie\Player.log`|
 
 
 ## Black screen on startup
