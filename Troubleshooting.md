@@ -18,7 +18,6 @@ On PC/Mac, the logs are stored in a file on your computer.
     *   **Windows**: Look for `Player.log`.
     *   **macOS/Linux**: Look for `Player.log`.
 5.  Drag and drop the `Player.log` file into your GitHub issue description to attach it.
----
 
 ## Log file path
 If you are unable to access the Options menu (e.g., the game crashes on startup), please check you can find log files here:
