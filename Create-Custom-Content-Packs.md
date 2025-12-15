@@ -182,7 +182,7 @@ image="img/Crn"
 ![grafik](https://github.com/user-attachments/assets/a1d5e100-7d27-4420-9b91-aab7567e8648)
 
 ## Containerize all your files as .valkyrieContentPack
-After all your "manifest .ini"-file, other `.ini`-files and images are ready you need to pack them as a `.zip` using a packing tool (e.g. https://www.7-zip.org/). After the file has been packed rename the `.zip` file extension to `.valkyrieContentPack`.
+After all your "manifest .ini"-file, other `.ini`-files and images are ready you need to pack them as a `.zip` using a packing tool (e.g. https://www.7-zip.org/). **Ensure the file extension is .zip not .7zip or any other container format!** After the file has been packed rename the `.zip` file extension to `.valkyrieContentPack`.
 
 ![grafik](https://github.com/user-attachments/assets/3c12f3e7-762b-4bf7-9a00-6050853f5afc)
 
