@@ -218,7 +218,8 @@ The final file structure that you need to upload to a new GitHub repository will
 ![grafik](https://github.com/user-attachments/assets/946a4b04-12b5-4c20-8417-223d60d7e4f2)
 
 ### Example
-An example for an easily structured custom content pack  for Descent 2nd Editon can be found [here](https://github.com/Quantumrunner/ValkyrieContentPackExample/tree/main).
+An example for an easily structured custom content pack  for Descent 2nd Editon can be found here:
+https://github.com/Quantumrunner/ValkyrieContentPackExample/tree/main
 
 The example contains one example object for each possible type for Descent 2nd Edition.
 
