@@ -149,6 +149,31 @@ File examples for content could be:
    - tokens_items.ini
    - tokens_monsters.ini
 
+#### Unique object names
+Please keep in mind that the names for the objects you create need to be unique to be used in Valkyrie. Therefore since Descent and Mansions of Madness already contain some existing hero, monster, tiles etc. you can not re-use those. 
+
+E.g. a tile that is already used in Descent is:
+``
+[TileSide25A]
+name="25A"
+top=210
+left=420
+image="{import}/img/025A"
+traits=outside
+reverse=TileSide25B
+``
+
+Therefore you can not use a tile with this name in your content pack again. If in doubt add the name of your expansion in the object name e.g.
+``
+[TileMyContentPackSide25A]
+name="MyContentPack25A"
+top=210
+left=420
+image="{import}/img/MyContentPack025A"
+traits=outside
+reverse=TileMyContentPackSide25B
+``
+
 ### Tiles and tile size
 Regarding definition of the correct size of a tile you need to ensure the attribute `pps` is set correctly. This attribute is pixels per square. Squares are D2E squares, there are **3.5** squares in a short MoM tile side. In short, set the `pps` number to the number of pixels on the short side **/3.5**
 
