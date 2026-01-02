@@ -8,9 +8,11 @@ Includes editor for user built scenarios/quests. See [this video](https://www.yo
 
 (https://github.com/NPBruce/valkyrie/releases/latest)
 
-Requires the install of the FGG app related to the boardgame you want to play:
+On Windows/Mac/Linux requires the install of the FGG app related to the boardgame you want to play
 * **Descent: Journeys in the Dark (Second Edition)** requires the [Descent: Road to Legend app](http://store.steampowered.com/app/477200/).
 * **Mansions of Madness Second Edition** requires the [Mansions of Madness app](http://store.steampowered.com/app/478980/).
+
+On Android requires zip import (see [this](https://github.com/NPBruce/valkyrie/wiki/Android-installation-manual) article for details)
 
 # Looking for help
 Valkyrie has a large community of helpers all around the globe but we are currently missing a developer.
