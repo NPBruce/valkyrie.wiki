@@ -5,6 +5,9 @@ A puzzle event displays a puzzle to be solved.  The puzzle can be closed and puz
 ### class
 The type of puzzle.  Options are "slide", "image", "code" and "tower".
 
+### fadespeed
+Sets the speed at which the puzzle image fades in when displayed. Possible values: | `instant`, `fast`, `slow` | `fast` |
+
 ### image
 Image to use for image class puzzles.  If image is not in a loaded content pack will use as a relative path (can use PNG and jpeg).
 
