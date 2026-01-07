@@ -8,11 +8,12 @@ While a UI is placed next stage button and hero menus are not accessible.
 ### clickeffect
 Determines the behavior of the element when clicked. If `true`, the element flashes and triggers any assigned events. If `false`, the element is static and ignores clicks. Possible values: True | false
 
+### fadespeed
+Sets the speed at which the UI element fades in when displayed. Possible values: | `instant`, `fast`, `slow` | `fast` |
+
 ### image
 Either the name of a content data pack image to use or the relative path to a PNG or Jpeg image.
 
-### fadespeed
-Sets the speed at which the UI element fades in when displayed. Possible values: | `instant`, `fast`, `slow` | `fast` |
 
 ### vunits
 If true units shown in relation vertical screen space used for positioning and scale (default to horizontal).  If false '1' represents the distance from the left edge of the screen to the right.  If true '1' represents the distance from the top of the screen to the bottom.
