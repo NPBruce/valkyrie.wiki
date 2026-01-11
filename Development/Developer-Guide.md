@@ -123,7 +123,7 @@ When running the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build
 If you want to create a new release manually you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
 ### PreRelease, Minor Release, Major Release and Patch Release
-1. Update version number (update number in file `\unity\Assets\Resources\version.txt` and `\unity\Assets\Resources\prod_version.txt` **in the branch where the changes have been made**)
+1. Update version number (update number in file `\unity\Assets\Resources\version.txt` and `\unity\Assets\Resources\prod_version.txt` **in the branch where the changes have been made**). Example: 3.12 for normal version and 3.12.1 for beta version.
 1. Update [questdata version](https://github.com/NPBruce/valkyrie/wiki/QuestFormat) (if required)
 1. Run build pipeline.
 1. Download [artifacts](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)#artifacts) and test your changes.
