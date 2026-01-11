@@ -1,5 +1,5 @@
 # Build pipeline
-You can create installation files for all different operating systems locally on your computer using the [build.bat](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#visual-studio) file or instead you can also run it using a GitHub action.
+You can create installation files for all different operating systems locally on your computer using the [build.ps1](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide#visual-studio) file or instead you can also run it using a GitHub action.
 
 # How to run the Build-GitHub action
 As a project contributor go to [this page](https://github.com/NPBruce/valkyrie/actions/workflows/build.yml) and hit `Run workflow` button. Afterwards select the branch you want to build for and click `Run workflow` (green button).
