@@ -132,7 +132,7 @@ If you want to create a new release manually you need to download the [Artifacts
 #### Beta version number
 When a minor version number is set (e.g. 3.12.1 instead of 3.12) a beta label will be shown in the app on top right of main menu screen (see image below).
 
-<img width="1827" height="923" alt="grafik" src="https://github.com/user-attachments/assets/aba02772-0fc7-4b5a-b411-546e3e8ab8d8" />
+<img width="714" height="359" alt="grafik" src="https://github.com/user-attachments/assets/1975dea5-d7ea-4bf3-bbd5-3ebeece7c413" /
 
 
 ## Android
