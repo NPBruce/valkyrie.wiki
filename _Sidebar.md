@@ -2,6 +2,7 @@
   * [ZIP Import](https://github.com/NPBruce/valkyrie/wiki/ZIP-Import)
   * [Android installation manual](https://github.com/NPBruce/valkyrie/wiki/Android-installation-manual)
   * [Troubleshooting and log files](https://github.com/NPBruce/valkyrie/wiki/Troubleshooting)
+  * [User settings](https://github.com/NPBruce/valkyrie/wiki/User-settings)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
   * [Build Pipeline GitHub Action](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action))
   * [Developer Guide Android](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide-Android)
