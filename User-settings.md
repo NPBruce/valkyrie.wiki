@@ -1,0 +1,1 @@
+User settings can be defined in config.ini
