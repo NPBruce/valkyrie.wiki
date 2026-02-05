@@ -1,8 +1,6 @@
-# Scenarios Page
-
 The **Scenarios Page** allows users to browse, filter, and find community-created content for **Descent: Journeys in the Dark (2nd Edition)** and **Mansions of Madness (2nd Edition)**.
 
-## Features
+# Features
 
 *   **Dual Game Support:** Switch between *Descent 2E* and *Mansions of Madness* tabs.
 *   **Comprehensive Filtering:** Filter scenarios by:
@@ -15,7 +13,7 @@ The **Scenarios Page** allows users to browse, filter, and find community-create
 *   **Live Updates:** The list updates in real-time as filters are applied.
 *   **Deep Linking:** Share exact filter views using URL parameters (see below).
 
-## Deep Linking (URL Parameters)
+# Deep Linking (URL Parameters)
 
 The page supports deep linking, allowing you to share a direct link to a specific set of filters. All parameters are optional and can be combined.
 
@@ -32,7 +30,7 @@ The page supports deep linking, allowing you to share a direct link to a specifi
 | `sort` | **Sort Criterion** | `name`, `last_updated`, `author` |
 | `sort_direction`| **Sort Order** | `asc` (Ascending), `desc` (Descending) |
 
-### Link Examples
+## Link Examples
 
 **1. Filter by Game Type**
 > Shows Mansions of Madness scenarios.
