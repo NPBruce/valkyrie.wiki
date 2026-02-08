@@ -1,6 +1,9 @@
 # Variables
 Valkyrie editor allows to set variables. Furthermore there is a set of built-in variables that you can use.
 
+## Special removal events
+Aside of variables there is also some [special removal events](https://github.com/NPBruce/valkyrie/wiki/QuestIniEvent#special-removal-events) you can call to remove board components, ui, monsters or shop.
+
 ## Quest Variables
 Quest variables start with a roman letter and are used within a quest only.
 
