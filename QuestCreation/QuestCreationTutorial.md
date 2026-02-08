@@ -1,4 +1,4 @@
-This tutorial describes how to create a simple quest for **Descent**. Also see [QuestGuideTutorials](https://github.com/NPBruce/valkyrie/wiki/QuestGuideTutorials) for more Descent tutorials and a detailed tutorial for **Mansions of Madness**.
+This tutorial describes how to create a simple quest for **Descent**. Also see [QuestGuideTutorials](https://github.com/NPBruce/valkyrie/wiki/QuestGuide) for more Descent tutorials and a detailed tutorial for **Mansions of Madness**.
 
 # Quest Creation Tutorial
 Create Two Rooms, a Door and a Monster Group
