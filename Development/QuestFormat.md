@@ -11,7 +11,7 @@ To update quest format number you need to change variable `public const int CURR
 
 | Format | First Supported | Support Removed |
 |--------|-----------------|-----------------|
-| 19     | 3.15.0          | -               |
+| 20     | 3.15.0          | -               |
 | 19     | 3.0.0           | -               |
 | 18     | 2.5.4           | -               |
 | 17     | 2.5.2           | -               |
