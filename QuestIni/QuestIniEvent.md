@@ -66,10 +66,15 @@ An optional space separated list of names of tokens, tiles, UIs and doors.  Thes
 If a QItem is removed and the associated item has been provided to the party it will be removed.
 
 #### Special removal events
-There are four special removal events:
-- #boardcomponents => all tokens doors, UIs and tiles will be removed.  
-- #monsters => all monsters will be removed (without causing the defeated triggers).
-- #shop => item shop will be removed.
+There are special events that remove specific types of components from the board or game state:
+- **#boardcomponents**: Removes all physical board components (tokens, doors, UI elements, and tiles).
+- **#monsters**: Removes all monsters from the board. Note: This does **not** trigger any "defeated" events.
+- **#shop**: Removes the item shop interface if it is currently active.
+- **#uicomponents**: Removes all custom UI elements from the board.
+- **#doors**: Removes all doors from the board.
+- **#tiles**: Removes all map tiles from the board.
+- **#tokens**: Removes all tokens from the board.
+- **#qitems**: Removes all Quest Items (QItems) from hero/investigator inventories (except default character equipment).
 
 ### trigger
 An optional trigger for this event.  See [[list of supported triggers|Event Triggers]].
