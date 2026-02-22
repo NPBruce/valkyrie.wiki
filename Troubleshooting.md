@@ -14,7 +14,8 @@ On Android, log files are retrieved via the "Share" feature.
 On PC/Mac, the logs are stored in a file on your computer.
 1.  Open Valkyrie.
 2.  Go to the **Options** menu.
-3.  Click the **Export Log** button (top-right corner).
+1.  Click **Advanced options**.
+3.  Click the **Export Log** button.
 4.  A file explorer window will open showing the folder containing your log file.
     *   **Windows**: Look for `Player.log`.
     *   **macOS/Linux**: Look for `Player.log`.
