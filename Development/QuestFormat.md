@@ -33,7 +33,7 @@ To update quest format number you need to change variable `public const int CURR
 | 0      | -               | 0.9             |
 
 # Format 21
-- Custom images for Tiles and Tokens. Preventing click on tiles, tokens and images.
+- Custom images for Tiles and Tokens. Option to prevent click on tiles, tokens and images.
 
 # Format 20
 - Events can remove  #uicomponents, #doors, #tiles, #tokens, #qitems see https://github.com/NPBruce/valkyrie/wiki/QuestIniEvent#special-removal-events
