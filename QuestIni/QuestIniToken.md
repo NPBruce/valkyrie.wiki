@@ -14,6 +14,15 @@ The position of the vertical position of the token in squares.
 ### rotation
 The rotation of the token in degrees.
 
+### customImage
+Allows you to specify a custom image file (e.g. custom.png) located in your quest folder to be used for this token instead of the default type texture.
+
+### tokenSize
+Sets the size of the token. Default is `small`. Other options include `medium`, `large`, `huge`, and `Actual`. Setting it to `Actual` will use the actual size of the custom image based on the Pixels Per Square value of the game.
+
+### clickeffect
+When set to `false`, the token cannot be selected or interacted with. This is useful for using tokens purely as visual decorations. Default is `true`.
+
 ### display
 See [[Event|QuestIniEvent]].
 

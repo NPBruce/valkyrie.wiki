@@ -4,6 +4,9 @@ Information on a tile that is part of the map.  Transitions, extensions, caps an
 ## side
 The tile side name to use.  This must match the names from the content packs.
 
+## customImage
+Allows you to specify a custom image file (e.g. custom.png) located in your quest folder to be used as the texture for this tile.
+
 ## xposition
 The horizontal position in squares of the left most square on the tile (before rotation).  For MoM the Tiles have 3.5, 7 or 10.5 squares per side.
 

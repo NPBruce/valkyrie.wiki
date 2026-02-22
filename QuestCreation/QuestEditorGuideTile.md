@@ -22,6 +22,10 @@ This button is for renaming the component.
 
 This button is for selecting the tile.
 
+## Custom Image
+
+This field allows you to specify a custom image file (e.g., custom.png) from your quest folder to use as the texture for the tile instead of the default tile type texture.
+
 ## Position
 
 Select this then select somewhere on the board to place the tile.

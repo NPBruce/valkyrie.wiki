@@ -29,6 +29,18 @@ Select this to rotate the token 90 degrees.
 
 This allow you to select the Token Type.
 
+## Custom Image
+
+This field allows you to specify a custom image file (e.g., custom.png) from your quest folder to use for the token instead of the default texture.
+
+## Size
+
+This button allows you to cycle through the token sizes (small, medium, large, huge, and Actual). Actual uses the true resolution based on Pixels Per Square in the current game mode.
+
+## Clickable
+
+This button toggles whether the token is interactive. Setting this to false makes the token unclickable, which is useful when you want to use it purely as a visual decoration.
+
 ## Event
 
 Select this edit the door's event properties.
