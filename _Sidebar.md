@@ -7,7 +7,7 @@
   * [User settings](https://github.com/NPBruce/valkyrie/wiki/User-settings)
 * [Developer Guide](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide)
   * [Build Pipeline GitHub Action](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action))
-  * [Scenario and content pack validation job](https://github.com/NPBruce/valkyrie/wiki/Automated-Repository-Validation-Workflow)
+  * [Automated Repository Validation Workflow](https://github.com/NPBruce/valkyrie/wiki/Automated-Repository-Validation-Workflow)
   * [Developer Guide Android](https://github.com/NPBruce/valkyrie/wiki/Developer-Guide-Android)
   * [Debug Log/Variable menu](https://github.com/NPBruce/valkyrie/wiki/Dev-Log-and-Variable-menu)
   * [Content Example](https://github.com/NPBruce/valkyrie/wiki/Content-Example)
