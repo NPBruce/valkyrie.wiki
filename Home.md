@@ -14,13 +14,6 @@ On Windows/Mac/Linux requires the install of the FGG app related to the boardgam
 
 On Android requires zip import (see [this](https://github.com/NPBruce/valkyrie/wiki/Android-installation-manual) article for details)
 
-# Looking for help
-Valkyrie has a large community of helpers all around the globe but we are currently missing a developer.
-
-Therefore the project is looking for a developer to help implement key changes and enhancements to keep the app up to date; please reach out in Valkyrie [Discord server](https://discord.gg/yrVeSVt) (channel #app-development) if you are interested to help!
-
-The project is based on Unity but is mainly written in C#.
-
 # See Also
 
 [[Quest Creation Guides|https://github.com/NPBruce/valkyrie/wiki/QuestGuide]]
