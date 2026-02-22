@@ -5,7 +5,8 @@ Starting with the latest version, you can easily export your logs directly from 
 On Android, log files are retrieved via the "Share" feature.
 1.  Open Valkyrie and recreate the bug if possible.
 2.  Go to the **Options** menu.
-3.  Tap the **Export Log** button (top-right corner).
+1.  Click **Advanced options**.
+3.  Click the **Export Log** button (top-right corner).
 4.  Your phone's sharing menu will open. Select **Gmail** (to email yourself), **Google Drive**, or any file manager app to save the file.
 5.  Attach the saved `session.log` file to your GitHub issue or bug report.
 > **Note:** The log file is reset every time you restart the app. Please export the log **immediately** after the issue occurs, before closing the app fully.
