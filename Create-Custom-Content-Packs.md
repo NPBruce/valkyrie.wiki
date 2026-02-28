@@ -92,6 +92,11 @@ This section contains metadata about the content pack:
   Example:  
   `image="img/D1E"`
 
+- **icon**:
+  Path to an image representing the content pack icon. This image will be used as the pack's icon in the scenario selection screen if it is listed as a required expansion for a scenario. To ensure a good display, the image should ideally have a resolution of 30x30 pixels and have a transparent background.
+  Example:  
+  `icon="img/ContentPackIcon"`
+
 - **id**:  
   A unique identifier for the content pack. **Important:** This needs to be the **same identifier** you defined in manifest file above.
   Example:  
