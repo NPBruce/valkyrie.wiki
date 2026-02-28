@@ -30,7 +30,8 @@ This Id is then used in your manifest file later.
 [D1ED]
 type=D2ECustom
 defaultlanguage=English
-image="contentpackicon.png"
+image="contentpackimage.png"
+icon="contentpackicon.png"
 version=1
 name.English=D1ED
 description.English=Descent 1st Edition tile pack. Right now this pack only contains a few tiles from 1st edition. My main goal will be to have all tiles from core game and expansions along with all tokens. This should allow for Descent 1st Edition maps to be recreated for 2nd edition.
@@ -46,13 +47,13 @@ description.English=Descent 1st Edition tile pack. Right now this pack only cont
 Each line under the section header defines a property of the content pack:
   - `type`: Specifies the type of content pack. Possible values are `D2ECustom` or `MoMCustom`.
   - `defaultlanguage`: Sets the default language for the content pack (e.g., `English`).
-  - `image`: Path to the icon image representing the content pack (e.g., `contentpackicon.png`).
+  - `image`: Path to the image representing the content pack (e.g., `contentpackicon.png`) in content selection screen.
   - `version`: The version number of the content pack. If it gets updated a the "new version"-icon will be shown in `Select content` > `DOWNLOAD CONTENT`. Since custom content packs can not be published from within Valkyrie you will need to manually update this version number if your content pack has been updated and you want user to see that the new version is available.
   - `name.English`: The name of the content pack in English. You can add other language names with similar formatting e.g. `name.Spanish`. Available languages of Valkyrie can be found [here](https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/text) (language names before `.txt` file endings).
   - `description.English`: The description of the content pack in English.
 
-## content pack icon
-Create an image that will be used as icon for your Content Pack in Valkyrie (`Select content` > `Community Content Packs` and `Select content` > `DOWNLOAD CONTENT`). Ensure the image file is not to big to prevent rendering issues in Valkyrie.
+## content pack image
+Create an image that will be used as image for your Content Pack in Valkyrie (`Select content` > `Community Content Packs` and `Select content` > `DOWNLOAD CONTENT`). Ensure the image file is not to big to prevent rendering issues in Valkyrie.
 
 ![grafik](https://github.com/user-attachments/assets/ebe2f991-09bd-4d8a-b379-97a493890e1d)
 
