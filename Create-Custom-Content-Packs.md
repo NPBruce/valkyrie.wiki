@@ -31,7 +31,6 @@ This Id is then used in your manifest file later.
 type=D2ECustom
 defaultlanguage=English
 image="contentpackimage.png"
-icon="contentpackicon.png"
 version=1
 name.English=D1ED
 description.English=Descent 1st Edition tile pack. Right now this pack only contains a few tiles from 1st edition. My main goal will be to have all tiles from core game and expansions along with all tokens. This should allow for Descent 1st Edition maps to be recreated for 2nd edition.
@@ -48,7 +47,6 @@ Each line under the section header defines a property of the content pack:
   - `type`: Specifies the type of content pack. Possible values are `D2ECustom` or `MoMCustom`.
   - `defaultlanguage`: Sets the default language for the content pack (e.g., `English`).
   - `image`: Path to the image representing the content pack (e.g., `contentpackimage.png`) in content selection screen.
-  - `icon` : Icon shown in Quest selection screen when the custom content pack set as required pack for a scenario.
   - `version`: The version number of the content pack. If it gets updated a the "new version"-icon will be shown in `Select content` > `DOWNLOAD CONTENT`. Since custom content packs can not be published from within Valkyrie you will need to manually update this version number if your content pack has been updated and you want user to see that the new version is available.
   - `name.English`: The name of the content pack in English. You can add other language names with similar formatting e.g. `name.Spanish`. Available languages of Valkyrie can be found [here](https://github.com/NPBruce/valkyrie/tree/master/unity/Assets/StreamingAssets/text) (language names before `.txt` file endings).
   - `description.English`: The description of the content pack in English.
