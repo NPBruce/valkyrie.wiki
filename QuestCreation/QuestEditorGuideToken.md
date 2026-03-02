@@ -35,7 +35,7 @@ This field allows you to specify a custom image file (e.g., custom.png) from you
 
 ## Size
 
-This button allows you to cycle through the token sizes (small, medium, large, huge, and Actual). Actual uses the true resolution based on Pixels Per Square in the current game mode.
+This button allows you to cycle through the token sizes (`small`, `medium`, `large`, `huge`, and `Original`). `Original` uses the true resolution based on Pixels Per Square in the current game mode.
 
 ## Clickable
 
