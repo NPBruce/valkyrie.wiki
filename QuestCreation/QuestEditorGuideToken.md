@@ -44,7 +44,7 @@ The screenshot below shows the different sizes from bottom to top:
 - Massive
 - Original
 
-<img width="665" height="859" alt="grafik" src="https://github.com/user-attachments/assets/90f415a7-5785-41e1-b6e8-f5a6711cc2f7" />
+<img width="30%" height="30%" alt="grafik" src="https://github.com/user-attachments/assets/90f415a7-5785-41e1-b6e8-f5a6711cc2f7" />
 
 
 
