@@ -37,6 +37,17 @@ This field allows you to specify a custom image file (e.g., custom.png) from you
 
 This button allows you to cycle through the token sizes (`small`, `medium`, `large`, `huge`, and `Original`). `Original` uses the true resolution based on Pixels Per Square in the current game mode.
 
+The screenshot below shows the different sizes from bottom to top:
+- Small
+- Medium
+- Huge
+- Massive
+- Original
+
+<img width="665" height="859" alt="grafik" src="https://github.com/user-attachments/assets/90f415a7-5785-41e1-b6e8-f5a6711cc2f7" />
+
+
+
 ## Clickable
 
 This button toggles whether the token is interactive. Setting this to false makes the token unclickable, which is useful when you want to use it purely as a visual decoration.
