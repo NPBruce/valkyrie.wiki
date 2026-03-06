@@ -32,6 +32,15 @@ Log files can be found at the following locations:
 |Mac|`~/Library/Logs/NA/Valkyrie`|`~/Library/Logs/NA/Valkyrie/Player.log`|
 |Windows|`%LOCALAPPDATA%Low\NA\Valkyrie`|`%LOCALAPPDATA%Low\NA\Valkyrie\Player.log`|
 
+# Valkyrie data file path
+The file path to the Valkyrie data folders can be found here for the different operating systems:
+
+| Operating system | Valkyrie Folder |
+| :--- | :--- |
+| Android | `/storage/emulated/0/Valkyrie` |
+| Linux | `~/.config/Valkyrie` |
+| Mac | `~/.config/Valkyrie` |
+| Windows | `%APPDATA%\Valkyrie` |
 
 # Troubleshooting on Import
 
