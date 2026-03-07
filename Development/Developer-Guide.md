@@ -124,7 +124,7 @@ If you want to create a new release manually you need to download the [Artifacts
 6. [Manually create a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release). Ensure to add release notes linking to the solved issues (see [example 2.6.0](https://github.com/NPBruce/valkyrie/releases/tag/release%2F2.6%2F2.6.0))
 
 #### Beta version number
-When `BETA` or `beta` is included in the version tracking files (or historically, when a minor version number like `3.12.1` was set), a beta label will be shown in the app on the top right of the main menu screen (see image below).
+When `BETA` or `beta` is included in the version tracking files or alternatively, when a minor version number like `3.12.1` is set, a beta label will be shown in the app on the top right of the main menu screen (see image below).
 
 <img width="714" height="359" alt="grafik" src="https://github.com/user-attachments/assets/1975dea5-d7ea-4bf3-bbd5-3ebeece7c413" />
 
