@@ -134,7 +134,6 @@ When `BETA` or `beta` is included in the version tracking files or alternatively
    - Moving from `3.20 BETA` to `3.20` (Stable) -> Upgrade
    - Moving from `3.20` (Stable) to `3.20 MAJOR` -> Upgrade
 - Legacy Compatibility: If a version has no suffix (like older releases), it is treated as Stable (2). This ensures that old versions without labels correctly trigger updates to newer Beta or Major releases based on their numbers.
-Different Component Counts: A version like `3.20.1` is detected as a Beta because it has 3 components. Thus, `3.20.1` -> `3.20` (Stable) is correctly identified as an Upgrade.
 
 ## Android
 
