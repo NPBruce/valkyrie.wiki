@@ -107,14 +107,24 @@ When running the [build pipeline](https://github.com/NPBruce/valkyrie/wiki/Build
 If you want to create a new release manually you need to download the [Artifacts](#Artifacts) and then re-upload when [manually creating a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release).
 
 ### Version number
-1. Update version number (update number in file `\unity\Assets\Resources\version.txt` and `\unity\Assets\Resources\prod_version.txt` **in the branch where the changes have been made**). Example: 3.12 for normal version and 3.12.1 for beta version.
-1. Update [questdata version](https://github.com/NPBruce/valkyrie/wiki/QuestFormat) (if required)
-1. Run build pipeline.
-1. Download [artifacts](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)#artifacts) and test your changes.
-1. [Manually create a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release). Ensure to add release notes linking to the solved issues (see [example 2.6.0](https://github.com/NPBruce/valkyrie/releases/tag/release%2F2.6%2F2.6.0))
+1. Update version number in both `unity\Assets\Resources\version.txt` and `unity\Assets\Resources\prod_version.txt` **in the branch where the changes have been made**.
+2. For releases (BETA or MAJOR), ensure second line in the file is set to both files indicating the release type. For example:
+   ```
+   3.12
+   BETA
+   ```
+   Or for major final releases:
+   ```
+   3.12
+   MAJOR
+   ```
+3. Update [questdata version](https://github.com/NPBruce/valkyrie/wiki/QuestFormat) (if required)
+4. Run build pipeline.
+5. Download [artifacts](https://github.com/NPBruce/valkyrie/wiki/Build-Pipeline-(Github-Action)#artifacts) and test your changes.
+6. [Manually create a new GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository#creating-a-release). Ensure to add release notes linking to the solved issues (see [example 2.6.0](https://github.com/NPBruce/valkyrie/releases/tag/release%2F2.6%2F2.6.0))
 
 #### Beta version number
-When a minor version number is set (e.g. 3.12.1 instead of 3.12) a beta label will be shown in the app on top right of main menu screen (see image below).
+When `BETA` or `beta` is included in the version tracking files (or historically, when a minor version number like `3.12.1` was set), a beta label will be shown in the app on the top right of the main menu screen (see image below).
 
 <img width="714" height="359" alt="grafik" src="https://github.com/user-attachments/assets/1975dea5-d7ea-4bf3-bbd5-3ebeece7c413" />
 
