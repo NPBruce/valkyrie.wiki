@@ -133,7 +133,7 @@ When `BETA` or `beta` is included in the version tracking files or alternatively
 - Release Hierarchy: If the numeric parts are identical, it applies this hierarchy: Beta (1) < Stable (2) < Major (3).
    - Moving from `3.20 BETA` to `3.20` (Stable) -> Upgrade
    - Moving from `3.20` (Stable) to `3.20 MAJOR` -> Upgrade
-- Legacy Compatibility: If a version has no suffix (like older releases), it is treated as Stable (2). This ensures that old versions without labels correctly trigger updates to newer Beta or Major releases based on their numbers.
+- Legacy Compatibility: If a version has no suffix (like older releases e.g. 3.19 without BETA or MAJOR suffix), it is treated as Stable. This ensures that old versions without labels correctly trigger updates to newer Beta or Major releases based on their numbers.
 
 ## Android
 
