@@ -17,22 +17,6 @@ This branch is where all non critical bugs and features are done.  As a general 
 ### tags
 All releases are tagged when built and uploaded.  Once an upload is made the version must be changed and a new tag created if any changes are required.
 
-## Versions
-To update the Valkyrie version you need to update the number in file `\unity\Assets\Resources\version.txt` to a version number format (e.g. 2.6.4 or 2.6.4a) and the same for `\unity\Assets\Resources\prod_version.txt`.
-
-
-### Major Versions
-Tthis will update on significant milestones worthy of external note, such as Android support.
-
-### Minor Versions
-This is incremented for all features and non-critical bug fix releases.  It may have a quest format increment as part of the release.  As far as possible existing save games are to be supported.
-
-### Patch Versions
-This is incremented for critical bug fixes that cannot wait for the next minor release.  It is not allowed to increment the quest format.
-
-### Prerelease Versions
-All builds ending in a letter are prerelease builds for testing.
-
 ### Quest Format
 Incremented whenever non back compatible changes are made to the quest data.  See [[QuestFormat]].
 
