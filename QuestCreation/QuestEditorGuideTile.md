@@ -1,6 +1,7 @@
 [[QuestEditorGuide]]
 
 # Tile placement
+Easiest way to place a tile is using Snap button and then clicking at the required position with your mouse. See gif below.
 ![ValkyrieTilePlacement](https://github.com/user-attachments/assets/26969353-cbd8-4474-8e8e-cb87405bc6f7)
 
 
