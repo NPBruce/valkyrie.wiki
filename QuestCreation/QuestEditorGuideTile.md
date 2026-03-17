@@ -1,5 +1,9 @@
 [[QuestEditorGuide]]
 
+# Tile placement
+![ValkyrieTilePlacement](https://github.com/user-attachments/assets/26969353-cbd8-4474-8e8e-cb87405bc6f7)
+
+
 # Tile Selection
 
 ![](./Images/QuestEditorGuideTile1.png)
