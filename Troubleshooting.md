@@ -21,6 +21,16 @@ On PC/Mac, the logs are stored in a file on your computer.
     *   **macOS/Linux**: Look for `Player.log`.
 5.  Drag and drop the `Player.log` file into your GitHub issue description to attach it.
 
+## Windows ARM rendering issues
+When running Valkyrie on Windows 11 ARM devices (Surface Pro 11th edition and Xiaomi Book S 12 for example), the UI text becomes severely misaligned. To fix this follow this manual:
+
+1. Right-click on the shortcut that launches Valkyrie.
+2. Choose Properties, then click on the Compatibility tab.
+    a. If you want the settings to apply to all users of the computer, click on the "Change settings for all users" button at the bottom of the Compatibility properties page.
+3. In the section for Windows on Arm, click on Change emulation settings button.
+4. In the "For other problems with this program...", change "Default" to "Safe Emulation" from the dropdown list.
+5. Click on OK, then OK to close.
+
 ## Log file path
 If you are unable to access the Options menu (e.g., the game crashes on startup), please check you can find log files here:
 Log files can be found at the following locations:
