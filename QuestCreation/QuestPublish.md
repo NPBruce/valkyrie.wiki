@@ -22,7 +22,7 @@ These three files must be uploaded to the internet with the same path (as indivi
 
 If you go for github, it is a good idea, to also place the extracted package files somewhere in the same repository. That way changes to the source files can be tracked better and other users might supply fixes, collaborative changes or [[translations|Translations]] of your scenario (only if you wish).
 
-**Please ensure your file is smaller than 100MB. Valkyrie does not allow files larger than this!**
+**Please ensure your file is smaller than 100MB. Valkyrie does not allow files larger than this! Also do not manually try to compress the .valkyrie file after being generated, otherwise downloading the file will fail later.**
 
 # Add to Listing
 Submit an issue here:
