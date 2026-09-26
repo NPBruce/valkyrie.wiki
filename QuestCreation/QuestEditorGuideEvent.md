@@ -119,13 +119,13 @@ EventDisplayHeroName.button1,Continue
 <img alt="grafik" src="https://github.com/user-attachments/assets/13228fd4-a299-4f2c-8b6c-c46a140d709e" />
 
 
-### Branching Based on Present Heroes
-If you want to trigger specific dialogs or personal quests based on whether a specific hero is playing—without requiring the player to select them—you cannot dynamically print their name using `{c:EventName}` because they haven't been manually selected in an event.
+### Branching Based on Present Heroes/Investigators
+If you want to trigger specific dialogs or personal quests based on whether a specific hero/investigator is playing—without requiring the player to select them—you cannot dynamically print their name using `{c:EventName}` because they haven't been manually selected in an event.
 
 Instead, you must use the `#Hero<HeroName>` variables as a requirement (Req) to trigger a specific branching event where you hardcode the hero's name into the text.
 
 **How to set it up:**
-1. Create an event (e.g., `EventPersonalQuestTarha`) and set its requirement (Req) to test for the specific hero: `#HeroHeroWidowTarha == 1`.
+1. Create an event (e.g., `EventPersonalQuestTarha`) and set its requirement (Req) to test for the specific hero/investigator: `#HeroHeroWidowTarha == 1`.
 2. Because you know this event will *only* trigger if Widow Tarha is in the game, you can safely hardcode her name directly into the dialog box: *"Widow Tarha finds a strange artifact..."*
 3. *Note: If you want to do this for multiple heroes, you must create a separate branch/event for every possible hero, each checking their specific `#Hero` variable and containing a hardcoded text box for them.*
 
