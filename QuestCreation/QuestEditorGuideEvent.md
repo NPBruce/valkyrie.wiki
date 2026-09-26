@@ -101,11 +101,19 @@ buttons=1
 event1=EventDisplayHeroName
 minhero=1
 maxhero=2
+
+[EventDisplayHeroName]
+buttons=1
+event1=EventHeroSelectionDone
+
 ```
 
 `localization.english.txt` example:
 ```
+EventSelectHero.text,"<i>Who will step forward</i>? \n\nPlease click at a hero icon on the left to choose a hero"
+EventSelectHero.button1,Confirm Selection
 EventDisplayHeroName.text,The hero {c:EventSelectHero} was selected!
+EventDisplayHeroName.button1,Continue
 ```
 
 <img alt="grafik" src="https://github.com/user-attachments/assets/13228fd4-a299-4f2c-8b6c-c46a140d709e" />
