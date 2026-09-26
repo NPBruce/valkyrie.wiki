@@ -74,6 +74,22 @@ Minimum number of heroes that must be selected to complete the event.  Unused if
 
 Maximum number of heroes that must be selected to complete the event.  This turns on hero selection if not 0.  If a Selection event is also present this will setup the selection, which can then be changed.
 
+### Using the Selected Hero's Name in Dialog
+If your scenario requires a specific investigator to perform a task (e.g., reading a tome, opening a cursed door, or volunteering for a test), you can force the players to choose a hero and then dynamically display that chosen hero's name in your text.
+
+**Step 1: Create the Selection Event**
+1. Create a new Event and name it `EventSelectHero`.
+2. In the event's **Dialog** box, write your prompt: *"Who will step forward?"*
+3. Set **Min** to `1` and **Max** to `1`. (This tells Valkyrie to pop up the native hero selection UI with the portraits of all active heroes).
+4. Set the next event button to point to your follow-up event (e.g., `EventDisplayHeroName`).
+
+**Step 2: Create the Display Event**
+1. Create a second Event and name it `EventDisplayHeroName`.
+2. In the dialog text for this event, you can now use the special component reference tag `{c:<YourEventName>}` to print the hero's name. 
+3. For example, write: `"{c:EventSelectHero} steps forward to read the tome!"`
+
+When `EventSelectHero` triggers, the game forces the players to click a hero portrait. The game transitions to `EventDisplayHeroName`, checks which investigator was clicked, and seamlessly injects their name into the `{c:EventSelectHero}` text block! *(Note: The `{c:EventName}` reference will always fetch the name of the **first** hero selected by that event).*
+
 ## Add Components
 
 List of Doors, Tokens and Tiles to add to the board.  Items already on the board will have no effect.
