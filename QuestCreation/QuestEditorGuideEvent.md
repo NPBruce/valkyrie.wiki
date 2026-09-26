@@ -88,11 +88,11 @@ If your scenario requires a specific investigator to perform a task (e.g., readi
 2. In the dialog text for this event, you can now use the special component reference tag `{c:<YourEventName>}` to print the hero's name. 
 3. For example, write: `"{c:EventSelectHero} steps forward to read the tome!"`
 
-When `EventSelectHero` triggers, the game forces the players to click a hero portrait.
+When `EventSelectHero` triggers, the game forces the players to click a hero/investigator portrait on the left.
 <img alt="grafik" src="https://github.com/user-attachments/assets/e5559fc7-a8bc-4abf-89aa-311470ff41fa" />
 
 
-The game transitions to `EventDisplayHeroName`, checks which investigator was clicked, and seamlessly injects their name into the `{c:EventSelectHero}` text block! *(Note: The `{c:EventName}` reference will always fetch the name of the **first** hero selected by that event).*
+The game transitions to `EventDisplayHeroName`, checks which hero/investigator was clicked, and seamlessly injects their name into the `{c:EventSelectHero}` text block! *(Note: The `{c:EventName}` reference will always fetch the name of the **first** hero selected by that event).*
 
 <img alt="grafik" src="https://github.com/user-attachments/assets/13228fd4-a299-4f2c-8b6c-c46a140d709e" />
 
