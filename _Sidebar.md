@@ -34,7 +34,7 @@
   * [Publish a quest](https://github.com/NPBruce/valkyrie/wiki/QuestPublish)
   * [Special Symbols](https://github.com/NPBruce/valkyrie/wiki/Special-Symbols)
   * [Package](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Package)
-  * [Variables](https://github.com/NPBruce/valkyrie/wiki/QuestEditorGuideEventVars)
+  * [Variables](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Variables)
     * [Build in variables](https://github.com/NPBruce/valkyrie/wiki/Valkyrie-Variables)
   * [Quest Ini](https://github.com/NPBruce/valkyrie/wiki/QuestIniDetails)
     * [Activation](https://github.com/NPBruce/valkyrie/wiki/QuestIniActivation)
