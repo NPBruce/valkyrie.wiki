@@ -94,6 +94,20 @@ When `EventSelectHero` triggers, the game forces the players to click a hero/inv
 
 The game transitions to `EventDisplayHeroName`, checks which hero/investigator was clicked, and seamlessly injects their name into the `{c:EventSelectHero}` text block! *(Note: The `{c:EventName}` reference will always fetch the name of the **first** hero selected by that event).*
 
+`events.txt` example:
+```
+[EventSelectHero]
+buttons=1
+event1=EventDisplayHeroName
+minhero=1
+maxhero=2
+```
+
+`localization.english.txt` example:
+```
+EventDisplayHeroName.text,The hero {c:EventSelectHero} was selected!
+```
+
 <img alt="grafik" src="https://github.com/user-attachments/assets/13228fd4-a299-4f2c-8b6c-c46a140d709e" />
 
 
