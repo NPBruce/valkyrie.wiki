@@ -105,3 +105,12 @@ Some have other specifics:
 * $mythosDarkness - Events that happen to investigators in darkness
 * $mythosDiscardItem - Events that may cause investigators to discard an item
 * $mythosKey - Events that affect investigators with a key
+
+## Dynamic Component Text References
+You can use special `{c:<ComponentName>}` markers in your `localization.txt` files to dynamically insert the names of active components on the board into your text (e.g., `{c:SpawnSomething}`).
+
+* `{c:<SpawnComponent>}`: Fills in the selected monster's name.
+* `{c:<QItemComponent>}`: Fills in the selected item's name.
+* `{c:<CustomMonsterComponent>}`: Fills in a custom monster's name.
+
+**Important Lifecycle Note:** The component must be actively present in the game state (e.g., on the board) for the reference to work. If a monster has not yet been spawned, or if it has already been defeated and removed, the text will literally evaluate to `<ComponentName>` (e.g., `SpawnSomething`) instead of the monster's name.
